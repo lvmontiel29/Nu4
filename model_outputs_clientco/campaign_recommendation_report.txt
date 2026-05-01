@@ -1,0 +1,60 @@
+CAMPAIGN RECOMMENDATION REPORT
+==============================
+
+Objective:
+- Recomendar productos, promociones, descuentos y posicion en catalogo para maximizar la probabilidad de campana exitosa.
+
+Method:
+- Entrena el mismo XGBoost anti-leakage usado para clasificar campanas exitosas.
+- Genera escenarios heurísticos de portafolio, descuento y catalogo.
+- Puntua cada escenario con probabilidad de exito y explica el mejor con contribuciones TreeSHAP de XGBoost.
+
+Inputs:
+- fuente de productos: auto_top_products
+- productos candidatos recibidos/usados como pool: 1200
+- features del modelo usadas para puntuar: 225
+- features constantes removidas: 16
+
+Best scenario:
+- scenario_id: premium_visible__conservador__estandar
+- strategy: premium_visible
+- discount_policy: conservador
+- catalog_policy: estandar
+- success_probability: 0.9790
+- n_products: 700
+- avg_discount_pct: 8.75
+- avg_expected_visibility_index: 0.9255
+- premium_catalog_share: 0.0757
+- fragancias_share: 0.2371
+- belleza_share: 0.2529
+- economico_share: 0.1057
+
+Top positive contributions for best scenario:
+- mix_category_fragancias: 1.1367
+- product_market_fit_norte_mean: 0.4376
+- product_category_elasticity_mean: 0.3655
+- mix_subcategory_perfume_hombre: 0.3587
+- product_cannibalization_risk_mean: 0.3485
+- product_seasonal_flag_mean: 0.3369
+- market_norte_discount_mean: 0.1464
+- product_category_fragancias: 0.1387
+
+Top negative contributions for best scenario:
+- campaign_number_year: -0.2531
+- mix_brand_casaviva: -0.1253
+- fin_promo_price_min: -0.0975
+
+Scenario ranking:
+- escenarios evaluados: 45
+- mejor probabilidad: 0.9790
+- peor probabilidad: 0.8664
+
+Generated files:
+- campaign_recommendation_scenarios.csv
+- campaign_recommendation_best_plan.csv
+- campaign_recommendation_best_plan_by_market.csv
+- campaign_recommendation_feature_contributions.csv
+
+Caution:
+- Esto es un simulador/optimizador heuristico, no una prueba causal.
+- Las recomendaciones estan limitadas por las variables sinteticas disponibles y por solo 90 campanas historicas.

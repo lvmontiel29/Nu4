@@ -1,0 +1,81 @@
+VALIDATION REPORT - data_sintetica_clientco
+==========================================
+
+Row counts:
+- promociones.csv: 378,000
+- facturacion.csv: 378,000
+- maestro_productos.csv: 1,200
+- catalogo.csv: 63,000
+- data_dictionary.csv: 85
+
+Entity counts:
+- productos unicos: 1,200
+- campanas unicas: 90
+- mercados unicos: 6
+
+Successful promotion flag:
+- campanas en top 30% por unidades vendidas totales: 27 de 90
+- umbral minimo de unidades de campana exitosa: 1,561,325
+- filas con promocion_exitosa_flag=1: 113,400
+- filas con promocion_exitosa_flag=0: 264,600
+- filas pertenecientes a campanas exitosas segun recomputo: 113,400
+
+Performance distribution:
+- Bajo: 268,380 (71.0%)
+- Medio: 75,600 (20.0%)
+- Alto: 34,020 (9.0%)
+
+Outliers:
+- registros con unidades_vendidas > 10,000: 1,436 (0.3799%)
+
+unidades_vendidas stats:
+- min: 0.0
+- max: 32000.0
+- mean: 304.6746
+- median: 58.0
+- p01: 0.0
+- p05: 0.0
+- p10: 7.0
+- p25: 23.0
+- p50: 58.0
+- p75: 148.0
+- p90: 373.0
+- p95: 1440.0
+- p99: 4146.0
+
+Duplicate key checks:
+promociones_promo_id_duplicados            0
+promociones_llave_compuesta_duplicada      0
+facturacion_promo_id_duplicados            0
+catalogo_campaign_product_duplicados       0
+maestro_productos_product_id_duplicados    0
+
+Null checks:
+promociones_nulls          0
+facturacion_nulls          0
+catalogo_nulls             0
+maestro_productos_nulls    0
+data_dictionary_nulls      0
+
+Contract confirmations:
+- promociones.csv tiene exactamente 378,000 filas: True
+- catalogo.csv tiene exactamente 63,000 filas: True
+- facturacion.csv tiene exactamente 378,000 filas: True
+- maestro_productos.csv tiene 1,200 filas: True
+
+Leakage note:
+- Variables marcadas como known_pre_campaign son conocidas antes del lanzamiento o calculadas solo con campanas anteriores.
+- Variables marcadas como target o post_campaign_actual no deben usarse como features pre-campana.
+
+Sample 10 rows from promociones.csv:
+               promo_id campaign_id product_id market_id  campaign_number_global  campaign_number_year    brand   segment market_name     tipo_promocion   category subcategory product_lifecycle_stage  hero_product_flag  new_product_flag  unidades_vendidas  promocion_exitosa_flag
+    C202001_P0003_Bajio     C202001      P0003     Bajio                       1                     1 CasaViva     Medio       Bajio        Lanzamiento Fragancias   body_mist                   nuevo                  0                 1                 22                       0
+   C202001_P0003_Centro     C202001      P0003    Centro                       1                     1 CasaViva     Medio      Centro  Descuento directo Fragancias   body_mist                   nuevo                  0                 1                 90                       0
+    C202001_P0003_Norte     C202001      P0003     Norte                       1                     1 CasaViva     Medio       Norte        Lanzamiento Fragancias   body_mist                   nuevo                  0                 1                241                       0
+C202001_P0003_Occidente     C202001      P0003 Occidente                       1                     1 CasaViva     Medio   Occidente                2x1 Fragancias   body_mist                   nuevo                  0                 1               1417                       0
+      C202001_P0003_Sur     C202001      P0003       Sur                       1                     1 CasaViva     Medio         Sur Catalogo destacado Fragancias   body_mist                   nuevo                  0                 1                106                       0
+  C202001_P0003_Sureste     C202001      P0003   Sureste                       1                     1 CasaViva     Medio     Sureste  Descuento directo Fragancias   body_mist                   nuevo                  0                 1                 78                       0
+    C202001_P0004_Bajio     C202001      P0004     Bajio                       1                     1 AlbaNova Economico       Bajio    Precio especial Fragancias   ambiental                   nuevo                  0                 1                399                       0
+   C202001_P0004_Centro     C202001      P0004    Centro                       1                     1 AlbaNova Economico      Centro        Lanzamiento Fragancias   ambiental                   nuevo                  0                 1                752                       0
+    C202001_P0004_Norte     C202001      P0004     Norte                       1                     1 AlbaNova Economico       Norte        Lanzamiento Fragancias   ambiental                   nuevo                  0                 1                206                       0
+C202001_P0004_Occidente     C202001      P0004 Occidente                       1                     1 AlbaNova Economico   Occidente                2x1 Fragancias   ambiental                   nuevo                  0                 1                825                       0

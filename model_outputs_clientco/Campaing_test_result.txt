@@ -1,0 +1,72 @@
+CAMPAING TEST RESULT
+====================
+
+Objective:
+- Buscar la mejor campana candidata desde Campain_test.csv usando el modelo XGBoost y features pre-campana.
+
+Inputs:
+- input_file: Campain_test.csv
+- productos candidatos activos usados: 1000
+- productos excluidos por inactivos/discontinuados: 0
+- max_products solicitado: 1000
+- campaign_number_year simulado: 18
+- features del modelo: 225
+- features constantes removidas: 16
+
+Model:
+- train final historico: 72 campanas
+- test historico reservado: 18 campanas
+- threshold F1 seleccionado en validacion: 0.3978
+- parametros XGBoost: {'n_estimators': 120, 'max_depth': 2, 'learning_rate': 0.05, 'subsample': 0.9, 'colsample_bytree': 0.85, 'min_child_weight': 1, 'gamma': 0.0, 'reg_alpha': 0.0, 'reg_lambda': 1.5}
+
+Best campaign:
+- scenario_id: lanzamientos_hero__agresivo__premium
+- strategy: lanzamientos_hero
+- discount_policy: agresivo
+- catalog_policy: premium
+- success_probability: 0.7514
+- productos elegidos: 1000
+- descuento promedio: 22.44%
+- visibilidad promedio esperada: 1.1149
+- participacion catalogo premium: 0.1220
+- participacion catalogo alto: 0.3000
+- share Fragancias: 0.1620
+- share Belleza: 0.1900
+- share Economico: 0.1840
+
+Top positive feature contributions:
+- campaign_number_year: 0.7805
+- product_market_fit_norte_mean: 0.3059
+- product_category_elasticity_mean: 0.2423
+- product_seasonal_flag_mean: 0.1322
+- mix_category_belleza: 0.1128
+- product_promo_sensitivity_score_mean: 0.1084
+- product_catalog_fit_score_std: 0.0842
+- mix_subcategory_skincare: 0.0721
+
+Top negative feature contributions:
+- mix_subcategory_perfume_hombre: -0.6395
+- product_cannibalization_risk_mean: -0.2343
+- mix_subcategory_dermocuidado: -0.1148
+- mix_brand_casaviva: -0.0782
+- mix_subcategory_maquillaje: -0.0647
+- mix_segment_economico: -0.0643
+
+Scenario search:
+- escenarios evaluados: 45
+- mejor probabilidad: 0.7514
+- peor probabilidad: 0.6890
+
+Generated outputs:
+- model_outputs_clientco/Campaing_test_result.csv
+- model_outputs_clientco/Campaing_test_result_by_market.csv
+- model_outputs_clientco/Campaing_test_result_catalogo.csv
+- model_outputs_clientco/Campaing_test_result_detail.csv
+- model_outputs_clientco/Campaing_test_result_scenario_ranking.csv
+- model_outputs_clientco/Campaing_test_result_feature_contributions.csv
+- model_outputs_clientco/Campaing_test_result_excluded_products.csv
+- model_outputs_clientco/Campaing_test_result.txt
+
+Caution:
+- La recomendacion es una busqueda heuristica con datos sinteticos.
+- El modelo estima probabilidad de exito de campana; no prueba causalidad.

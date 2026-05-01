@@ -1,0 +1,1001 @@
+campaign_id,campaign_number_global,campaign_number_year,product_id,sku,brand,segment,category,subcategory,product_lifecycle_stage,hero_product_flag,new_product_flag,tipo_promocion,discount_pct,page_number,catalog_section,catalog_impact_category,expected_visibility_index,success_probability
+CAMPAING_TEST,91,18,P0050,SKU0050,Liria,Medio,Fragancias,ambiental,maduro,0,0,Lanzamiento,24.0,1,inicio,premium,2.2,0.7514498829841614
+CAMPAING_TEST,91,18,P0066,SKU0066,Essenza,Medio,Belleza,cabello,crecimiento,1,0,Regalo con compra,20.0,1,inicio,premium,2.2,0.7514498829841614
+CAMPAING_TEST,91,18,P0119,SKU0119,Hera,Medio,Belleza,maquillaje,crecimiento,0,0,Lanzamiento,24.0,1,inicio,premium,2.2,0.7514498829841614
+CAMPAING_TEST,91,18,P0265,SKU0265,CasaViva,Medio,Belleza,maquillaje,maduro,0,0,Lanzamiento,24.0,1,inicio,premium,2.2,0.7514498829841614
+CAMPAING_TEST,91,18,P0301,SKU0301,Umbra,Medio,Belleza,unas,nuevo,0,1,Lanzamiento,24.0,1,inicio,premium,2.2,0.7514498829841614
+CAMPAING_TEST,91,18,P0424,SKU0424,Brilla,Medio,Belleza,brochas,maduro,1,0,Catalogo destacado,25.14,1,inicio,premium,2.2,0.7514498829841614
+CAMPAING_TEST,91,18,P0472,SKU0472,Marea,Premium,Belleza,unas,crecimiento,0,0,Catalogo destacado,19.53,1,inicio,premium,2.2,0.7514498829841614
+CAMPAING_TEST,91,18,P0529,SKU0529,Savia,Medio,Belleza,brochas,maduro,1,0,Lanzamiento,24.0,1,inicio,premium,2.2,0.7514498829841614
+CAMPAING_TEST,91,18,P0572,SKU0572,Brilla,Premium,Cuidado Personal,capilar,maduro,1,0,Lanzamiento,19.97,1,inicio,premium,2.2,0.7514498829841614
+CAMPAING_TEST,91,18,P0625,SKU0625,CasaViva,Medio,Belleza,brochas,crecimiento,0,0,Catalogo destacado,23.67,1,inicio,premium,2.2,0.7514498829841614
+CAMPAING_TEST,91,18,P0663,SKU0663,Glamora,Premium,Belleza,maquillaje,crecimiento,1,0,Lanzamiento,22.1,1,inicio,premium,2.2,0.7514498829841614
+CAMPAING_TEST,91,18,P0991,SKU0991,Vera,Premium,Fragancias,perfume_mujer,maduro,0,0,Precio especial,23.95,1,inicio,premium,2.2,0.7514498829841614
+CAMPAING_TEST,91,18,P0999,SKU0999,Dalia,Premium,Cuidado Personal,higiene,maduro,1,0,Regalo con compra,17.33,1,inicio,premium,2.2,0.7514498829841614
+CAMPAING_TEST,91,18,P1076,SKU1076,Essenza,Premium,Belleza,unas,maduro,1,0,Catalogo destacado,19.54,1,inicio,premium,2.2,0.7514498829841614
+CAMPAING_TEST,91,18,P1131,SKU1131,Brilla,Premium,Belleza,unas,nuevo,0,1,Catalogo destacado,19.33,1,inicio,premium,2.2,0.7514498829841614
+CAMPAING_TEST,91,18,P1189,SKU1189,NaturaSol,Medio,Belleza,maquillaje,maduro,0,0,Catalogo destacado,23.64,1,inicio,premium,2.2,0.7514498829841614
+CAMPAING_TEST,91,18,P0088,SKU0088,Fiora,Premium,Fragancias,ambiental,nuevo,0,1,Lanzamiento,21.22,2,inicio,premium,2.1921,0.7514498829841614
+CAMPAING_TEST,91,18,P0120,SKU0120,Glamora,Economico,Cuidado Personal,higiene,maduro,1,0,Lanzamiento,24.0,2,inicio,premium,2.1921,0.7514498829841614
+CAMPAING_TEST,91,18,P0141,SKU0141,Dalia,Medio,Belleza,skincare,crecimiento,1,0,Catalogo destacado,23.23,2,inicio,premium,2.1921,0.7514498829841614
+CAMPAING_TEST,91,18,P0212,SKU0212,Brilla,Premium,Belleza,skincare,crecimiento,1,0,Catalogo destacado,20.32,2,inicio,premium,2.1921,0.7514498829841614
+CAMPAING_TEST,91,18,P0220,SKU0220,Hera,Medio,Fragancias,body_mist,crecimiento,0,0,Catalogo destacado,22.79,2,inicio,premium,2.1921,0.7514498829841614
+CAMPAING_TEST,91,18,P0236,SKU0236,Ikal,Medio,Belleza,unas,maduro,1,0,Catalogo destacado,22.45,2,inicio,premium,2.1921,0.7514498829841614
+CAMPAING_TEST,91,18,P0378,SKU0378,Fiora,Medio,Moda,calzado,maduro,1,0,Lanzamiento,23.04,2,inicio,premium,2.1921,0.7514498829841614
+CAMPAING_TEST,91,18,P0399,SKU0399,Hera,Medio,Fragancias,perfume_hombre,maduro,1,0,Lanzamiento,24.0,2,inicio,premium,2.1921,0.7514498829841614
+CAMPAING_TEST,91,18,P0486,SKU0486,Essenza,Medio,Fragancias,sets,maduro,0,0,Lanzamiento,24.0,2,inicio,premium,2.1921,0.7514498829841614
+CAMPAING_TEST,91,18,P0570,SKU0570,Forma,Medio,Fragancias,perfume_hombre,maduro,0,0,Catalogo destacado,22.68,2,inicio,premium,2.1921,0.7514498829841614
+CAMPAING_TEST,91,18,P0638,SKU0638,Aurea,Premium,Fragancias,ambiental,crecimiento,0,0,Lanzamiento,23.05,2,inicio,premium,2.1921,0.7514498829841614
+CAMPAING_TEST,91,18,P0688,SKU0688,Glamora,Premium,Belleza,unas,maduro,1,0,Catalogo destacado,20.16,2,inicio,premium,2.1921,0.7514498829841614
+CAMPAING_TEST,91,18,P0792,SKU0792,Dalia,Medio,Belleza,cabello,declive,1,0,Catalogo destacado,22.48,2,inicio,premium,2.1921,0.7514498829841614
+CAMPAING_TEST,91,18,P0871,SKU0871,Essenza,Premium,Fragancias,perfume_hombre,maduro,0,0,Precio especial,24.37,2,inicio,premium,2.1921,0.7514498829841614
+CAMPAING_TEST,91,18,P1098,SKU1098,Brilla,Premium,Fragancias,body_mist,maduro,0,0,Lanzamiento,22.99,2,inicio,premium,2.1921,0.7514498829841614
+CAMPAING_TEST,91,18,P1176,SKU1176,Glamora,Medio,Cuidado Personal,corporal,maduro,1,0,Catalogo destacado,22.23,2,inicio,premium,2.1921,0.7514498829841614
+CAMPAING_TEST,91,18,P0052,SKU0052,Umbra,Premium,Fragancias,body_mist,maduro,0,0,Catalogo destacado,20.6,3,inicio,premium,2.1763,0.7514498829841614
+CAMPAING_TEST,91,18,P0179,SKU0179,Dalia,Premium,Belleza,unas,maduro,0,0,Descuento directo,27.54,3,inicio,premium,2.1763,0.7514498829841614
+CAMPAING_TEST,91,18,P0335,SKU0335,AlbaNova,Premium,Fragancias,perfume_mujer,maduro,0,0,Precio especial,23.46,3,inicio,premium,2.1763,0.7514498829841614
+CAMPAING_TEST,91,18,P0342,SKU0342,Umbra,Premium,Fragancias,body_mist,maduro,0,0,Catalogo destacado,20.13,3,inicio,premium,2.1763,0.7514498829841614
+CAMPAING_TEST,91,18,P0556,SKU0556,Glamora,Medio,Fragancias,perfume_hombre,maduro,1,0,Catalogo destacado,24.22,3,inicio,premium,2.1763,0.7514498829841614
+CAMPAING_TEST,91,18,P0568,SKU0568,Glamora,Medio,Moda,ropa_interior,maduro,1,0,Catalogo destacado,22.54,3,inicio,premium,2.1763,0.7514498829841614
+CAMPAING_TEST,91,18,P0751,SKU0751,Brilla,Premium,Belleza,cabello,maduro,1,0,Catalogo destacado,19.16,3,inicio,premium,2.1763,0.7514498829841614
+CAMPAING_TEST,91,18,P0753,SKU0753,Glamora,Medio,Belleza,maquillaje,declive,1,0,Catalogo destacado,23.03,3,inicio,premium,2.1763,0.7514498829841614
+CAMPAING_TEST,91,18,P0797,SKU0797,AlbaNova,Medio,Fragancias,body_mist,crecimiento,0,0,Lanzamiento,24.0,3,inicio,premium,2.1763,0.7514498829841614
+CAMPAING_TEST,91,18,P0916,SKU0916,Ritual,Medio,Fragancias,body_mist,crecimiento,0,0,Lanzamiento,24.0,3,inicio,premium,2.1763,0.7514498829841614
+CAMPAING_TEST,91,18,P1017,SKU1017,Vera,Medio,Belleza,brochas,maduro,1,0,Catalogo destacado,23.81,3,inicio,premium,2.1763,0.7514498829841614
+CAMPAING_TEST,91,18,P1021,SKU1021,Brilla,Medio,Fragancias,sets,crecimiento,1,0,Lanzamiento,24.0,3,inicio,premium,2.1763,0.7514498829841614
+CAMPAING_TEST,91,18,P1060,SKU1060,Glamora,Premium,Cuidado Personal,higiene,declive,1,0,Precio especial,23.2,3,inicio,premium,2.1763,0.7514498829841614
+CAMPAING_TEST,91,18,P1075,SKU1075,Essenza,Lujo,Belleza,skincare,maduro,1,0,Precio especial,20.49,3,inicio,premium,2.1763,0.7514498829841614
+CAMPAING_TEST,91,18,P1121,SKU1121,Hera,Premium,Belleza,skincare,nuevo,1,1,Lanzamiento,21.86,3,inicio,premium,2.1763,0.7514498829841614
+CAMPAING_TEST,91,18,P0197,SKU0197,Prisma,Medio,Belleza,unas,crecimiento,1,0,Catalogo destacado,22.49,4,inicio,premium,2.1604,0.7514498829841614
+CAMPAING_TEST,91,18,P0235,SKU0235,Oasis,Medio,Belleza,skincare,crecimiento,0,0,Catalogo destacado,22.6,4,inicio,premium,2.1604,0.7514498829841614
+CAMPAING_TEST,91,18,P0288,SKU0288,CasaViva,Premium,Fragancias,perfume_mujer,declive,0,0,Precio especial,23.5,4,inicio,premium,2.1604,0.7514498829841614
+CAMPAING_TEST,91,18,P0410,SKU0410,Essenza,Medio,Cuidado Personal,oral,crecimiento,1,0,Catalogo destacado,23.23,4,inicio,premium,2.1604,0.7514498829841614
+CAMPAING_TEST,91,18,P0430,SKU0430,Hera,Lujo,Belleza,brochas,crecimiento,1,0,Precio especial,19.04,4,inicio,premium,2.1604,0.7514498829841614
+CAMPAING_TEST,91,18,P0489,SKU0489,Fiora,Medio,Belleza,maquillaje,nuevo,0,1,Catalogo destacado,22.91,4,inicio,premium,2.1604,0.7514498829841614
+CAMPAING_TEST,91,18,P0562,SKU0562,Brilla,Lujo,Fragancias,body_mist,maduro,1,0,Catalogo destacado,14.67,4,inicio,premium,2.1604,0.7514498829841614
+CAMPAING_TEST,91,18,P0801,SKU0801,Essenza,Premium,Belleza,maquillaje,declive,0,0,Catalogo destacado,19.58,4,inicio,premium,2.1604,0.7514498829841614
+CAMPAING_TEST,91,18,P0885,SKU0885,Brilla,Medio,Belleza,unas,nuevo,1,1,Regalo con compra,20.0,4,inicio,premium,2.1604,0.7514498829841614
+CAMPAING_TEST,91,18,P0894,SKU0894,Ikal,Premium,Belleza,skincare,crecimiento,0,0,Precio especial,22.83,4,inicio,premium,2.1604,0.7514498829841614
+CAMPAING_TEST,91,18,P1078,SKU1078,Dalia,Medio,Fragancias,sets,declive,0,0,Descuento directo,31.67,4,inicio,premium,2.1604,0.7514498829841614
+CAMPAING_TEST,91,18,P1127,SKU1127,Glamora,Medio,Belleza,maquillaje,maduro,1,0,Lanzamiento,24.0,4,inicio,premium,2.1604,0.7514498829841614
+CAMPAING_TEST,91,18,P1140,SKU1140,Brilla,Premium,Cuidado Personal,dermocuidado,maduro,1,0,Catalogo destacado,18.78,4,inicio,premium,2.1604,0.7514498829841614
+CAMPAING_TEST,91,18,P1183,SKU1183,Umbra,Premium,Belleza,brochas,maduro,1,0,Catalogo destacado,19.2,4,inicio,premium,2.1604,0.7514498829841614
+CAMPAING_TEST,91,18,P1193,SKU1193,Fiora,Premium,Fragancias,perfume_mujer,nuevo,0,1,Lanzamiento,23.39,4,inicio,premium,2.1604,0.7514498829841614
+CAMPAING_TEST,91,18,P0118,SKU0118,Ritual,Medio,Fragancias,perfume_mujer,declive,0,0,Catalogo destacado,23.98,5,inicio,premium,2.1445,0.7514498829841614
+CAMPAING_TEST,91,18,P0203,SKU0203,Glamora,Medio,Fragancias,perfume_mujer,maduro,1,0,Precio especial,29.11,5,inicio,premium,2.1445,0.7514498829841614
+CAMPAING_TEST,91,18,P0269,SKU0269,Hera,Medio,Fragancias,perfume_hombre,maduro,1,0,Catalogo destacado,23.71,5,inicio,premium,2.1445,0.7514498829841614
+CAMPAING_TEST,91,18,P0353,SKU0353,Hera,Premium,Cuidado Personal,higiene,crecimiento,0,0,Precio especial,23.68,5,inicio,premium,2.1445,0.7514498829841614
+CAMPAING_TEST,91,18,P0437,SKU0437,Glamora,Premium,Cuidado Personal,dermocuidado,crecimiento,0,0,Regalo con compra,16.72,5,inicio,premium,2.1445,0.7514498829841614
+CAMPAING_TEST,91,18,P0487,SKU0487,NaturaSol,Medio,Fragancias,ambiental,declive,0,0,Lanzamiento,24.0,5,inicio,premium,2.1445,0.7514498829841614
+CAMPAING_TEST,91,18,P0501,SKU0501,Dalia,Medio,Belleza,unas,maduro,1,0,Lanzamiento,24.0,5,inicio,premium,2.1445,0.7514498829841614
+CAMPAING_TEST,91,18,P0576,SKU0576,Essenza,Medio,Belleza,skincare,maduro,1,0,Catalogo destacado,24.95,5,inicio,premium,2.1445,0.7514498829841614
+CAMPAING_TEST,91,18,P0632,SKU0632,Vera,Premium,Belleza,maquillaje,crecimiento,0,0,Lanzamiento,20.96,5,inicio,premium,2.1445,0.7514498829841614
+CAMPAING_TEST,91,18,P0639,SKU0639,AlbaNova,Premium,Belleza,skincare,declive,1,0,Descuento directo,27.82,5,inicio,premium,2.1445,0.7514498829841614
+CAMPAING_TEST,91,18,P0722,SKU0722,AlbaNova,Premium,Fragancias,ambiental,crecimiento,0,0,Regalo con compra,17.33,5,inicio,premium,2.1445,0.7514498829841614
+CAMPAING_TEST,91,18,P0990,SKU0990,Brilla,Lujo,Fragancias,sets,maduro,1,0,Precio especial,21.05,5,inicio,premium,2.1445,0.7514498829841614
+CAMPAING_TEST,91,18,P1018,SKU1018,Marea,Premium,Fragancias,sets,crecimiento,0,0,Lanzamiento,21.81,5,inicio,premium,2.1445,0.7514498829841614
+CAMPAING_TEST,91,18,P1049,SKU1049,Brilla,Medio,Belleza,unas,declive,1,0,Catalogo destacado,22.84,5,inicio,premium,2.1445,0.7514498829841614
+CAMPAING_TEST,91,18,P1071,SKU1071,CasaViva,Medio,Fragancias,sets,crecimiento,0,0,Lanzamiento,24.0,5,inicio,premium,2.1445,0.7514498829841614
+CAMPAING_TEST,91,18,P0031,SKU0031,Hera,Premium,Fragancias,sets,maduro,0,0,Precio especial,23.27,6,inicio,premium,2.1287,0.7514498829841614
+CAMPAING_TEST,91,18,P0037,SKU0037,Glamora,Premium,Belleza,brochas,maduro,1,0,Lanzamiento,21.26,6,inicio,premium,2.1287,0.7514498829841614
+CAMPAING_TEST,91,18,P0044,SKU0044,Glamora,Economico,Cuidado Personal,corporal,declive,1,0,Catalogo destacado,24.97,6,inicio,premium,2.1287,0.7514498829841614
+CAMPAING_TEST,91,18,P0112,SKU0112,Brilla,Medio,Fragancias,body_mist,maduro,1,0,Catalogo destacado,22.76,6,inicio,premium,2.1287,0.7514498829841614
+CAMPAING_TEST,91,18,P0296,SKU0296,CasaViva,Premium,Belleza,skincare,maduro,0,0,Precio especial,24.13,6,inicio,premium,2.1287,0.7514498829841614
+CAMPAING_TEST,91,18,P0408,SKU0408,Prisma,Premium,Fragancias,perfume_mujer,crecimiento,0,0,Regalo con compra,17.85,6,inicio,premium,2.1287,0.7514498829841614
+CAMPAING_TEST,91,18,P0433,SKU0433,Essenza,Premium,Cuidado Personal,corporal,maduro,1,0,Catalogo destacado,20.03,6,inicio,premium,2.1287,0.7514498829841614
+CAMPAING_TEST,91,18,P0445,SKU0445,Hera,Premium,Belleza,skincare,maduro,1,0,Lanzamiento,20.14,6,inicio,premium,2.1287,0.7514498829841614
+CAMPAING_TEST,91,18,P0586,SKU0586,CasaViva,Lujo,Fragancias,ambiental,declive,1,0,Catalogo destacado,16.9,6,inicio,premium,2.1287,0.7514498829841614
+CAMPAING_TEST,91,18,P0621,SKU0621,Brilla,Premium,Belleza,maquillaje,maduro,1,0,Regalo con compra,16.66,6,inicio,premium,2.1287,0.7514498829841614
+CAMPAING_TEST,91,18,P0664,SKU0664,Dalia,Economico,Fragancias,sets,maduro,1,0,Descuento directo,35.04,6,inicio,premium,2.1287,0.7514498829841614
+CAMPAING_TEST,91,18,P0734,SKU0734,Ritual,Medio,Fragancias,body_mist,declive,0,0,Precio especial,29.02,6,inicio,premium,2.1287,0.7514498829841614
+CAMPAING_TEST,91,18,P0897,SKU0897,Ikal,Premium,Fragancias,sets,crecimiento,0,0,Catalogo destacado,19.1,6,inicio,premium,2.1287,0.7514498829841614
+CAMPAING_TEST,91,18,P0985,SKU0985,Fiora,Premium,Belleza,skincare,nuevo,0,1,Descuento directo,28.68,6,inicio,premium,2.1287,0.7514498829841614
+CAMPAING_TEST,91,18,P1026,SKU1026,NaturaSol,Premium,Fragancias,perfume_hombre,maduro,0,0,Catalogo destacado,18.95,6,inicio,premium,2.1287,0.7514498829841614
+CAMPAING_TEST,91,18,P0035,SKU0035,Dalia,Medio,Fragancias,ambiental,nuevo,0,1,Lanzamiento,24.0,7,inicio,premium,2.1128,0.7514498829841614
+CAMPAING_TEST,91,18,P0165,SKU0165,Glamora,Premium,Cuidado Personal,corporal,maduro,1,0,Catalogo destacado,19.27,7,inicio,premium,2.1128,0.7514498829841614
+CAMPAING_TEST,91,18,P0181,SKU0181,CasaViva,Medio,Cuidado Personal,capilar,crecimiento,0,0,Precio especial,28.73,7,inicio,premium,2.1128,0.7514498829841614
+CAMPAING_TEST,91,18,P0250,SKU0250,AlbaNova,Premium,Belleza,unas,crecimiento,0,0,Catalogo destacado,18.46,7,inicio,premium,2.1128,0.7514498829841614
+CAMPAING_TEST,91,18,P0355,SKU0355,Dalia,Medio,Belleza,cabello,crecimiento,0,0,Catalogo destacado,21.4,7,inicio,premium,2.1128,0.7514498829841614
+CAMPAING_TEST,91,18,P0435,SKU0435,Brilla,Medio,Fragancias,ambiental,maduro,1,0,Lanzamiento,24.0,7,inicio,premium,2.1128,0.7514498829841614
+CAMPAING_TEST,91,18,P0492,SKU0492,Brilla,Premium,Belleza,maquillaje,crecimiento,1,0,Regalo con compra,17.83,7,inicio,premium,2.1128,0.7514498829841614
+CAMPAING_TEST,91,18,P0498,SKU0498,Brilla,Medio,Fragancias,perfume_mujer,maduro,0,0,Catalogo destacado,22.84,7,inicio,premium,2.1128,0.7514498829841614
+CAMPAING_TEST,91,18,P0531,SKU0531,Quira,Premium,Belleza,skincare,crecimiento,0,0,Lanzamiento,21.96,7,inicio,premium,2.1128,0.7514498829841614
+CAMPAING_TEST,91,18,P0542,SKU0542,Glamora,Medio,Cuidado Personal,higiene,crecimiento,0,0,Lanzamiento,24.0,7,inicio,premium,2.1128,0.7514498829841614
+CAMPAING_TEST,91,18,P0554,SKU0554,Brilla,Premium,Moda,ropa_mujer,nuevo,1,1,Regalo con compra,16.67,7,inicio,premium,2.1128,0.7514498829841614
+CAMPAING_TEST,91,18,P0793,SKU0793,Essenza,Medio,Fragancias,perfume_mujer,declive,1,0,Precio especial,27.89,7,inicio,premium,2.1128,0.7514498829841614
+CAMPAING_TEST,91,18,P0840,SKU0840,Ikal,Premium,Fragancias,ambiental,maduro,1,0,Regalo con compra,16.07,7,inicio,premium,2.1128,0.7514498829841614
+CAMPAING_TEST,91,18,P0939,SKU0939,Ritual,Premium,Belleza,unas,crecimiento,0,0,Lanzamiento,22.56,7,inicio,premium,2.1128,0.7514498829841614
+CAMPAING_TEST,91,18,P1094,SKU1094,Marea,Medio,Cuidado Personal,higiene,nuevo,0,1,Lanzamiento,24.0,7,inicio,premium,2.1128,0.7514498829841614
+CAMPAING_TEST,91,18,P0065,SKU0065,Glamora,Premium,Fragancias,body_mist,crecimiento,0,0,Precio especial,23.0,8,inicio,premium,2.0969,0.7514498829841614
+CAMPAING_TEST,91,18,P0199,SKU0199,CasaViva,Premium,Accesorios,viaje,crecimiento,1,0,Regalo con compra,18.06,8,inicio,premium,2.0969,0.7514498829841614
+CAMPAING_TEST,91,18,P0238,SKU0238,Umbra,Premium,Fragancias,ambiental,declive,0,0,Precio especial,23.92,8,inicio,premium,2.0969,0.7514498829841614
+CAMPAING_TEST,91,18,P0397,SKU0397,AlbaNova,Medio,Belleza,cabello,declive,1,0,Lanzamiento,24.0,8,inicio,premium,2.0969,0.7514498829841614
+CAMPAING_TEST,91,18,P0520,SKU0520,Juno,Premium,Fragancias,perfume_mujer,crecimiento,0,0,Catalogo destacado,19.86,8,inicio,premium,2.0969,0.7514498829841614
+CAMPAING_TEST,91,18,P0591,SKU0591,Brilla,Medio,Belleza,brochas,maduro,0,0,Precio especial,28.6,8,inicio,premium,2.0969,0.7514498829841614
+CAMPAING_TEST,91,18,P0778,SKU0778,Hera,Medio,Cuidado Personal,oral,crecimiento,1,0,Catalogo destacado,23.87,8,inicio,premium,2.0969,0.7514498829841614
+CAMPAING_TEST,91,18,P0867,SKU0867,Hera,Premium,Hogar,textiles,declive,1,0,Catalogo destacado,18.12,8,inicio,premium,2.0969,0.7514498829841614
+CAMPAING_TEST,91,18,P0904,SKU0904,Hera,Premium,Belleza,unas,crecimiento,1,0,Lanzamiento,20.56,8,inicio,premium,2.0969,0.7514498829841614
+CAMPAING_TEST,91,18,P0954,SKU0954,Brilla,Medio,Belleza,unas,maduro,1,0,Regalo con compra,20.0,8,inicio,premium,2.0969,0.7514498829841614
+CAMPAING_TEST,91,18,P0958,SKU0958,Umbra,Premium,Belleza,unas,nuevo,1,1,Descuento directo,26.78,8,inicio,premium,2.0969,0.7514498829841614
+CAMPAING_TEST,91,18,P0993,SKU0993,Quira,Premium,Fragancias,perfume_mujer,crecimiento,0,0,Catalogo destacado,20.4,8,inicio,premium,2.0969,0.7514498829841614
+CAMPAING_TEST,91,18,P1036,SKU1036,Marea,Premium,Belleza,brochas,maduro,0,0,Catalogo destacado,19.84,8,inicio,premium,2.0969,0.7514498829841614
+CAMPAING_TEST,91,18,P1093,SKU1093,AlbaNova,Economico,Cuidado Personal,higiene,crecimiento,1,0,Descuento directo,33.05,8,inicio,premium,2.0969,0.7514498829841614
+CAMPAING_TEST,91,18,P1175,SKU1175,CasaViva,Premium,Fragancias,ambiental,nuevo,0,1,Lanzamiento,22.09,8,inicio,premium,2.0969,0.7514498829841614
+CAMPAING_TEST,91,18,P0170,SKU0170,Oasis,Medio,Fragancias,perfume_hombre,maduro,0,0,Lanzamiento,24.0,9,inicio,alto,1.6258,0.7514498829841614
+CAMPAING_TEST,91,18,P0188,SKU0188,Fiora,Premium,Fragancias,perfume_mujer,maduro,0,0,Descuento directo,28.66,9,inicio,alto,1.6258,0.7514498829841614
+CAMPAING_TEST,91,18,P0268,SKU0268,Dalia,Premium,Hogar,cocina,crecimiento,0,0,Catalogo destacado,17.7,9,inicio,alto,1.6258,0.7514498829841614
+CAMPAING_TEST,91,18,P0373,SKU0373,Essenza,Premium,Cuidado Personal,capilar,maduro,0,0,Precio especial,23.95,9,inicio,alto,1.6258,0.7514498829841614
+CAMPAING_TEST,91,18,P0382,SKU0382,AlbaNova,Lujo,Belleza,cabello,maduro,0,0,Catalogo destacado,15.44,9,inicio,alto,1.6258,0.7514498829841614
+CAMPAING_TEST,91,18,P0453,SKU0453,Glamora,Medio,Belleza,brochas,maduro,0,0,Precio especial,28.73,9,inicio,alto,1.6258,0.7514498829841614
+CAMPAING_TEST,91,18,P0471,SKU0471,Liria,Premium,Belleza,brochas,maduro,0,0,Catalogo destacado,18.84,9,inicio,alto,1.6258,0.7514498829841614
+CAMPAING_TEST,91,18,P0537,SKU0537,Fiora,Medio,Hogar,decoracion,crecimiento,0,0,Lanzamiento,23.72,9,inicio,alto,1.6258,0.7514498829841614
+CAMPAING_TEST,91,18,P0543,SKU0543,Brilla,Medio,Cuidado Personal,higiene,maduro,0,0,Descuento directo,29.97,9,inicio,alto,1.6258,0.7514498829841614
+CAMPAING_TEST,91,18,P0553,SKU0553,Terra,Premium,Fragancias,body_mist,maduro,0,0,Lanzamiento,21.38,9,inicio,alto,1.6258,0.7514498829841614
+CAMPAING_TEST,91,18,P0633,SKU0633,Umbra,Economico,Fragancias,ambiental,maduro,0,0,Catalogo destacado,26.38,9,inicio,alto,1.6258,0.7514498829841614
+CAMPAING_TEST,91,18,P0764,SKU0764,Aurea,Medio,Fragancias,body_mist,declive,0,0,Precio especial,27.84,9,inicio,alto,1.6258,0.7514498829841614
+CAMPAING_TEST,91,18,P0923,SKU0923,Umbra,Premium,Belleza,maquillaje,maduro,0,0,Precio especial,22.25,9,inicio,alto,1.6258,0.7514498829841614
+CAMPAING_TEST,91,18,P1173,SKU1173,Forma,Medio,Fragancias,perfume_mujer,maduro,0,0,Precio especial,28.36,9,inicio,alto,1.6258,0.7514498829841614
+CAMPAING_TEST,91,18,P0004,SKU0004,AlbaNova,Economico,Fragancias,ambiental,maduro,0,0,Lanzamiento,24.0,10,inicio,alto,1.6134,0.7514498829841614
+CAMPAING_TEST,91,18,P0063,SKU0063,Fiora,Medio,Cuidado Personal,capilar,declive,0,0,Catalogo destacado,23.91,10,inicio,alto,1.6134,0.7514498829841614
+CAMPAING_TEST,91,18,P0106,SKU0106,Umbra,Premium,Hogar,textiles,maduro,0,0,Catalogo destacado,18.12,10,inicio,alto,1.6134,0.7514498829841614
+CAMPAING_TEST,91,18,P0322,SKU0322,Dalia,Medio,Cuidado Personal,corporal,nuevo,0,1,Regalo con compra,20.0,10,inicio,alto,1.6134,0.7514498829841614
+CAMPAING_TEST,91,18,P0404,SKU0404,Quira,Premium,Belleza,skincare,maduro,0,0,Lanzamiento,22.51,10,inicio,alto,1.6134,0.7514498829841614
+CAMPAING_TEST,91,18,P0525,SKU0525,Liria,Premium,Fragancias,perfume_mujer,maduro,0,0,Catalogo destacado,19.65,10,inicio,alto,1.6134,0.7514498829841614
+CAMPAING_TEST,91,18,P0592,SKU0592,Hera,Lujo,Belleza,maquillaje,maduro,0,0,Regalo con compra,15.08,10,inicio,alto,1.6134,0.7514498829841614
+CAMPAING_TEST,91,18,P0620,SKU0620,Koral,Economico,Cuidado Personal,corporal,crecimiento,0,0,Lanzamiento,24.0,10,inicio,alto,1.6134,0.7514498829841614
+CAMPAING_TEST,91,18,P0671,SKU0671,Terra,Medio,Cuidado Personal,capilar,maduro,0,0,Catalogo destacado,22.62,10,inicio,alto,1.6134,0.7514498829841614
+CAMPAING_TEST,91,18,P0782,SKU0782,Dalia,Medio,Fragancias,body_mist,maduro,0,0,Precio especial,27.9,10,inicio,alto,1.6134,0.7514498829841614
+CAMPAING_TEST,91,18,P0836,SKU0836,Umbra,Medio,Belleza,cabello,maduro,0,0,Descuento directo,31.1,10,inicio,alto,1.6134,0.7514498829841614
+CAMPAING_TEST,91,18,P0888,SKU0888,Ikal,Medio,Fragancias,sets,maduro,0,0,Precio especial,26.64,10,inicio,alto,1.6134,0.7514498829841614
+CAMPAING_TEST,91,18,P1040,SKU1040,Umbra,Medio,Moda,temporada,crecimiento,0,0,Catalogo destacado,22.81,10,inicio,alto,1.6134,0.7514498829841614
+CAMPAING_TEST,91,18,P1123,SKU1123,Essenza,Medio,Cuidado Personal,oral,declive,0,0,Lanzamiento,24.0,10,inicio,alto,1.6134,0.7514498829841614
+CAMPAING_TEST,91,18,P0074,SKU0074,Liria,Premium,Fragancias,perfume_hombre,maduro,0,0,Regalo con compra,17.05,11,inicio,alto,1.6011,0.7514498829841614
+CAMPAING_TEST,91,18,P0125,SKU0125,AlbaNova,Economico,Fragancias,body_mist,declive,0,0,Regalo con compra,20.0,11,inicio,alto,1.6011,0.7514498829841614
+CAMPAING_TEST,91,18,P0206,SKU0206,Ritual,Economico,Fragancias,sets,maduro,0,0,Precio especial,30.98,11,inicio,alto,1.6011,0.7514498829841614
+CAMPAING_TEST,91,18,P0264,SKU0264,CasaViva,Medio,Belleza,brochas,maduro,0,0,Regalo con compra,20.0,11,inicio,alto,1.6011,0.7514498829841614
+CAMPAING_TEST,91,18,P0326,SKU0326,Oasis,Medio,Cuidado Personal,higiene,maduro,0,0,Precio especial,26.43,11,inicio,alto,1.6011,0.7514498829841614
+CAMPAING_TEST,91,18,P0457,SKU0457,Brilla,Premium,Salud,suplementos,nuevo,0,1,Lanzamiento,20.79,11,inicio,alto,1.6011,0.7514498829841614
+CAMPAING_TEST,91,18,P0458,SKU0458,Marea,Medio,Belleza,unas,maduro,0,0,Lanzamiento,24.0,11,inicio,alto,1.6011,0.7514498829841614
+CAMPAING_TEST,91,18,P0507,SKU0507,Hera,Medio,Fragancias,ambiental,declive,0,0,Catalogo destacado,22.31,11,inicio,alto,1.6011,0.7514498829841614
+CAMPAING_TEST,91,18,P0601,SKU0601,Fiora,Premium,Fragancias,body_mist,declive,0,0,Lanzamiento,20.12,11,inicio,alto,1.6011,0.7514498829841614
+CAMPAING_TEST,91,18,P0609,SKU0609,Marea,Medio,Cuidado Personal,higiene,crecimiento,0,0,Descuento directo,30.97,11,inicio,alto,1.6011,0.7514498829841614
+CAMPAING_TEST,91,18,P0875,SKU0875,Dalia,Premium,Fragancias,perfume_hombre,maduro,0,0,Lanzamiento,21.26,11,inicio,alto,1.6011,0.7514498829841614
+CAMPAING_TEST,91,18,P0890,SKU0890,AlbaNova,Premium,Cuidado Personal,oral,maduro,0,0,Catalogo destacado,20.07,11,inicio,alto,1.6011,0.7514498829841614
+CAMPAING_TEST,91,18,P0968,SKU0968,Savia,Premium,Fragancias,sets,maduro,0,0,Descuento directo,28.65,11,inicio,alto,1.6011,0.7514498829841614
+CAMPAING_TEST,91,18,P1072,SKU1072,Glamora,Premium,Salud,botiquin,crecimiento,0,0,Lanzamiento,19.11,11,inicio,alto,1.6011,0.7514498829841614
+CAMPAING_TEST,91,18,P0045,SKU0045,Prisma,Medio,Cuidado Personal,capilar,crecimiento,0,0,Lanzamiento,24.0,12,inicio,alto,1.5887,0.7514498829841614
+CAMPAING_TEST,91,18,P0095,SKU0095,NaturaSol,Medio,Cuidado Personal,oral,maduro,0,0,Catalogo destacado,22.58,12,inicio,alto,1.5887,0.7514498829841614
+CAMPAING_TEST,91,18,P0162,SKU0162,Vera,Premium,Belleza,unas,declive,0,0,Lanzamiento,21.94,12,inicio,alto,1.5887,0.7514498829841614
+CAMPAING_TEST,91,18,P0262,SKU0262,Liria,Premium,Belleza,brochas,maduro,0,0,Precio especial,22.78,12,inicio,alto,1.5887,0.7514498829841614
+CAMPAING_TEST,91,18,P0275,SKU0275,Dalia,Economico,Belleza,maquillaje,maduro,0,0,Lanzamiento,24.0,12,inicio,alto,1.5887,0.7514498829841614
+CAMPAING_TEST,91,18,P0381,SKU0381,Prisma,Medio,Cuidado Personal,dermocuidado,crecimiento,0,0,Catalogo destacado,24.52,12,inicio,alto,1.5887,0.7514498829841614
+CAMPAING_TEST,91,18,P0464,SKU0464,Hera,Premium,Belleza,unas,declive,0,0,Catalogo destacado,18.52,12,inicio,alto,1.5887,0.7514498829841614
+CAMPAING_TEST,91,18,P0516,SKU0516,Glamora,Premium,Fragancias,body_mist,maduro,0,0,Regalo con compra,16.8,12,inicio,alto,1.5887,0.7514498829841614
+CAMPAING_TEST,91,18,P0662,SKU0662,Ritual,Medio,Salud,bienestar,crecimiento,0,0,Catalogo destacado,21.24,12,inicio,alto,1.5887,0.7514498829841614
+CAMPAING_TEST,91,18,P0717,SKU0717,Vera,Medio,Cuidado Personal,dermocuidado,maduro,0,0,Catalogo destacado,21.89,12,inicio,alto,1.5887,0.7514498829841614
+CAMPAING_TEST,91,18,P0723,SKU0723,Glamora,Premium,Cuidado Personal,capilar,declive,0,0,Precio especial,24.0,12,inicio,alto,1.5887,0.7514498829841614
+CAMPAING_TEST,91,18,P0905,SKU0905,Koral,Premium,Cuidado Personal,corporal,declive,0,0,Lanzamiento,20.01,12,inicio,alto,1.5887,0.7514498829841614
+CAMPAING_TEST,91,18,P1001,SKU1001,Essenza,Medio,Belleza,skincare,maduro,0,0,Catalogo destacado,22.53,12,inicio,alto,1.5887,0.7514498829841614
+CAMPAING_TEST,91,18,P1126,SKU1126,Glamora,Premium,Alimentos,saludables,crecimiento,0,0,Lanzamiento,19.48,12,inicio,alto,1.5887,0.7514498829841614
+CAMPAING_TEST,91,18,P0133,SKU0133,Koral,Medio,Belleza,maquillaje,maduro,0,0,Precio especial,27.51,13,inicio,alto,1.5763,0.7514498829841614
+CAMPAING_TEST,91,18,P0160,SKU0160,Forma,Medio,Belleza,maquillaje,maduro,0,0,Lanzamiento,24.0,13,inicio,alto,1.5763,0.7514498829841614
+CAMPAING_TEST,91,18,P0164,SKU0164,Essenza,Premium,Fragancias,ambiental,declive,0,0,Descuento directo,27.21,13,inicio,alto,1.5763,0.7514498829841614
+CAMPAING_TEST,91,18,P0438,SKU0438,AlbaNova,Medio,Cuidado Personal,capilar,declive,0,0,Lanzamiento,24.0,13,inicio,alto,1.5763,0.7514498829841614
+CAMPAING_TEST,91,18,P0510,SKU0510,Essenza,Medio,Fragancias,perfume_hombre,declive,0,0,Descuento directo,32.42,13,inicio,alto,1.5763,0.7514498829841614
+CAMPAING_TEST,91,18,P0522,SKU0522,Umbra,Economico,Fragancias,ambiental,declive,0,0,Catalogo destacado,25.88,13,inicio,alto,1.5763,0.7514498829841614
+CAMPAING_TEST,91,18,P0569,SKU0569,Dalia,Premium,Accesorios,relojes,maduro,0,0,Regalo con compra,17.21,13,inicio,alto,1.5763,0.7514498829841614
+CAMPAING_TEST,91,18,P0578,SKU0578,Oasis,Premium,Belleza,unas,crecimiento,0,0,Lanzamiento,21.45,13,inicio,alto,1.5763,0.7514498829841614
+CAMPAING_TEST,91,18,P0770,SKU0770,Brilla,Premium,Cuidado Personal,dermocuidado,maduro,0,0,Catalogo destacado,19.09,13,inicio,alto,1.5763,0.7514498829841614
+CAMPAING_TEST,91,18,P0825,SKU0825,Hera,Medio,Belleza,brochas,maduro,0,0,Catalogo destacado,22.96,13,inicio,alto,1.5763,0.7514498829841614
+CAMPAING_TEST,91,18,P0838,SKU0838,Fiora,Medio,Belleza,skincare,maduro,0,0,Precio especial,26.02,13,inicio,alto,1.5763,0.7514498829841614
+CAMPAING_TEST,91,18,P1006,SKU1006,Fiora,Premium,Cuidado Personal,higiene,maduro,0,0,Catalogo destacado,19.88,13,inicio,alto,1.5763,0.7514498829841614
+CAMPAING_TEST,91,18,P1023,SKU1023,Oasis,Medio,Fragancias,perfume_hombre,maduro,0,0,Lanzamiento,24.0,13,inicio,alto,1.5763,0.7514498829841614
+CAMPAING_TEST,91,18,P1171,SKU1171,Yara,Medio,Belleza,cabello,maduro,0,0,Lanzamiento,24.0,13,inicio,alto,1.5763,0.7514498829841614
+CAMPAING_TEST,91,18,P0033,SKU0033,Juno,Medio,Belleza,unas,declive,0,0,Lanzamiento,24.0,14,inicio,alto,1.5639,0.7514498829841614
+CAMPAING_TEST,91,18,P0059,SKU0059,CasaViva,Premium,Cuidado Personal,higiene,declive,0,0,Precio especial,23.57,14,inicio,alto,1.5639,0.7514498829841614
+CAMPAING_TEST,91,18,P0285,SKU0285,Dalia,Medio,Cuidado Personal,oral,crecimiento,0,0,Catalogo destacado,21.96,14,inicio,alto,1.5639,0.7514498829841614
+CAMPAING_TEST,91,18,P0309,SKU0309,Liria,Economico,Fragancias,body_mist,maduro,0,0,Lanzamiento,24.0,14,inicio,alto,1.5639,0.7514498829841614
+CAMPAING_TEST,91,18,P0317,SKU0317,Ikal,Medio,Belleza,maquillaje,maduro,0,0,Regalo con compra,20.0,14,inicio,alto,1.5639,0.7514498829841614
+CAMPAING_TEST,91,18,P0328,SKU0328,Vera,Medio,Alimentos,snacks,crecimiento,0,0,Lanzamiento,22.08,14,inicio,alto,1.5639,0.7514498829841614
+CAMPAING_TEST,91,18,P0463,SKU0463,Vera,Medio,Belleza,cabello,maduro,0,0,Catalogo destacado,24.28,14,inicio,alto,1.5639,0.7514498829841614
+CAMPAING_TEST,91,18,P0669,SKU0669,Croma,Medio,Fragancias,sets,maduro,0,0,Regalo con compra,20.0,14,inicio,alto,1.5639,0.7514498829841614
+CAMPAING_TEST,91,18,P0774,SKU0774,Brilla,Premium,Cuidado Personal,dermocuidado,maduro,0,0,Catalogo destacado,19.93,14,inicio,alto,1.5639,0.7514498829841614
+CAMPAING_TEST,91,18,P0786,SKU0786,Essenza,Premium,Fragancias,perfume_mujer,maduro,0,0,Regalo con compra,17.43,14,inicio,alto,1.5639,0.7514498829841614
+CAMPAING_TEST,91,18,P1029,SKU1029,Dalia,Economico,Fragancias,body_mist,maduro,0,0,Catalogo destacado,26.5,14,inicio,alto,1.5639,0.7514498829841614
+CAMPAING_TEST,91,18,P1097,SKU1097,Koral,Lujo,Belleza,unas,maduro,0,0,Catalogo destacado,15.7,14,inicio,alto,1.5639,0.7514498829841614
+CAMPAING_TEST,91,18,P1101,SKU1101,Brilla,Premium,Belleza,unas,declive,0,0,Catalogo destacado,19.1,14,inicio,alto,1.5639,0.7514498829841614
+CAMPAING_TEST,91,18,P1104,SKU1104,Vera,Medio,Fragancias,perfume_mujer,maduro,0,0,Catalogo destacado,24.35,14,inicio,alto,1.5639,0.7514498829841614
+CAMPAING_TEST,91,18,P0210,SKU0210,Ikal,Medio,Cuidado Personal,dermocuidado,maduro,0,0,Descuento directo,29.8,15,inicio,alto,1.5515,0.7514498829841614
+CAMPAING_TEST,91,18,P0320,SKU0320,Umbra,Premium,Belleza,maquillaje,maduro,0,0,Catalogo destacado,19.35,15,inicio,alto,1.5515,0.7514498829841614
+CAMPAING_TEST,91,18,P0451,SKU0451,Zafira,Medio,Fragancias,perfume_hombre,maduro,0,0,Lanzamiento,24.0,15,inicio,alto,1.5515,0.7514498829841614
+CAMPAING_TEST,91,18,P0598,SKU0598,NaturaSol,Medio,Cuidado Personal,dermocuidado,maduro,0,0,Catalogo destacado,22.95,15,inicio,alto,1.5515,0.7514498829841614
+CAMPAING_TEST,91,18,P0612,SKU0612,Domo,Medio,Cuidado Personal,oral,maduro,0,0,Descuento directo,31.83,15,inicio,alto,1.5515,0.7514498829841614
+CAMPAING_TEST,91,18,P0649,SKU0649,Vera,Medio,Belleza,maquillaje,crecimiento,0,0,Precio especial,26.06,15,inicio,alto,1.5515,0.7514498829841614
+CAMPAING_TEST,91,18,P0667,SKU0667,Juno,Medio,Belleza,maquillaje,maduro,0,0,Lanzamiento,24.0,15,inicio,alto,1.5515,0.7514498829841614
+CAMPAING_TEST,91,18,P0672,SKU0672,Forma,Medio,Fragancias,ambiental,nuevo,0,1,Regalo con compra,20.0,15,inicio,alto,1.5515,0.7514498829841614
+CAMPAING_TEST,91,18,P0697,SKU0697,Dalia,Medio,Belleza,maquillaje,declive,0,0,Regalo con compra,20.0,15,inicio,alto,1.5515,0.7514498829841614
+CAMPAING_TEST,91,18,P0756,SKU0756,Ritual,Medio,Cuidado Personal,corporal,maduro,0,0,Regalo con compra,20.0,15,inicio,alto,1.5515,0.7514498829841614
+CAMPAING_TEST,91,18,P0762,SKU0762,Essenza,Premium,Belleza,brochas,maduro,0,0,Descuento directo,25.97,15,inicio,alto,1.5515,0.7514498829841614
+CAMPAING_TEST,91,18,P0837,SKU0837,Prisma,Medio,Belleza,cabello,maduro,0,0,Catalogo destacado,24.2,15,inicio,alto,1.5515,0.7514498829841614
+CAMPAING_TEST,91,18,P0889,SKU0889,Dalia,Medio,Cuidado Personal,dermocuidado,maduro,0,0,Lanzamiento,24.0,15,inicio,alto,1.5515,0.7514498829841614
+CAMPAING_TEST,91,18,P1103,SKU1103,Savia,Economico,Belleza,maquillaje,crecimiento,0,0,Lanzamiento,24.0,15,inicio,alto,1.5515,0.7514498829841614
+CAMPAING_TEST,91,18,P0001,SKU0001,Marea,Premium,Cuidado Personal,higiene,crecimiento,0,0,Regalo con compra,16.48,16,inicio,alto,1.5391,0.7514498829841614
+CAMPAING_TEST,91,18,P0018,SKU0018,Fiora,Medio,Cuidado Personal,dermocuidado,maduro,0,0,Lanzamiento,24.0,16,inicio,alto,1.5391,0.7514498829841614
+CAMPAING_TEST,91,18,P0147,SKU0147,Fiora,Medio,Belleza,brochas,maduro,0,0,Lanzamiento,24.0,16,inicio,alto,1.5391,0.7514498829841614
+CAMPAING_TEST,91,18,P0426,SKU0426,Brilla,Lujo,Cuidado Personal,oral,declive,0,0,Catalogo destacado,14.64,16,inicio,alto,1.5391,0.7514498829841614
+CAMPAING_TEST,91,18,P0497,SKU0497,Terra,Premium,Cuidado Personal,oral,declive,0,0,Lanzamiento,22.55,16,inicio,alto,1.5391,0.7514498829841614
+CAMPAING_TEST,91,18,P0581,SKU0581,Marea,Premium,Fragancias,body_mist,declive,0,0,Lanzamiento,21.55,16,inicio,alto,1.5391,0.7514498829841614
+CAMPAING_TEST,91,18,P0593,SKU0593,Ikal,Medio,Moda,ropa_interior,crecimiento,0,0,Lanzamiento,24.0,16,inicio,alto,1.5391,0.7514498829841614
+CAMPAING_TEST,91,18,P0729,SKU0729,Savia,Medio,Belleza,unas,crecimiento,0,0,Regalo con compra,20.0,16,inicio,alto,1.5391,0.7514498829841614
+CAMPAING_TEST,91,18,P0733,SKU0733,Fiora,Lujo,Belleza,unas,maduro,0,0,Catalogo destacado,15.84,16,inicio,alto,1.5391,0.7514498829841614
+CAMPAING_TEST,91,18,P0794,SKU0794,Essenza,Premium,Cuidado Personal,corporal,maduro,0,0,Precio especial,22.17,16,inicio,alto,1.5391,0.7514498829841614
+CAMPAING_TEST,91,18,P0921,SKU0921,Terra,Economico,Fragancias,body_mist,crecimiento,0,0,Lanzamiento,24.0,16,inicio,alto,1.5391,0.7514498829841614
+CAMPAING_TEST,91,18,P0945,SKU0945,CasaViva,Economico,Cuidado Personal,oral,declive,0,0,Catalogo destacado,24.59,16,inicio,alto,1.5391,0.7514498829841614
+CAMPAING_TEST,91,18,P1041,SKU1041,Quira,Medio,Belleza,skincare,maduro,0,0,Precio especial,27.08,16,inicio,alto,1.5391,0.7514498829841614
+CAMPAING_TEST,91,18,P1128,SKU1128,Glamora,Premium,Cuidado Personal,capilar,maduro,0,0,Catalogo destacado,18.11,16,inicio,alto,1.5391,0.7514498829841614
+CAMPAING_TEST,91,18,P0003,SKU0003,CasaViva,Medio,Fragancias,body_mist,maduro,0,0,Regalo con compra,20.0,17,inicio,alto,1.5267,0.7514498829841614
+CAMPAING_TEST,91,18,P0110,SKU0110,Prisma,Medio,Fragancias,sets,maduro,0,0,Regalo con compra,19.65,17,inicio,alto,1.5267,0.7514498829841614
+CAMPAING_TEST,91,18,P0253,SKU0253,Brilla,Premium,Moda,ropa_interior,crecimiento,0,0,Precio especial,22.75,17,inicio,alto,1.5267,0.7514498829841614
+CAMPAING_TEST,91,18,P0331,SKU0331,Savia,Premium,Fragancias,perfume_mujer,declive,0,0,Catalogo destacado,19.42,17,inicio,alto,1.5267,0.7514498829841614
+CAMPAING_TEST,91,18,P0332,SKU0332,Juno,Medio,Fragancias,ambiental,maduro,0,0,Lanzamiento,24.0,17,inicio,alto,1.5267,0.7514498829841614
+CAMPAING_TEST,91,18,P0432,SKU0432,Vera,Medio,Belleza,maquillaje,declive,0,0,Lanzamiento,24.0,17,inicio,alto,1.5267,0.7514498829841614
+CAMPAING_TEST,91,18,P0534,SKU0534,Koral,Medio,Belleza,brochas,maduro,0,0,Catalogo destacado,24.03,17,inicio,alto,1.5267,0.7514498829841614
+CAMPAING_TEST,91,18,P0545,SKU0545,Hera,Economico,Fragancias,ambiental,declive,0,0,Precio especial,30.35,17,inicio,alto,1.5267,0.7514498829841614
+CAMPAING_TEST,91,18,P0698,SKU0698,NaturaSol,Premium,Moda,ropa_mujer,crecimiento,0,0,Lanzamiento,20.46,17,inicio,alto,1.5267,0.7514498829841614
+CAMPAING_TEST,91,18,P0724,SKU0724,Dalia,Premium,Cuidado Personal,capilar,maduro,0,0,Catalogo destacado,18.93,17,inicio,alto,1.5267,0.7514498829841614
+CAMPAING_TEST,91,18,P0766,SKU0766,Vera,Premium,Fragancias,body_mist,maduro,0,0,Catalogo destacado,19.19,17,inicio,alto,1.5267,0.7514498829841614
+CAMPAING_TEST,91,18,P0805,SKU0805,AlbaNova,Premium,Belleza,maquillaje,maduro,0,0,Catalogo destacado,19.4,17,inicio,alto,1.5267,0.7514498829841614
+CAMPAING_TEST,91,18,P0964,SKU0964,Glamora,Premium,Cuidado Personal,higiene,maduro,0,0,Precio especial,24.08,17,inicio,alto,1.5267,0.7514498829841614
+CAMPAING_TEST,91,18,P0977,SKU0977,Essenza,Premium,Moda,calzado,maduro,0,0,Lanzamiento,19.8,17,inicio,alto,1.5267,0.7514498829841614
+CAMPAING_TEST,91,18,P0021,SKU0021,Fiora,Lujo,Cuidado Personal,higiene,nuevo,0,1,Catalogo destacado,15.61,18,inicio,alto,1.5143,0.7514498829841614
+CAMPAING_TEST,91,18,P0056,SKU0056,Dalia,Premium,Hogar,organizacion,crecimiento,0,0,Lanzamiento,19.04,18,inicio,alto,1.5143,0.7514498829841614
+CAMPAING_TEST,91,18,P0085,SKU0085,Quira,Premium,Fragancias,sets,maduro,0,0,Precio especial,23.64,18,inicio,alto,1.5143,0.7514498829841614
+CAMPAING_TEST,91,18,P0216,SKU0216,Glamora,Premium,Cuidado Personal,capilar,maduro,0,0,Precio especial,23.96,18,inicio,alto,1.5143,0.7514498829841614
+CAMPAING_TEST,91,18,P0277,SKU0277,Umbra,Medio,Belleza,unas,maduro,0,0,Catalogo destacado,23.6,18,inicio,alto,1.5143,0.7514498829841614
+CAMPAING_TEST,91,18,P0563,SKU0563,Glamora,Lujo,Cuidado Personal,oral,nuevo,0,1,Lanzamiento,17.92,18,inicio,alto,1.5143,0.7514498829841614
+CAMPAING_TEST,91,18,P0587,SKU0587,Ikal,Medio,Cuidado Personal,corporal,maduro,0,0,Precio especial,27.04,18,inicio,alto,1.5143,0.7514498829841614
+CAMPAING_TEST,91,18,P0761,SKU0761,Hera,Medio,Cuidado Personal,capilar,maduro,0,0,Descuento directo,32.15,18,inicio,alto,1.5143,0.7514498829841614
+CAMPAING_TEST,91,18,P0855,SKU0855,Hera,Medio,Fragancias,ambiental,maduro,0,0,Descuento directo,33.0,18,inicio,alto,1.5143,0.7514498829841614
+CAMPAING_TEST,91,18,P0884,SKU0884,Ikal,Medio,Cuidado Personal,higiene,crecimiento,0,0,Precio especial,27.26,18,inicio,alto,1.5143,0.7514498829841614
+CAMPAING_TEST,91,18,P0909,SKU0909,Ikal,Medio,Cuidado Personal,corporal,maduro,0,0,Regalo con compra,20.0,18,inicio,alto,1.5143,0.7514498829841614
+CAMPAING_TEST,91,18,P0926,SKU0926,Marea,Premium,Fragancias,sets,maduro,0,0,Catalogo destacado,20.39,18,inicio,alto,1.5143,0.7514498829841614
+CAMPAING_TEST,91,18,P0932,SKU0932,Savia,Premium,Cuidado Personal,higiene,declive,0,0,Catalogo destacado,19.49,18,inicio,alto,1.5143,0.7514498829841614
+CAMPAING_TEST,91,18,P1138,SKU1138,Brilla,Medio,Belleza,unas,maduro,0,0,Lanzamiento,23.76,18,inicio,alto,1.5143,0.7514498829841614
+CAMPAING_TEST,91,18,P0091,SKU0091,Glamora,Economico,Fragancias,body_mist,declive,0,0,Regalo con compra,20.0,19,inicio,alto,1.5019,0.7514498829841614
+CAMPAING_TEST,91,18,P0169,SKU0169,Koral,Medio,Fragancias,perfume_mujer,maduro,0,0,Catalogo destacado,24.47,19,inicio,alto,1.5019,0.7514498829841614
+CAMPAING_TEST,91,18,P0176,SKU0176,Terra,Medio,Fragancias,body_mist,crecimiento,0,0,Precio especial,27.53,19,inicio,alto,1.5019,0.7514498829841614
+CAMPAING_TEST,91,18,P0201,SKU0201,Essenza,Medio,Belleza,unas,maduro,0,0,Catalogo destacado,24.68,19,inicio,alto,1.5019,0.7514498829841614
+CAMPAING_TEST,91,18,P0343,SKU0343,AlbaNova,Medio,Fragancias,ambiental,maduro,0,0,Catalogo destacado,23.62,19,inicio,alto,1.5019,0.7514498829841614
+CAMPAING_TEST,91,18,P0387,SKU0387,CasaViva,Premium,Belleza,unas,maduro,0,0,Precio especial,23.53,19,inicio,alto,1.5019,0.7514498829841614
+CAMPAING_TEST,91,18,P0493,SKU0493,Brilla,Premium,Belleza,cabello,declive,0,0,Lanzamiento,21.51,19,inicio,alto,1.5019,0.7514498829841614
+CAMPAING_TEST,91,18,P0565,SKU0565,Hera,Medio,Cuidado Personal,capilar,maduro,0,0,Lanzamiento,24.0,19,inicio,alto,1.5019,0.7514498829841614
+CAMPAING_TEST,91,18,P0629,SKU0629,Fiora,Premium,Belleza,cabello,maduro,0,0,Catalogo destacado,18.8,19,inicio,alto,1.5019,0.7514498829841614
+CAMPAING_TEST,91,18,P0665,SKU0665,Hera,Premium,Accesorios,joyeria,maduro,0,0,Catalogo destacado,19.2,19,inicio,alto,1.5019,0.7514498829841614
+CAMPAING_TEST,91,18,P0816,SKU0816,Glamora,Premium,Cuidado Personal,capilar,maduro,0,0,Catalogo destacado,19.4,19,inicio,alto,1.5019,0.7514498829841614
+CAMPAING_TEST,91,18,P0853,SKU0853,Essenza,Lujo,Belleza,maquillaje,maduro,0,0,Descuento directo,25.55,19,inicio,alto,1.5019,0.7514498829841614
+CAMPAING_TEST,91,18,P1142,SKU1142,Glamora,Economico,Cuidado Personal,oral,crecimiento,0,0,Catalogo destacado,26.05,19,inicio,alto,1.5019,0.7514498829841614
+CAMPAING_TEST,91,18,P1152,SKU1152,Brilla,Premium,Belleza,unas,maduro,0,0,Regalo con compra,16.94,19,inicio,alto,1.5019,0.7514498829841614
+CAMPAING_TEST,91,18,P0077,SKU0077,Ikal,Premium,Cuidado Personal,higiene,maduro,0,0,Regalo con compra,17.41,20,inicio,alto,1.4895,0.7514498829841614
+CAMPAING_TEST,91,18,P0117,SKU0117,Ikal,Economico,Belleza,skincare,maduro,0,0,Regalo con compra,20.0,20,inicio,alto,1.4895,0.7514498829841614
+CAMPAING_TEST,91,18,P0123,SKU0123,Hera,Medio,Fragancias,body_mist,maduro,0,0,Descuento directo,30.57,20,inicio,alto,1.4895,0.7514498829841614
+CAMPAING_TEST,91,18,P0231,SKU0231,Glamora,Economico,Belleza,maquillaje,nuevo,0,1,Lanzamiento,24.0,20,inicio,alto,1.4895,0.7514498829841614
+CAMPAING_TEST,91,18,P0280,SKU0280,Vera,Premium,Belleza,skincare,maduro,0,0,Lanzamiento,22.25,20,inicio,alto,1.4895,0.7514498829841614
+CAMPAING_TEST,91,18,P0368,SKU0368,Vera,Medio,Cuidado Personal,oral,nuevo,0,1,Lanzamiento,24.0,20,inicio,alto,1.4895,0.7514498829841614
+CAMPAING_TEST,91,18,P0393,SKU0393,Dalia,Economico,Cuidado Personal,higiene,nuevo,0,1,Lanzamiento,24.0,20,inicio,alto,1.4895,0.7514498829841614
+CAMPAING_TEST,91,18,P0467,SKU0467,Juno,Premium,Salud,suplementos,crecimiento,0,0,Descuento directo,26.18,20,inicio,alto,1.4895,0.7514498829841614
+CAMPAING_TEST,91,18,P0596,SKU0596,Koral,Medio,Belleza,maquillaje,maduro,0,0,Catalogo destacado,22.0,20,inicio,alto,1.4895,0.7514498829841614
+CAMPAING_TEST,91,18,P0679,SKU0679,Koral,Economico,Belleza,maquillaje,maduro,0,0,Lanzamiento,24.0,20,inicio,alto,1.4895,0.7514498829841614
+CAMPAING_TEST,91,18,P0743,SKU0743,NaturaSol,Premium,Cuidado Personal,corporal,maduro,0,0,Catalogo destacado,17.68,20,inicio,alto,1.4895,0.7514498829841614
+CAMPAING_TEST,91,18,P0832,SKU0832,CasaViva,Medio,Cuidado Personal,higiene,declive,0,0,Catalogo destacado,21.75,20,inicio,alto,1.4895,0.7514498829841614
+CAMPAING_TEST,91,18,P0920,SKU0920,Ikal,Medio,Cuidado Personal,oral,declive,0,0,Lanzamiento,24.0,20,inicio,alto,1.4895,0.7514498829841614
+CAMPAING_TEST,91,18,P0966,SKU0966,Glamora,Premium,Salud,suplementos,crecimiento,0,0,Catalogo destacado,17.39,20,inicio,alto,1.4895,0.7514498829841614
+CAMPAING_TEST,91,18,P0071,SKU0071,Marea,Lujo,Fragancias,perfume_hombre,crecimiento,0,0,Descuento directo,24.88,21,inicio,alto,1.4771,0.7514498829841614
+CAMPAING_TEST,91,18,P0234,SKU0234,Forma,Medio,Cuidado Personal,higiene,crecimiento,0,0,Lanzamiento,24.0,21,inicio,alto,1.4771,0.7514498829841614
+CAMPAING_TEST,91,18,P0306,SKU0306,Forma,Medio,Cuidado Personal,capilar,maduro,0,0,Catalogo destacado,23.23,21,inicio,alto,1.4771,0.7514498829841614
+CAMPAING_TEST,91,18,P0364,SKU0364,AlbaNova,Medio,Cuidado Personal,oral,crecimiento,0,0,Descuento directo,31.11,21,inicio,alto,1.4771,0.7514498829841614
+CAMPAING_TEST,91,18,P0401,SKU0401,Glamora,Medio,Cuidado Personal,capilar,declive,0,0,Lanzamiento,24.0,21,inicio,alto,1.4771,0.7514498829841614
+CAMPAING_TEST,91,18,P0513,SKU0513,AlbaNova,Premium,Fragancias,perfume_hombre,maduro,0,0,Precio especial,24.09,21,inicio,alto,1.4771,0.7514498829841614
+CAMPAING_TEST,91,18,P0566,SKU0566,Forma,Medio,Fragancias,ambiental,declive,0,0,Descuento directo,31.2,21,inicio,alto,1.4771,0.7514498829841614
+CAMPAING_TEST,91,18,P0608,SKU0608,Essenza,Medio,Moda,ropa_mujer,nuevo,0,1,Lanzamiento,23.68,21,inicio,alto,1.4771,0.7514498829841614
+CAMPAING_TEST,91,18,P0699,SKU0699,AlbaNova,Premium,Cuidado Personal,oral,maduro,0,0,Precio especial,22.27,21,inicio,alto,1.4771,0.7514498829841614
+CAMPAING_TEST,91,18,P0827,SKU0827,Essenza,Medio,Cuidado Personal,higiene,maduro,0,0,Catalogo destacado,22.52,21,inicio,alto,1.4771,0.7514498829841614
+CAMPAING_TEST,91,18,P0956,SKU0956,Hera,Premium,Belleza,maquillaje,maduro,0,0,Catalogo destacado,19.84,21,inicio,alto,1.4771,0.7514498829841614
+CAMPAING_TEST,91,18,P0959,SKU0959,AlbaNova,Premium,Cuidado Personal,higiene,maduro,0,0,Descuento directo,26.1,21,inicio,alto,1.4771,0.7514498829841614
+CAMPAING_TEST,91,18,P1114,SKU1114,Marea,Medio,Fragancias,perfume_hombre,maduro,0,0,Lanzamiento,24.0,21,inicio,alto,1.4771,0.7514498829841614
+CAMPAING_TEST,91,18,P1186,SKU1186,Fiora,Medio,Fragancias,perfume_hombre,declive,0,0,Lanzamiento,24.0,21,inicio,alto,1.4771,0.7514498829841614
+CAMPAING_TEST,91,18,P0190,SKU0190,Marea,Medio,Accesorios,bolsas,nuevo,0,1,Catalogo destacado,20.81,22,inicio,alto,1.4647,0.7514498829841614
+CAMPAING_TEST,91,18,P0202,SKU0202,Hera,Premium,Fragancias,perfume_mujer,maduro,0,0,Lanzamiento,20.46,22,inicio,alto,1.4647,0.7514498829841614
+CAMPAING_TEST,91,18,P0225,SKU0225,Glamora,Premium,Cuidado Personal,corporal,maduro,0,0,Regalo con compra,17.85,22,inicio,alto,1.4647,0.7514498829841614
+CAMPAING_TEST,91,18,P0477,SKU0477,Terra,Medio,Fragancias,body_mist,maduro,0,0,Lanzamiento,24.0,22,inicio,alto,1.4647,0.7514498829841614
+CAMPAING_TEST,91,18,P0546,SKU0546,AlbaNova,Medio,Cuidado Personal,dermocuidado,maduro,0,0,Lanzamiento,24.0,22,inicio,alto,1.4647,0.7514498829841614
+CAMPAING_TEST,91,18,P0584,SKU0584,Dalia,Economico,Cuidado Personal,oral,nuevo,0,1,Regalo con compra,20.0,22,inicio,alto,1.4647,0.7514498829841614
+CAMPAING_TEST,91,18,P0589,SKU0589,AlbaNova,Economico,Fragancias,perfume_mujer,crecimiento,0,0,Catalogo destacado,24.51,22,inicio,alto,1.4647,0.7514498829841614
+CAMPAING_TEST,91,18,P0776,SKU0776,Domo,Medio,Belleza,cabello,crecimiento,0,0,Precio especial,27.18,22,inicio,alto,1.4647,0.7514498829841614
+CAMPAING_TEST,91,18,P0849,SKU0849,CasaViva,Medio,Hogar,cocina,maduro,0,0,Lanzamiento,23.55,22,inicio,alto,1.4647,0.7514498829841614
+CAMPAING_TEST,91,18,P0870,SKU0870,Essenza,Premium,Fragancias,ambiental,maduro,0,0,Descuento directo,27.55,22,inicio,alto,1.4647,0.7514498829841614
+CAMPAING_TEST,91,18,P0973,SKU0973,Ritual,Medio,Belleza,unas,maduro,0,0,Precio especial,27.46,22,inicio,alto,1.4647,0.7514498829841614
+CAMPAING_TEST,91,18,P1066,SKU1066,Wara,Medio,Fragancias,perfume_hombre,maduro,0,0,Descuento directo,32.2,22,inicio,alto,1.4647,0.7514498829841614
+CAMPAING_TEST,91,18,P1096,SKU1096,Xima,Economico,Belleza,skincare,crecimiento,0,0,Lanzamiento,24.0,22,inicio,alto,1.4647,0.7514498829841614
+CAMPAING_TEST,91,18,P1167,SKU1167,Prisma,Medio,Cuidado Personal,corporal,maduro,0,0,Lanzamiento,24.0,22,inicio,alto,1.4647,0.7514498829841614
+CAMPAING_TEST,91,18,P0187,SKU0187,Boreal,Premium,Fragancias,perfume_hombre,declive,0,0,Regalo con compra,18.27,23,inicio,alto,1.4523,0.7514498829841614
+CAMPAING_TEST,91,18,P0228,SKU0228,Umbra,Premium,Belleza,unas,maduro,0,0,Regalo con compra,17.36,23,inicio,alto,1.4523,0.7514498829841614
+CAMPAING_TEST,91,18,P0232,SKU0232,Oasis,Medio,Belleza,unas,maduro,0,0,Catalogo destacado,21.69,23,inicio,alto,1.4523,0.7514498829841614
+CAMPAING_TEST,91,18,P0396,SKU0396,Umbra,Medio,Fragancias,body_mist,maduro,0,0,Lanzamiento,24.0,23,inicio,alto,1.4523,0.7514498829841614
+CAMPAING_TEST,91,18,P0635,SKU0635,Koral,Economico,Fragancias,perfume_hombre,crecimiento,0,0,Precio especial,30.83,23,inicio,alto,1.4523,0.7514498829841614
+CAMPAING_TEST,91,18,P0694,SKU0694,Koral,Premium,Cuidado Personal,oral,crecimiento,0,0,Lanzamiento,20.3,23,inicio,alto,1.4523,0.7514498829841614
+CAMPAING_TEST,91,18,P0806,SKU0806,Vera,Medio,Cuidado Personal,dermocuidado,maduro,0,0,Lanzamiento,23.74,23,inicio,alto,1.4523,0.7514498829841614
+CAMPAING_TEST,91,18,P0828,SKU0828,CasaViva,Economico,Cuidado Personal,corporal,crecimiento,0,0,Lanzamiento,24.0,23,inicio,alto,1.4523,0.7514498829841614
+CAMPAING_TEST,91,18,P0962,SKU0962,Essenza,Medio,Belleza,skincare,maduro,0,0,Catalogo destacado,23.11,23,inicio,alto,1.4523,0.7514498829841614
+CAMPAING_TEST,91,18,P0963,SKU0963,Brilla,Medio,Cuidado Personal,capilar,maduro,0,0,Regalo con compra,20.0,23,inicio,alto,1.4523,0.7514498829841614
+CAMPAING_TEST,91,18,P1019,SKU1019,Umbra,Medio,Belleza,cabello,declive,0,0,Descuento directo,31.18,23,inicio,alto,1.4523,0.7514498829841614
+CAMPAING_TEST,91,18,P1037,SKU1037,Savia,Premium,Belleza,brochas,declive,0,0,Lanzamiento,21.59,23,inicio,alto,1.4523,0.7514498829841614
+CAMPAING_TEST,91,18,P1133,SKU1133,Marea,Medio,Cuidado Personal,higiene,crecimiento,0,0,Catalogo destacado,21.49,23,inicio,alto,1.4523,0.7514498829841614
+CAMPAING_TEST,91,18,P0029,SKU0029,AlbaNova,Premium,Fragancias,body_mist,maduro,0,0,Lanzamiento,21.91,24,inicio,alto,1.4399,0.7514498829841614
+CAMPAING_TEST,91,18,P0157,SKU0157,Hera,Premium,Cuidado Personal,capilar,maduro,0,0,Lanzamiento,22.07,24,inicio,alto,1.4399,0.7514498829841614
+CAMPAING_TEST,91,18,P0177,SKU0177,Vera,Medio,Accesorios,relojes,crecimiento,0,0,Descuento directo,31.36,24,inicio,alto,1.4399,0.7514498829841614
+CAMPAING_TEST,91,18,P0446,SKU0446,Vera,Medio,Fragancias,body_mist,maduro,0,0,Catalogo destacado,22.53,24,inicio,alto,1.4399,0.7514498829841614
+CAMPAING_TEST,91,18,P0449,SKU0449,CasaViva,Premium,Cuidado Personal,oral,maduro,0,0,Lanzamiento,20.95,24,inicio,alto,1.4399,0.7514498829841614
+CAMPAING_TEST,91,18,P0636,SKU0636,Fiora,Economico,Belleza,skincare,maduro,0,0,Precio especial,29.46,24,inicio,alto,1.4399,0.7514498829841614
+CAMPAING_TEST,91,18,P0682,SKU0682,Terra,Medio,Fragancias,ambiental,maduro,0,0,Catalogo destacado,23.91,24,inicio,alto,1.4399,0.7514498829841614
+CAMPAING_TEST,91,18,P0719,SKU0719,Vera,Premium,Cuidado Personal,capilar,maduro,0,0,Lanzamiento,21.57,24,inicio,alto,1.4399,0.7514498829841614
+CAMPAING_TEST,91,18,P0826,SKU0826,Essenza,Economico,Belleza,maquillaje,crecimiento,0,0,Precio especial,30.33,24,inicio,alto,1.4399,0.7514498829841614
+CAMPAING_TEST,91,18,P0876,SKU0876,Zafira,Premium,Cuidado Personal,dermocuidado,crecimiento,0,0,Regalo con compra,17.76,24,inicio,alto,1.4399,0.7514498829841614
+CAMPAING_TEST,91,18,P1125,SKU1125,Forma,Medio,Fragancias,perfume_hombre,crecimiento,0,0,Lanzamiento,24.0,24,inicio,alto,1.4399,0.7514498829841614
+CAMPAING_TEST,91,18,P1146,SKU1146,Brilla,Premium,Salud,suplementos,crecimiento,0,0,Catalogo destacado,15.68,24,inicio,alto,1.4399,0.7514498829841614
+CAMPAING_TEST,91,18,P1155,SKU1155,Savia,Medio,Cuidado Personal,dermocuidado,declive,0,0,Catalogo destacado,22.79,24,inicio,alto,1.4399,0.7514498829841614
+CAMPAING_TEST,91,18,P0002,SKU0002,Hera,Premium,Hogar,decoracion,crecimiento,0,0,Descuento directo,25.33,25,inicio,alto,1.4275,0.7514498829841614
+CAMPAING_TEST,91,18,P0030,SKU0030,Vera,Lujo,Cuidado Personal,capilar,crecimiento,0,0,Regalo con compra,13.49,25,inicio,alto,1.4275,0.7514498829841614
+CAMPAING_TEST,91,18,P0138,SKU0138,Oasis,Medio,Belleza,brochas,maduro,0,0,Descuento directo,32.85,25,inicio,alto,1.4275,0.7514498829841614
+CAMPAING_TEST,91,18,P0239,SKU0239,Umbra,Medio,Cuidado Personal,higiene,crecimiento,0,0,Lanzamiento,24.0,25,inicio,alto,1.4275,0.7514498829841614
+CAMPAING_TEST,91,18,P0267,SKU0267,NaturaSol,Economico,Belleza,maquillaje,declive,0,0,Catalogo destacado,26.02,25,inicio,alto,1.4275,0.7514498829841614
+CAMPAING_TEST,91,18,P0329,SKU0329,Hera,Lujo,Belleza,unas,crecimiento,0,0,Lanzamiento,19.33,25,inicio,alto,1.4275,0.7514498829841614
+CAMPAING_TEST,91,18,P0333,SKU0333,Vera,Premium,Belleza,skincare,maduro,0,0,Catalogo destacado,18.19,25,inicio,alto,1.4275,0.7514498829841614
+CAMPAING_TEST,91,18,P0361,SKU0361,Savia,Medio,Cuidado Personal,higiene,maduro,0,0,Lanzamiento,23.78,25,inicio,alto,1.4275,0.7514498829841614
+CAMPAING_TEST,91,18,P0707,SKU0707,Dalia,Economico,Belleza,unas,maduro,0,0,Precio especial,28.82,25,inicio,alto,1.4275,0.7514498829841614
+CAMPAING_TEST,91,18,P0914,SKU0914,Glamora,Lujo,Fragancias,perfume_hombre,maduro,0,0,Catalogo destacado,15.98,25,inicio,alto,1.4275,0.7514498829841614
+CAMPAING_TEST,91,18,P1022,SKU1022,Quira,Medio,Fragancias,perfume_mujer,maduro,0,0,Lanzamiento,24.0,25,inicio,alto,1.4275,0.7514498829841614
+CAMPAING_TEST,91,18,P1062,SKU1062,Hera,Economico,Belleza,unas,maduro,0,0,Catalogo destacado,25.24,25,inicio,alto,1.4275,0.7514498829841614
+CAMPAING_TEST,91,18,P1161,SKU1161,Terra,Medio,Belleza,skincare,maduro,0,0,Lanzamiento,24.0,25,inicio,alto,1.4275,0.7514498829841614
+CAMPAING_TEST,91,18,P0057,SKU0057,Essenza,Medio,Belleza,skincare,maduro,0,0,Catalogo destacado,23.3,26,inicio,alto,1.4151,0.7514498829841614
+CAMPAING_TEST,91,18,P0156,SKU0156,Croma,Premium,Fragancias,perfume_hombre,maduro,0,0,Regalo con compra,17.32,26,inicio,alto,1.4151,0.7514498829841614
+CAMPAING_TEST,91,18,P0163,SKU0163,Glamora,Lujo,Belleza,brochas,crecimiento,0,0,Catalogo destacado,15.91,26,inicio,alto,1.4151,0.7514498829841614
+CAMPAING_TEST,91,18,P0222,SKU0222,Ikal,Premium,Fragancias,body_mist,maduro,0,0,Regalo con compra,17.67,26,inicio,alto,1.4151,0.7514498829841614
+CAMPAING_TEST,91,18,P0252,SKU0252,Ikal,Medio,Cuidado Personal,higiene,maduro,0,0,Lanzamiento,24.0,26,inicio,alto,1.4151,0.7514498829841614
+CAMPAING_TEST,91,18,P0281,SKU0281,AlbaNova,Economico,Belleza,skincare,maduro,0,0,Lanzamiento,24.0,26,inicio,alto,1.4151,0.7514498829841614
+CAMPAING_TEST,91,18,P0425,SKU0425,Savia,Premium,Cuidado Personal,higiene,declive,0,0,Precio especial,22.73,26,inicio,alto,1.4151,0.7514498829841614
+CAMPAING_TEST,91,18,P0711,SKU0711,Koral,Medio,Fragancias,body_mist,declive,0,0,Lanzamiento,24.0,26,inicio,alto,1.4151,0.7514498829841614
+CAMPAING_TEST,91,18,P0789,SKU0789,Hera,Premium,Cuidado Personal,higiene,crecimiento,0,0,Lanzamiento,21.12,26,inicio,alto,1.4151,0.7514498829841614
+CAMPAING_TEST,91,18,P0811,SKU0811,Marea,Premium,Belleza,brochas,maduro,0,0,Regalo con compra,17.64,26,inicio,alto,1.4151,0.7514498829841614
+CAMPAING_TEST,91,18,P0830,SKU0830,Oasis,Medio,Cuidado Personal,capilar,declive,0,0,Lanzamiento,24.0,26,inicio,alto,1.4151,0.7514498829841614
+CAMPAING_TEST,91,18,P0975,SKU0975,Essenza,Premium,Cuidado Personal,capilar,crecimiento,0,0,Catalogo destacado,18.75,26,inicio,alto,1.4151,0.7514498829841614
+CAMPAING_TEST,91,18,P1159,SKU1159,Umbra,Medio,Belleza,brochas,maduro,0,0,Lanzamiento,24.0,26,inicio,alto,1.4151,0.7514498829841614
+CAMPAING_TEST,91,18,P0084,SKU0084,NaturaSol,Economico,Fragancias,sets,maduro,0,0,Catalogo destacado,25.78,27,inicio,alto,1.4027,0.7514498829841614
+CAMPAING_TEST,91,18,P0167,SKU0167,Glamora,Lujo,Belleza,brochas,maduro,0,0,Lanzamiento,18.42,27,inicio,alto,1.4027,0.7514498829841614
+CAMPAING_TEST,91,18,P0242,SKU0242,Boreal,Medio,Fragancias,ambiental,declive,0,0,Regalo con compra,20.0,27,inicio,alto,1.4027,0.7514498829841614
+CAMPAING_TEST,91,18,P0354,SKU0354,Ritual,Premium,Belleza,cabello,maduro,0,0,Lanzamiento,21.84,27,inicio,alto,1.4027,0.7514498829841614
+CAMPAING_TEST,91,18,P0357,SKU0357,Hera,Lujo,Fragancias,perfume_hombre,maduro,0,0,Descuento directo,25.37,27,inicio,alto,1.4027,0.7514498829841614
+CAMPAING_TEST,91,18,P0367,SKU0367,Marea,Economico,Belleza,brochas,maduro,0,0,Precio especial,30.09,27,inicio,alto,1.4027,0.7514498829841614
+CAMPAING_TEST,91,18,P0431,SKU0431,AlbaNova,Economico,Fragancias,body_mist,declive,0,0,Lanzamiento,24.0,27,inicio,alto,1.4027,0.7514498829841614
+CAMPAING_TEST,91,18,P0490,SKU0490,Umbra,Premium,Belleza,unas,maduro,0,0,Catalogo destacado,19.5,27,inicio,alto,1.4027,0.7514498829841614
+CAMPAING_TEST,91,18,P0502,SKU0502,Ikal,Medio,Cuidado Personal,corporal,maduro,0,0,Regalo con compra,20.0,27,inicio,alto,1.4027,0.7514498829841614
+CAMPAING_TEST,91,18,P0533,SKU0533,Essenza,Premium,Cuidado Personal,capilar,maduro,0,0,Catalogo destacado,18.73,27,inicio,alto,1.4027,0.7514498829841614
+CAMPAING_TEST,91,18,P1119,SKU1119,Prisma,Medio,Fragancias,perfume_hombre,maduro,0,0,Precio especial,26.66,27,inicio,alto,1.4027,0.7514498829841614
+CAMPAING_TEST,91,18,P1174,SKU1174,Dalia,Medio,Cuidado Personal,dermocuidado,crecimiento,0,0,Lanzamiento,24.0,27,inicio,alto,1.4027,0.7514498829841614
+CAMPAING_TEST,91,18,P1187,SKU1187,Dalia,Medio,Fragancias,perfume_mujer,maduro,0,0,Lanzamiento,24.0,27,inicio,alto,1.4027,0.7514498829841614
+CAMPAING_TEST,91,18,P0053,SKU0053,Savia,Medio,Belleza,cabello,maduro,0,0,Precio especial,26.57,28,inicio,alto,1.3903,0.7514498829841614
+CAMPAING_TEST,91,18,P0182,SKU0182,Hera,Lujo,Cuidado Personal,corporal,maduro,0,0,Precio especial,19.87,28,inicio,alto,1.3903,0.7514498829841614
+CAMPAING_TEST,91,18,P0219,SKU0219,Essenza,Premium,Cuidado Personal,higiene,maduro,0,0,Regalo con compra,16.63,28,inicio,alto,1.3903,0.7514498829841614
+CAMPAING_TEST,91,18,P0254,SKU0254,AlbaNova,Medio,Belleza,skincare,declive,0,0,Precio especial,29.08,28,inicio,alto,1.3903,0.7514498829841614
+CAMPAING_TEST,91,18,P0347,SKU0347,Hera,Premium,Cuidado Personal,corporal,maduro,0,0,Lanzamiento,21.67,28,inicio,alto,1.3903,0.7514498829841614
+CAMPAING_TEST,91,18,P0655,SKU0655,CasaViva,Premium,Fragancias,perfume_hombre,maduro,0,0,Precio especial,24.18,28,inicio,alto,1.3903,0.7514498829841614
+CAMPAING_TEST,91,18,P0798,SKU0798,Juno,Premium,Fragancias,perfume_hombre,maduro,0,0,Catalogo destacado,20.45,28,inicio,alto,1.3903,0.7514498829841614
+CAMPAING_TEST,91,18,P0906,SKU0906,Xima,Economico,Belleza,unas,crecimiento,0,0,Lanzamiento,24.0,28,inicio,alto,1.3903,0.7514498829841614
+CAMPAING_TEST,91,18,P0929,SKU0929,Forma,Medio,Belleza,brochas,maduro,0,0,Regalo con compra,20.0,28,inicio,alto,1.3903,0.7514498829841614
+CAMPAING_TEST,91,18,P0952,SKU0952,Hera,Medio,Fragancias,ambiental,maduro,0,0,Lanzamiento,24.0,28,inicio,alto,1.3903,0.7514498829841614
+CAMPAING_TEST,91,18,P1007,SKU1007,NaturaSol,Premium,Cuidado Personal,dermocuidado,declive,0,0,Precio especial,23.81,28,inicio,alto,1.3903,0.7514498829841614
+CAMPAING_TEST,91,18,P1013,SKU1013,Liria,Economico,Belleza,skincare,maduro,0,0,Catalogo destacado,25.03,28,inicio,alto,1.3903,0.7514498829841614
+CAMPAING_TEST,91,18,P1115,SKU1115,Vera,Medio,Fragancias,perfume_hombre,declive,0,0,Lanzamiento,24.0,28,inicio,alto,1.3903,0.7514498829841614
+CAMPAING_TEST,91,18,P0025,SKU0025,Umbra,Medio,Belleza,skincare,maduro,0,0,Catalogo destacado,21.8,29,inicio,alto,1.3779,0.7514498829841614
+CAMPAING_TEST,91,18,P0132,SKU0132,Koral,Medio,Cuidado Personal,higiene,maduro,0,0,Catalogo destacado,23.56,29,inicio,alto,1.3779,0.7514498829841614
+CAMPAING_TEST,91,18,P0289,SKU0289,Brilla,Economico,Fragancias,perfume_mujer,declive,0,0,Descuento directo,35.46,29,inicio,alto,1.3779,0.7514498829841614
+CAMPAING_TEST,91,18,P0517,SKU0517,Essenza,Medio,Fragancias,perfume_mujer,declive,0,0,Lanzamiento,24.0,29,inicio,alto,1.3779,0.7514498829841614
+CAMPAING_TEST,91,18,P0555,SKU0555,Juno,Economico,Fragancias,body_mist,maduro,0,0,Precio especial,29.64,29,inicio,alto,1.3779,0.7514498829841614
+CAMPAING_TEST,91,18,P0557,SKU0557,Liria,Premium,Fragancias,perfume_mujer,declive,0,0,Lanzamiento,21.65,29,inicio,alto,1.3779,0.7514498829841614
+CAMPAING_TEST,91,18,P0646,SKU0646,Vera,Medio,Cuidado Personal,oral,maduro,0,0,Descuento directo,30.55,29,inicio,alto,1.3779,0.7514498829841614
+CAMPAING_TEST,91,18,P0657,SKU0657,Essenza,Medio,Belleza,brochas,maduro,0,0,Descuento directo,29.92,29,inicio,alto,1.3779,0.7514498829841614
+CAMPAING_TEST,91,18,P0788,SKU0788,Essenza,Premium,Fragancias,sets,maduro,0,0,Lanzamiento,22.05,29,inicio,alto,1.3779,0.7514498829841614
+CAMPAING_TEST,91,18,P0919,SKU0919,Ritual,Medio,Belleza,brochas,maduro,0,0,Precio especial,25.61,29,inicio,alto,1.3779,0.7514498829841614
+CAMPAING_TEST,91,18,P0987,SKU0987,Dalia,Medio,Belleza,brochas,maduro,0,0,Precio especial,27.19,29,inicio,alto,1.3779,0.7514498829841614
+CAMPAING_TEST,91,18,P0994,SKU0994,Domo,Economico,Belleza,maquillaje,nuevo,0,1,Regalo con compra,20.0,29,inicio,alto,1.3779,0.7514498829841614
+CAMPAING_TEST,91,18,P1141,SKU1141,Brilla,Medio,Belleza,unas,maduro,0,0,Descuento directo,29.46,29,inicio,alto,1.3779,0.7514498829841614
+CAMPAING_TEST,91,18,P0158,SKU0158,Ikal,Medio,Belleza,brochas,maduro,0,0,Regalo con compra,20.0,30,inicio,alto,1.3655,0.7514498829841614
+CAMPAING_TEST,91,18,P0307,SKU0307,Vera,Economico,Belleza,cabello,maduro,0,0,Catalogo destacado,26.89,30,inicio,alto,1.3655,0.7514498829841614
+CAMPAING_TEST,91,18,P0311,SKU0311,Ritual,Medio,Cuidado Personal,oral,maduro,0,0,Catalogo destacado,22.24,30,inicio,alto,1.3655,0.7514498829841614
+CAMPAING_TEST,91,18,P0369,SKU0369,Boreal,Medio,Fragancias,sets,declive,0,0,Lanzamiento,24.0,30,inicio,alto,1.3655,0.7514498829841614
+CAMPAING_TEST,91,18,P0473,SKU0473,Terra,Medio,Fragancias,perfume_mujer,declive,0,0,Precio especial,28.52,30,inicio,alto,1.3655,0.7514498829841614
+CAMPAING_TEST,91,18,P0550,SKU0550,Glamora,Premium,Accesorios,tecnologia,maduro,0,0,Catalogo destacado,17.43,30,inicio,alto,1.3655,0.7514498829841614
+CAMPAING_TEST,91,18,P0668,SKU0668,Vera,Premium,Fragancias,sets,nuevo,0,1,Lanzamiento,20.17,30,inicio,alto,1.3655,0.7514498829841614
+CAMPAING_TEST,91,18,P0715,SKU0715,Yara,Economico,Fragancias,perfume_mujer,crecimiento,0,0,Lanzamiento,24.0,30,inicio,alto,1.3655,0.7514498829841614
+CAMPAING_TEST,91,18,P0833,SKU0833,Terra,Medio,Belleza,cabello,maduro,0,0,Lanzamiento,24.0,30,inicio,alto,1.3655,0.7514498829841614
+CAMPAING_TEST,91,18,P0859,SKU0859,Brilla,Premium,Accesorios,relojes,crecimiento,0,0,Catalogo destacado,18.52,30,inicio,alto,1.3655,0.7514498829841614
+CAMPAING_TEST,91,18,P0974,SKU0974,Ritual,Medio,Belleza,skincare,crecimiento,0,0,Catalogo destacado,21.13,30,inicio,alto,1.3655,0.7514498829841614
+CAMPAING_TEST,91,18,P0989,SKU0989,Ritual,Medio,Belleza,unas,maduro,0,0,Precio especial,26.72,30,inicio,alto,1.3655,0.7514498829841614
+CAMPAING_TEST,91,18,P1157,SKU1157,Forma,Premium,Belleza,brochas,nuevo,0,1,Lanzamiento,21.03,30,inicio,alto,1.3655,0.7514498829841614
+CAMPAING_TEST,91,18,P0082,SKU0082,Domo,Economico,Cuidado Personal,corporal,maduro,0,0,Catalogo destacado,26.5,31,medio,medio,1.0825,0.7514498829841614
+CAMPAING_TEST,91,18,P0200,SKU0200,CasaViva,Premium,Hogar,organizacion,maduro,0,0,Lanzamiento,19.16,31,medio,medio,1.0825,0.7514498829841614
+CAMPAING_TEST,91,18,P0213,SKU0213,Yara,Premium,Cuidado Personal,dermocuidado,maduro,0,0,Lanzamiento,22.35,31,medio,medio,1.0825,0.7514498829841614
+CAMPAING_TEST,91,18,P0246,SKU0246,CasaViva,Medio,Salud,bienestar,maduro,0,0,Catalogo destacado,20.52,31,medio,medio,1.0825,0.7514498829841614
+CAMPAING_TEST,91,18,P0488,SKU0488,AlbaNova,Medio,Cuidado Personal,dermocuidado,declive,0,0,Precio especial,27.86,31,medio,medio,1.0825,0.7514498829841614
+CAMPAING_TEST,91,18,P0496,SKU0496,NaturaSol,Premium,Moda,ropa_hombre,maduro,0,0,Lanzamiento,20.95,31,medio,medio,1.0825,0.7514498829841614
+CAMPAING_TEST,91,18,P0600,SKU0600,Umbra,Economico,Cuidado Personal,oral,declive,0,0,Catalogo destacado,25.06,31,medio,medio,1.0825,0.7514498829841614
+CAMPAING_TEST,91,18,P1011,SKU1011,Terra,Medio,Moda,ropa_hombre,maduro,0,0,Descuento directo,29.47,31,medio,medio,1.0825,0.7514498829841614
+CAMPAING_TEST,91,18,P1061,SKU1061,Umbra,Medio,Moda,ropa_mujer,maduro,0,0,Lanzamiento,23.48,31,medio,medio,1.0825,0.7514498829841614
+CAMPAING_TEST,91,18,P0040,SKU0040,AlbaNova,Premium,Salud,botiquin,crecimiento,0,0,Regalo con compra,14.06,32,medio,medio,1.0726,0.7514498829841614
+CAMPAING_TEST,91,18,P0293,SKU0293,Umbra,Premium,Salud,botiquin,crecimiento,0,0,Precio especial,23.57,32,medio,medio,1.0726,0.7514498829841614
+CAMPAING_TEST,91,18,P0349,SKU0349,Marea,Medio,Hogar,cocina,maduro,0,0,Catalogo destacado,22.17,32,medio,medio,1.0726,0.7514498829841614
+CAMPAING_TEST,91,18,P0409,SKU0409,Fiora,Premium,Moda,ropa_hombre,maduro,0,0,Lanzamiento,21.08,32,medio,medio,1.0726,0.7514498829841614
+CAMPAING_TEST,91,18,P0984,SKU0984,Juno,Medio,Accesorios,viaje,maduro,0,0,Catalogo destacado,22.7,32,medio,medio,1.0726,0.7514498829841614
+CAMPAING_TEST,91,18,P1004,SKU1004,Juno,Medio,Moda,ropa_mujer,maduro,0,0,Catalogo destacado,22.8,32,medio,medio,1.0726,0.7514498829841614
+CAMPAING_TEST,91,18,P1024,SKU1024,Umbra,Premium,Hogar,decoracion,nuevo,0,1,Lanzamiento,19.13,32,medio,medio,1.0726,0.7514498829841614
+CAMPAING_TEST,91,18,P1033,SKU1033,Xima,Economico,Fragancias,perfume_hombre,crecimiento,0,0,Lanzamiento,24.0,32,medio,medio,1.0726,0.7514498829841614
+CAMPAING_TEST,91,18,P1105,SKU1105,Dalia,Premium,Moda,ropa_mujer,crecimiento,0,0,Catalogo destacado,17.52,32,medio,medio,1.0726,0.7514498829841614
+CAMPAING_TEST,91,18,P0055,SKU0055,Fiora,Economico,Cuidado Personal,capilar,maduro,0,0,Catalogo destacado,24.42,33,medio,medio,1.0627,0.7514498829841614
+CAMPAING_TEST,91,18,P0067,SKU0067,AlbaNova,Premium,Accesorios,bolsas,maduro,0,0,Catalogo destacado,18.64,33,medio,medio,1.0627,0.7514498829841614
+CAMPAING_TEST,91,18,P0173,SKU0173,Liria,Economico,Fragancias,sets,maduro,0,0,Lanzamiento,24.0,33,medio,medio,1.0627,0.7514498829841614
+CAMPAING_TEST,91,18,P0366,SKU0366,Hera,Premium,Salud,botiquin,maduro,0,0,Precio especial,21.72,33,medio,medio,1.0627,0.7514498829841614
+CAMPAING_TEST,91,18,P0475,SKU0475,Dalia,Lujo,Belleza,unas,declive,0,0,Regalo con compra,14.45,33,medio,medio,1.0627,0.7514498829841614
+CAMPAING_TEST,91,18,P0651,SKU0651,Liria,Medio,Moda,calzado,maduro,0,0,Descuento directo,31.1,33,medio,medio,1.0627,0.7514498829841614
+CAMPAING_TEST,91,18,P0784,SKU0784,Dalia,Premium,Accesorios,joyeria,maduro,0,0,Lanzamiento,20.36,33,medio,medio,1.0627,0.7514498829841614
+CAMPAING_TEST,91,18,P0817,SKU0817,Oasis,Premium,Salud,vitaminas,maduro,0,0,Lanzamiento,19.36,33,medio,medio,1.0627,0.7514498829841614
+CAMPAING_TEST,91,18,P0933,SKU0933,Oasis,Medio,Hogar,textiles,maduro,0,0,Regalo con compra,19.12,33,medio,medio,1.0627,0.7514498829841614
+CAMPAING_TEST,91,18,P0107,SKU0107,Juno,Economico,Fragancias,body_mist,maduro,0,0,Regalo con compra,20.0,34,medio,medio,1.0528,0.7514498829841614
+CAMPAING_TEST,91,18,P0154,SKU0154,Vera,Premium,Salud,bienestar,declive,0,0,Descuento directo,26.2,34,medio,medio,1.0528,0.7514498829841614
+CAMPAING_TEST,91,18,P0233,SKU0233,Marea,Medio,Cuidado Personal,corporal,maduro,0,0,Catalogo destacado,22.69,34,medio,medio,1.0528,0.7514498829841614
+CAMPAING_TEST,91,18,P0359,SKU0359,NaturaSol,Medio,Salud,cuidado_piel,maduro,0,0,Catalogo destacado,20.97,34,medio,medio,1.0528,0.7514498829841614
+CAMPAING_TEST,91,18,P0604,SKU0604,Dalia,Medio,Accesorios,relojes,declive,0,0,Precio especial,26.5,34,medio,medio,1.0528,0.7514498829841614
+CAMPAING_TEST,91,18,P0713,SKU0713,Essenza,Premium,Accesorios,bolsas,maduro,0,0,Lanzamiento,19.52,34,medio,medio,1.0528,0.7514498829841614
+CAMPAING_TEST,91,18,P0757,SKU0757,Koral,Premium,Hogar,textiles,crecimiento,0,0,Lanzamiento,20.0,34,medio,medio,1.0528,0.7514498829841614
+CAMPAING_TEST,91,18,P0980,SKU0980,NaturaSol,Premium,Accesorios,relojes,declive,0,0,Lanzamiento,19.37,34,medio,medio,1.0528,0.7514498829841614
+CAMPAING_TEST,91,18,P1184,SKU1184,Dalia,Lujo,Belleza,maquillaje,maduro,0,0,Catalogo destacado,15.57,34,medio,medio,1.0528,0.7514498829841614
+CAMPAING_TEST,91,18,P0362,SKU0362,Brilla,Economico,Cuidado Personal,higiene,maduro,0,0,Regalo con compra,20.0,35,medio,medio,1.0429,0.7514498829841614
+CAMPAING_TEST,91,18,P0376,SKU0376,Glamora,Lujo,Belleza,unas,maduro,0,0,Precio especial,19.29,35,medio,medio,1.0429,0.7514498829841614
+CAMPAING_TEST,91,18,P0447,SKU0447,Xima,Medio,Moda,temporada,maduro,0,0,Regalo con compra,20.0,35,medio,medio,1.0429,0.7514498829841614
+CAMPAING_TEST,91,18,P0465,SKU0465,CasaViva,Premium,Salud,bienestar,nuevo,0,1,Lanzamiento,18.44,35,medio,medio,1.0429,0.7514498829841614
+CAMPAING_TEST,91,18,P0595,SKU0595,Xima,Medio,Moda,ropa_hombre,maduro,0,0,Descuento directo,29.84,35,medio,medio,1.0429,0.7514498829841614
+CAMPAING_TEST,91,18,P0850,SKU0850,Forma,Medio,Moda,ropa_hombre,maduro,0,0,Regalo con compra,20.0,35,medio,medio,1.0429,0.7514498829841614
+CAMPAING_TEST,91,18,P0903,SKU0903,Brilla,Premium,Accesorios,tecnologia,declive,0,0,Lanzamiento,19.15,35,medio,medio,1.0429,0.7514498829841614
+CAMPAING_TEST,91,18,P1100,SKU1100,Glamora,Premium,Moda,ropa_mujer,declive,0,0,Precio especial,22.98,35,medio,medio,1.0429,0.7514498829841614
+CAMPAING_TEST,91,18,P1120,SKU1120,Glamora,Premium,Moda,ropa_mujer,crecimiento,0,0,Catalogo destacado,17.44,35,medio,medio,1.0429,0.7514498829841614
+CAMPAING_TEST,91,18,P0282,SKU0282,Ikal,Premium,Cuidado Personal,dermocuidado,maduro,0,0,Lanzamiento,21.57,36,medio,medio,1.0329,0.7514498829841614
+CAMPAING_TEST,91,18,P0313,SKU0313,Prisma,Premium,Cuidado Personal,dermocuidado,maduro,0,0,Precio especial,21.84,36,medio,medio,1.0329,0.7514498829841614
+CAMPAING_TEST,91,18,P0485,SKU0485,Hera,Premium,Accesorios,viaje,maduro,0,0,Catalogo destacado,17.38,36,medio,medio,1.0329,0.7514498829841614
+CAMPAING_TEST,91,18,P0585,SKU0585,Prisma,Premium,Moda,ropa_hombre,maduro,0,0,Precio especial,23.81,36,medio,medio,1.0329,0.7514498829841614
+CAMPAING_TEST,91,18,P0610,SKU0610,AlbaNova,Economico,Cuidado Personal,oral,maduro,0,0,Regalo con compra,20.0,36,medio,medio,1.0329,0.7514498829841614
+CAMPAING_TEST,91,18,P0732,SKU0732,Prisma,Economico,Cuidado Personal,corporal,maduro,0,0,Lanzamiento,24.0,36,medio,medio,1.0329,0.7514498829841614
+CAMPAING_TEST,91,18,P0950,SKU0950,Quira,Medio,Hogar,organizacion,crecimiento,0,0,Catalogo destacado,23.22,36,medio,medio,1.0329,0.7514498829841614
+CAMPAING_TEST,91,18,P1064,SKU1064,Juno,Medio,Accesorios,bolsas,declive,0,0,Lanzamiento,22.99,36,medio,medio,1.0329,0.7514498829841614
+CAMPAING_TEST,91,18,P1190,SKU1190,Marea,Medio,Hogar,textiles,maduro,0,0,Regalo con compra,19.96,36,medio,medio,1.0329,0.7514498829841614
+CAMPAING_TEST,91,18,P0005,SKU0005,Umbra,Premium,Moda,ropa_interior,maduro,0,0,Lanzamiento,19.89,37,medio,medio,1.023,0.7514498829841614
+CAMPAING_TEST,91,18,P0006,SKU0006,AlbaNova,Medio,Cuidado Personal,higiene,maduro,0,0,Catalogo destacado,21.26,37,medio,medio,1.023,0.7514498829841614
+CAMPAING_TEST,91,18,P0009,SKU0009,Domo,Economico,Fragancias,body_mist,crecimiento,0,0,Lanzamiento,24.0,37,medio,medio,1.023,0.7514498829841614
+CAMPAING_TEST,91,18,P0068,SKU0068,Dalia,Medio,Hogar,organizacion,maduro,0,0,Catalogo destacado,20.57,37,medio,medio,1.023,0.7514498829841614
+CAMPAING_TEST,91,18,P0440,SKU0440,Koral,Medio,Accesorios,bolsas,nuevo,0,1,Descuento directo,28.47,37,medio,medio,1.023,0.7514498829841614
+CAMPAING_TEST,91,18,P0772,SKU0772,Glamora,Premium,Hogar,organizacion,maduro,0,0,Regalo con compra,15.37,37,medio,medio,1.023,0.7514498829841614
+CAMPAING_TEST,91,18,P0863,SKU0863,Fiora,Economico,Cuidado Personal,higiene,maduro,0,0,Catalogo destacado,25.07,37,medio,medio,1.023,0.7514498829841614
+CAMPAING_TEST,91,18,P0869,SKU0869,Domo,Economico,Cuidado Personal,corporal,maduro,0,0,Catalogo destacado,25.45,37,medio,medio,1.023,0.7514498829841614
+CAMPAING_TEST,91,18,P1085,SKU1085,AlbaNova,Premium,Hogar,textiles,maduro,0,0,Catalogo destacado,17.95,37,medio,medio,1.023,0.7514498829841614
+CAMPAING_TEST,91,18,P0075,SKU0075,Juno,Medio,Belleza,skincare,maduro,0,0,Lanzamiento,24.0,38,medio,medio,1.0131,0.7514498829841614
+CAMPAING_TEST,91,18,P0155,SKU0155,Savia,Lujo,Belleza,unas,maduro,0,0,Lanzamiento,19.6,38,medio,medio,1.0131,0.7514498829841614
+CAMPAING_TEST,91,18,P0337,SKU0337,Umbra,Medio,Salud,bienestar,declive,0,0,Lanzamiento,22.36,38,medio,medio,1.0131,0.7514498829841614
+CAMPAING_TEST,91,18,P0365,SKU0365,Brilla,Premium,Accesorios,joyeria,maduro,0,0,Descuento directo,27.23,38,medio,medio,1.0131,0.7514498829841614
+CAMPAING_TEST,91,18,P0429,SKU0429,Savia,Economico,Cuidado Personal,higiene,crecimiento,0,0,Lanzamiento,24.0,38,medio,medio,1.0131,0.7514498829841614
+CAMPAING_TEST,91,18,P0709,SKU0709,Aurea,Economico,Belleza,cabello,declive,0,0,Lanzamiento,24.0,38,medio,medio,1.0131,0.7514498829841614
+CAMPAING_TEST,91,18,P0779,SKU0779,Forma,Economico,Fragancias,perfume_mujer,maduro,0,0,Lanzamiento,24.0,38,medio,medio,1.0131,0.7514498829841614
+CAMPAING_TEST,91,18,P0846,SKU0846,Dalia,Medio,Accesorios,bolsas,maduro,0,0,Lanzamiento,23.05,38,medio,medio,1.0131,0.7514498829841614
+CAMPAING_TEST,91,18,P0924,SKU0924,Ritual,Premium,Moda,ropa_hombre,maduro,0,0,Lanzamiento,20.08,38,medio,medio,1.0131,0.7514498829841614
+CAMPAING_TEST,91,18,P0113,SKU0113,Savia,Premium,Hogar,decoracion,declive,0,0,Lanzamiento,21.0,39,medio,medio,1.0032,0.7514498829841614
+CAMPAING_TEST,91,18,P0276,SKU0276,AlbaNova,Premium,Alimentos,despensa,maduro,0,0,Precio especial,20.62,39,medio,medio,1.0032,0.7514498829841614
+CAMPAING_TEST,91,18,P0287,SKU0287,Essenza,Premium,Moda,calzado,maduro,0,0,Lanzamiento,19.79,39,medio,medio,1.0032,0.7514498829841614
+CAMPAING_TEST,91,18,P0310,SKU0310,Terra,Medio,Belleza,unas,declive,0,0,Precio especial,26.54,39,medio,medio,1.0032,0.7514498829841614
+CAMPAING_TEST,91,18,P0423,SKU0423,Glamora,Lujo,Cuidado Personal,dermocuidado,maduro,0,0,Precio especial,18.11,39,medio,medio,1.0032,0.7514498829841614
+CAMPAING_TEST,91,18,P0603,SKU0603,CasaViva,Premium,Salud,suplementos,maduro,0,0,Descuento directo,24.67,39,medio,medio,1.0032,0.7514498829841614
+CAMPAING_TEST,91,18,P0744,SKU0744,Vera,Lujo,Belleza,unas,nuevo,0,1,Catalogo destacado,15.86,39,medio,medio,1.0032,0.7514498829841614
+CAMPAING_TEST,91,18,P0913,SKU0913,Ritual,Medio,Alimentos,bebidas,maduro,0,0,Precio especial,24.7,39,medio,medio,1.0032,0.7514498829841614
+CAMPAING_TEST,91,18,P0961,SKU0961,Koral,Medio,Cuidado Personal,higiene,declive,0,0,Catalogo destacado,23.14,39,medio,medio,1.0032,0.7514498829841614
+CAMPAING_TEST,91,18,P0016,SKU0016,Essenza,Lujo,Accesorios,joyeria,nuevo,0,1,Lanzamiento,16.41,40,medio,medio,0.9933,0.7514498829841614
+CAMPAING_TEST,91,18,P0047,SKU0047,Hera,Lujo,Cuidado Personal,higiene,maduro,0,0,Lanzamiento,17.71,40,medio,medio,0.9933,0.7514498829841614
+CAMPAING_TEST,91,18,P0251,SKU0251,Terra,Medio,Accesorios,tecnologia,maduro,0,0,Catalogo destacado,21.24,40,medio,medio,0.9933,0.7514498829841614
+CAMPAING_TEST,91,18,P0540,SKU0540,CasaViva,Medio,Hogar,decoracion,maduro,0,0,Catalogo destacado,21.65,40,medio,medio,0.9933,0.7514498829841614
+CAMPAING_TEST,91,18,P0643,SKU0643,Domo,Medio,Moda,temporada,declive,0,0,Lanzamiento,24.0,40,medio,medio,0.9933,0.7514498829841614
+CAMPAING_TEST,91,18,P0658,SKU0658,Koral,Premium,Moda,ropa_mujer,maduro,0,0,Lanzamiento,20.35,40,medio,medio,0.9933,0.7514498829841614
+CAMPAING_TEST,91,18,P0686,SKU0686,Vera,Premium,Moda,temporada,declive,0,0,Precio especial,20.97,40,medio,medio,0.9933,0.7514498829841614
+CAMPAING_TEST,91,18,P0783,SKU0783,Ikal,Lujo,Cuidado Personal,dermocuidado,maduro,0,0,Catalogo destacado,15.59,40,medio,medio,0.9933,0.7514498829841614
+CAMPAING_TEST,91,18,P1164,SKU1164,NaturaSol,Economico,Belleza,cabello,maduro,0,0,Lanzamiento,24.0,40,medio,medio,0.9933,0.7514498829841614
+CAMPAING_TEST,91,18,P0026,SKU0026,Dalia,Premium,Hogar,decoracion,declive,0,0,Catalogo destacado,17.35,41,medio,medio,0.9834,0.7514498829841614
+CAMPAING_TEST,91,18,P0139,SKU0139,Vera,Premium,Hogar,organizacion,maduro,0,0,Catalogo destacado,17.5,41,medio,medio,0.9834,0.7514498829841614
+CAMPAING_TEST,91,18,P0304,SKU0304,AlbaNova,Medio,Accesorios,bolsas,crecimiento,0,0,Descuento directo,29.01,41,medio,medio,0.9834,0.7514498829841614
+CAMPAING_TEST,91,18,P0416,SKU0416,Umbra,Medio,Cuidado Personal,dermocuidado,maduro,0,0,Lanzamiento,24.0,41,medio,medio,0.9834,0.7514498829841614
+CAMPAING_TEST,91,18,P0611,SKU0611,Prisma,Medio,Hogar,decoracion,maduro,0,0,Lanzamiento,22.7,41,medio,medio,0.9834,0.7514498829841614
+CAMPAING_TEST,91,18,P0714,SKU0714,Essenza,Premium,Salud,vitaminas,maduro,0,0,Lanzamiento,19.1,41,medio,medio,0.9834,0.7514498829841614
+CAMPAING_TEST,91,18,P0741,SKU0741,Fiora,Economico,Belleza,unas,maduro,0,0,Regalo con compra,20.0,41,medio,medio,0.9834,0.7514498829841614
+CAMPAING_TEST,91,18,P0878,SKU0878,Xima,Medio,Hogar,textiles,maduro,0,0,Descuento directo,31.03,41,medio,medio,0.9834,0.7514498829841614
+CAMPAING_TEST,91,18,P0892,SKU0892,Ritual,Medio,Alimentos,despensa,maduro,0,0,Regalo con compra,19.79,41,medio,medio,0.9834,0.7514498829841614
+CAMPAING_TEST,91,18,P0300,SKU0300,Essenza,Premium,Belleza,maquillaje,maduro,0,0,Lanzamiento,22.08,42,medio,medio,0.9734,0.7514498829841614
+CAMPAING_TEST,91,18,P0691,SKU0691,Brilla,Economico,Accesorios,bolsas,maduro,0,0,Catalogo destacado,24.65,42,medio,medio,0.9734,0.7514498829841614
+CAMPAING_TEST,91,18,P0725,SKU0725,Ikal,Lujo,Fragancias,ambiental,maduro,0,0,Regalo con compra,14.61,42,medio,medio,0.9734,0.7514498829841614
+CAMPAING_TEST,91,18,P0726,SKU0726,Quira,Medio,Accesorios,relojes,maduro,0,0,Lanzamiento,24.0,42,medio,medio,0.9734,0.7514498829841614
+CAMPAING_TEST,91,18,P0755,SKU0755,Hera,Medio,Hogar,limpieza,maduro,0,0,Catalogo destacado,21.03,42,medio,medio,0.9734,0.7514498829841614
+CAMPAING_TEST,91,18,P0915,SKU0915,Savia,Medio,Cuidado Personal,dermocuidado,maduro,0,0,Lanzamiento,24.0,42,medio,medio,0.9734,0.7514498829841614
+CAMPAING_TEST,91,18,P0979,SKU0979,Liria,Economico,Belleza,skincare,maduro,0,0,Lanzamiento,24.0,42,medio,medio,0.9734,0.7514498829841614
+CAMPAING_TEST,91,18,P1035,SKU1035,Essenza,Medio,Alimentos,snacks,maduro,0,0,Lanzamiento,23.44,42,medio,medio,0.9734,0.7514498829841614
+CAMPAING_TEST,91,18,P1139,SKU1139,Wara,Economico,Belleza,brochas,maduro,0,0,Precio especial,29.33,42,medio,medio,0.9734,0.7514498829841614
+CAMPAING_TEST,91,18,P0159,SKU0159,Aurea,Medio,Belleza,skincare,maduro,0,0,Descuento directo,30.08,43,medio,medio,0.9635,0.7514498829841614
+CAMPAING_TEST,91,18,P0204,SKU0204,Ritual,Economico,Belleza,brochas,maduro,0,0,Lanzamiento,24.0,43,medio,medio,0.9635,0.7514498829841614
+CAMPAING_TEST,91,18,P0348,SKU0348,Prisma,Medio,Salud,vitaminas,crecimiento,0,0,Descuento directo,27.04,43,medio,medio,0.9635,0.7514498829841614
+CAMPAING_TEST,91,18,P0552,SKU0552,Vera,Economico,Cuidado Personal,corporal,maduro,0,0,Catalogo destacado,24.31,43,medio,medio,0.9635,0.7514498829841614
+CAMPAING_TEST,91,18,P0613,SKU0613,CasaViva,Lujo,Fragancias,perfume_hombre,maduro,0,0,Lanzamiento,18.99,43,medio,medio,0.9635,0.7514498829841614
+CAMPAING_TEST,91,18,P0644,SKU0644,Brilla,Lujo,Fragancias,sets,declive,0,0,Lanzamiento,17.96,43,medio,medio,0.9635,0.7514498829841614
+CAMPAING_TEST,91,18,P0886,SKU0886,Forma,Premium,Moda,ropa_mujer,maduro,0,0,Regalo con compra,16.77,43,medio,medio,0.9635,0.7514498829841614
+CAMPAING_TEST,91,18,P0988,SKU0988,Croma,Economico,Belleza,brochas,maduro,0,0,Catalogo destacado,25.75,43,medio,medio,0.9635,0.7514498829841614
+CAMPAING_TEST,91,18,P1010,SKU1010,Dalia,Medio,Salud,cuidado_piel,maduro,0,0,Precio especial,23.66,43,medio,medio,0.9635,0.7514498829841614
+CAMPAING_TEST,91,18,P0042,SKU0042,Brilla,Medio,Moda,calzado,maduro,0,0,Lanzamiento,23.14,44,medio,medio,0.9536,0.7514498829841614
+CAMPAING_TEST,91,18,P0209,SKU0209,Oasis,Premium,Alimentos,temporada,maduro,0,0,Descuento directo,24.95,44,medio,medio,0.9536,0.7514498829841614
+CAMPAING_TEST,91,18,P0494,SKU0494,NaturaSol,Lujo,Cuidado Personal,oral,maduro,0,0,Lanzamiento,18.65,44,medio,medio,0.9536,0.7514498829841614
+CAMPAING_TEST,91,18,P0526,SKU0526,Hera,Lujo,Cuidado Personal,dermocuidado,declive,0,0,Precio especial,19.15,44,medio,medio,0.9536,0.7514498829841614
+CAMPAING_TEST,91,18,P0547,SKU0547,Liria,Medio,Cuidado Personal,oral,maduro,0,0,Precio especial,26.89,44,medio,medio,0.9536,0.7514498829841614
+CAMPAING_TEST,91,18,P0571,SKU0571,Yara,Economico,Belleza,skincare,nuevo,0,1,Descuento directo,34.44,44,medio,medio,0.9536,0.7514498829841614
+CAMPAING_TEST,91,18,P0674,SKU0674,Croma,Economico,Fragancias,perfume_mujer,crecimiento,0,0,Lanzamiento,24.0,44,medio,medio,0.9536,0.7514498829841614
+CAMPAING_TEST,91,18,P0684,SKU0684,Hera,Economico,Belleza,maquillaje,maduro,0,0,Lanzamiento,24.0,44,medio,medio,0.9536,0.7514498829841614
+CAMPAING_TEST,91,18,P0941,SKU0941,Juno,Premium,Cuidado Personal,oral,maduro,0,0,Lanzamiento,20.93,44,medio,medio,0.9536,0.7514498829841614
+CAMPAING_TEST,91,18,P0051,SKU0051,Umbra,Economico,Belleza,brochas,maduro,0,0,Lanzamiento,24.0,45,medio,medio,0.9437,0.7514498829841614
+CAMPAING_TEST,91,18,P0144,SKU0144,Terra,Medio,Cuidado Personal,corporal,maduro,0,0,Catalogo destacado,22.88,45,medio,medio,0.9437,0.7514498829841614
+CAMPAING_TEST,91,18,P0175,SKU0175,CasaViva,Premium,Salud,botiquin,maduro,0,0,Lanzamiento,19.45,45,medio,medio,0.9437,0.7514498829841614
+CAMPAING_TEST,91,18,P0249,SKU0249,Terra,Economico,Cuidado Personal,dermocuidado,maduro,0,0,Lanzamiento,24.0,45,medio,medio,0.9437,0.7514498829841614
+CAMPAING_TEST,91,18,P0391,SKU0391,Vera,Premium,Hogar,decoracion,maduro,0,0,Lanzamiento,18.21,45,medio,medio,0.9437,0.7514498829841614
+CAMPAING_TEST,91,18,P0402,SKU0402,Hera,Premium,Salud,vitaminas,maduro,0,0,Precio especial,20.68,45,medio,medio,0.9437,0.7514498829841614
+CAMPAING_TEST,91,18,P0695,SKU0695,Essenza,Premium,Moda,ropa_mujer,declive,0,0,Lanzamiento,21.01,45,medio,medio,0.9437,0.7514498829841614
+CAMPAING_TEST,91,18,P0912,SKU0912,Zafira,Economico,Cuidado Personal,higiene,maduro,0,0,Descuento directo,34.24,45,medio,medio,0.9437,0.7514498829841614
+CAMPAING_TEST,91,18,P1129,SKU1129,Forma,Economico,Belleza,cabello,maduro,0,0,Precio especial,29.91,45,medio,medio,0.9437,0.7514498829841614
+CAMPAING_TEST,91,18,P0116,SKU0116,Yara,Economico,Fragancias,perfume_mujer,maduro,0,0,Catalogo destacado,26.31,46,medio,medio,0.9338,0.7514498829841614
+CAMPAING_TEST,91,18,P0143,SKU0143,Ikal,Medio,Accesorios,viaje,maduro,0,0,Catalogo destacado,21.9,46,medio,medio,0.9338,0.7514498829841614
+CAMPAING_TEST,91,18,P0217,SKU0217,Quira,Economico,Moda,ropa_hombre,crecimiento,0,0,Descuento directo,31.74,46,medio,medio,0.9338,0.7514498829841614
+CAMPAING_TEST,91,18,P0218,SKU0218,Marea,Premium,Alimentos,saludables,maduro,0,0,Precio especial,21.76,46,medio,medio,0.9338,0.7514498829841614
+CAMPAING_TEST,91,18,P0605,SKU0605,Prisma,Economico,Fragancias,body_mist,maduro,0,0,Precio especial,28.83,46,medio,medio,0.9338,0.7514498829841614
+CAMPAING_TEST,91,18,P0737,SKU0737,AlbaNova,Premium,Salud,bienestar,maduro,0,0,Descuento directo,25.35,46,medio,medio,0.9338,0.7514498829841614
+CAMPAING_TEST,91,18,P0887,SKU0887,Croma,Economico,Cuidado Personal,higiene,maduro,0,0,Precio especial,31.14,46,medio,medio,0.9338,0.7514498829841614
+CAMPAING_TEST,91,18,P0911,SKU0911,Savia,Premium,Cuidado Personal,dermocuidado,declive,0,0,Lanzamiento,22.08,46,medio,medio,0.9338,0.7514498829841614
+CAMPAING_TEST,91,18,P1169,SKU1169,Brilla,Premium,Salud,botiquin,declive,0,0,Catalogo destacado,16.69,46,medio,medio,0.9338,0.7514498829841614
+CAMPAING_TEST,91,18,P0183,SKU0183,Quira,Premium,Moda,temporada,maduro,0,0,Catalogo destacado,18.38,47,medio,medio,0.9239,0.7514498829841614
+CAMPAING_TEST,91,18,P0524,SKU0524,CasaViva,Lujo,Cuidado Personal,oral,maduro,0,0,Descuento directo,22.38,47,medio,medio,0.9239,0.7514498829841614
+CAMPAING_TEST,91,18,P0742,SKU0742,NaturaSol,Medio,Accesorios,relojes,maduro,0,0,Regalo con compra,18.14,47,medio,medio,0.9239,0.7514498829841614
+CAMPAING_TEST,91,18,P0865,SKU0865,Liria,Economico,Cuidado Personal,capilar,crecimiento,0,0,Precio especial,29.63,47,medio,medio,0.9239,0.7514498829841614
+CAMPAING_TEST,91,18,P0925,SKU0925,Umbra,Premium,Alimentos,temporada,maduro,0,0,Lanzamiento,17.9,47,medio,medio,0.9239,0.7514498829841614
+CAMPAING_TEST,91,18,P0938,SKU0938,Glamora,Lujo,Moda,temporada,maduro,0,0,Lanzamiento,18.58,47,medio,medio,0.9239,0.7514498829841614
+CAMPAING_TEST,91,18,P1074,SKU1074,Hera,Lujo,Fragancias,perfume_mujer,maduro,0,0,Lanzamiento,17.93,47,medio,medio,0.9239,0.7514498829841614
+CAMPAING_TEST,91,18,P1113,SKU1113,Ritual,Premium,Moda,calzado,crecimiento,0,0,Lanzamiento,20.21,47,medio,medio,0.9239,0.7514498829841614
+CAMPAING_TEST,91,18,P1148,SKU1148,Oasis,Medio,Accesorios,joyeria,crecimiento,0,0,Catalogo destacado,21.56,47,medio,medio,0.9239,0.7514498829841614
+CAMPAING_TEST,91,18,P0226,SKU0226,Liria,Premium,Alimentos,despensa,maduro,0,0,Catalogo destacado,18.59,48,medio,medio,0.9139,0.7514498829841614
+CAMPAING_TEST,91,18,P0428,SKU0428,Liria,Medio,Alimentos,despensa,maduro,0,0,Catalogo destacado,20.41,48,medio,medio,0.9139,0.7514498829841614
+CAMPAING_TEST,91,18,P0448,SKU0448,CasaViva,Premium,Hogar,textiles,maduro,0,0,Lanzamiento,20.52,48,medio,medio,0.9139,0.7514498829841614
+CAMPAING_TEST,91,18,P0839,SKU0839,Glamora,Premium,Alimentos,snacks,maduro,0,0,Regalo con compra,14.7,48,medio,medio,0.9139,0.7514498829841614
+CAMPAING_TEST,91,18,P0841,SKU0841,Zafira,Lujo,Fragancias,body_mist,maduro,0,0,Lanzamiento,18.42,48,medio,medio,0.9139,0.7514498829841614
+CAMPAING_TEST,91,18,P0868,SKU0868,Hera,Premium,Accesorios,relojes,maduro,0,0,Precio especial,20.29,48,medio,medio,0.9139,0.7514498829841614
+CAMPAING_TEST,91,18,P1068,SKU1068,Glamora,Premium,Accesorios,tecnologia,crecimiento,0,0,Regalo con compra,14.7,48,medio,medio,0.9139,0.7514498829841614
+CAMPAING_TEST,91,18,P1150,SKU1150,Vera,Medio,Salud,botiquin,maduro,0,0,Regalo con compra,19.27,48,medio,medio,0.9139,0.7514498829841614
+CAMPAING_TEST,91,18,P1194,SKU1194,Hera,Lujo,Belleza,maquillaje,maduro,0,0,Catalogo destacado,15.0,48,medio,medio,0.9139,0.7514498829841614
+CAMPAING_TEST,91,18,P0100,SKU0100,Ikal,Premium,Cuidado Personal,dermocuidado,maduro,0,0,Catalogo destacado,18.62,49,medio,medio,0.904,0.7514498829841614
+CAMPAING_TEST,91,18,P0270,SKU0270,Croma,Premium,Salud,cuidado_piel,crecimiento,0,0,Catalogo destacado,16.26,49,medio,medio,0.904,0.7514498829841614
+CAMPAING_TEST,91,18,P0327,SKU0327,Marea,Lujo,Moda,calzado,maduro,0,0,Descuento directo,24.01,49,medio,medio,0.904,0.7514498829841614
+CAMPAING_TEST,91,18,P0523,SKU0523,NaturaSol,Economico,Belleza,skincare,declive,0,0,Catalogo destacado,24.99,49,medio,medio,0.904,0.7514498829841614
+CAMPAING_TEST,91,18,P0848,SKU0848,CasaViva,Medio,Salud,suplementos,nuevo,0,1,Lanzamiento,22.24,49,medio,medio,0.904,0.7514498829841614
+CAMPAING_TEST,91,18,P0857,SKU0857,Zafira,Medio,Cuidado Personal,capilar,maduro,0,0,Catalogo destacado,22.78,49,medio,medio,0.904,0.7514498829841614
+CAMPAING_TEST,91,18,P1002,SKU1002,Ritual,Lujo,Hogar,textiles,crecimiento,0,0,Lanzamiento,17.4,49,medio,medio,0.904,0.7514498829841614
+CAMPAING_TEST,91,18,P1003,SKU1003,Essenza,Medio,Alimentos,bebidas,declive,0,0,Catalogo destacado,21.1,49,medio,medio,0.904,0.7514498829841614
+CAMPAING_TEST,91,18,P1063,SKU1063,Liria,Premium,Accesorios,tecnologia,nuevo,0,1,Lanzamiento,19.45,49,medio,medio,0.904,0.7514498829841614
+CAMPAING_TEST,91,18,P0195,SKU0195,Quira,Medio,Moda,ropa_hombre,crecimiento,0,0,Regalo con compra,19.63,50,medio,medio,0.8941,0.7514498829841614
+CAMPAING_TEST,91,18,P0302,SKU0302,Koral,Economico,Cuidado Personal,capilar,maduro,0,0,Catalogo destacado,24.53,50,medio,medio,0.8941,0.7514498829841614
+CAMPAING_TEST,91,18,P0539,SKU0539,Xima,Medio,Cuidado Personal,higiene,maduro,0,0,Regalo con compra,20.0,50,medio,medio,0.8941,0.7514498829841614
+CAMPAING_TEST,91,18,P0648,SKU0648,Boreal,Premium,Cuidado Personal,corporal,declive,0,0,Regalo con compra,15.97,50,medio,medio,0.8941,0.7514498829841614
+CAMPAING_TEST,91,18,P0728,SKU0728,Prisma,Premium,Accesorios,viaje,maduro,0,0,Catalogo destacado,17.75,50,medio,medio,0.8941,0.7514498829841614
+CAMPAING_TEST,91,18,P0731,SKU0731,Hera,Medio,Salud,suplementos,maduro,0,0,Catalogo destacado,21.07,50,medio,medio,0.8941,0.7514498829841614
+CAMPAING_TEST,91,18,P0927,SKU0927,Marea,Medio,Hogar,textiles,declive,0,0,Descuento directo,30.28,50,medio,medio,0.8941,0.7514498829841614
+CAMPAING_TEST,91,18,P0971,SKU0971,Koral,Medio,Accesorios,tecnologia,declive,0,0,Catalogo destacado,22.22,50,medio,medio,0.8941,0.7514498829841614
+CAMPAING_TEST,91,18,P1165,SKU1165,Hera,Economico,Belleza,cabello,maduro,0,0,Catalogo destacado,25.38,50,medio,medio,0.8941,0.7514498829841614
+CAMPAING_TEST,91,18,P0046,SKU0046,Dalia,Medio,Moda,ropa_mujer,declive,0,0,Catalogo destacado,21.24,51,medio,medio,0.8842,0.7514498829841614
+CAMPAING_TEST,91,18,P0470,SKU0470,Xima,Medio,Hogar,decoracion,crecimiento,0,0,Precio especial,26.93,51,medio,medio,0.8842,0.7514498829841614
+CAMPAING_TEST,91,18,P0754,SKU0754,Savia,Premium,Belleza,skincare,maduro,0,0,Catalogo destacado,19.38,51,medio,medio,0.8842,0.7514498829841614
+CAMPAING_TEST,91,18,P0834,SKU0834,Oasis,Premium,Alimentos,temporada,maduro,0,0,Lanzamiento,17.89,51,medio,medio,0.8842,0.7514498829841614
+CAMPAING_TEST,91,18,P0902,SKU0902,Croma,Medio,Belleza,maquillaje,maduro,0,0,Lanzamiento,24.0,51,medio,medio,0.8842,0.7514498829841614
+CAMPAING_TEST,91,18,P0967,SKU0967,Glamora,Premium,Salud,suplementos,maduro,0,0,Precio especial,20.55,51,medio,medio,0.8842,0.7514498829841614
+CAMPAING_TEST,91,18,P0978,SKU0978,Oasis,Medio,Moda,ropa_hombre,maduro,0,0,Lanzamiento,22.86,51,medio,medio,0.8842,0.7514498829841614
+CAMPAING_TEST,91,18,P1106,SKU1106,Wara,Economico,Cuidado Personal,corporal,declive,0,0,Lanzamiento,24.0,51,medio,medio,0.8842,0.7514498829841614
+CAMPAING_TEST,91,18,P1162,SKU1162,Dalia,Premium,Salud,vitaminas,maduro,0,0,Catalogo destacado,16.99,51,medio,medio,0.8842,0.7514498829841614
+CAMPAING_TEST,91,18,P0076,SKU0076,Liria,Premium,Moda,ropa_mujer,maduro,0,0,Lanzamiento,19.45,52,medio,medio,0.8743,0.7514498829841614
+CAMPAING_TEST,91,18,P0104,SKU0104,CasaViva,Medio,Hogar,cocina,maduro,0,0,Catalogo destacado,20.74,52,medio,medio,0.8743,0.7514498829841614
+CAMPAING_TEST,91,18,P0115,SKU0115,Umbra,Premium,Hogar,decoracion,maduro,0,0,Lanzamiento,19.68,52,medio,medio,0.8743,0.7514498829841614
+CAMPAING_TEST,91,18,P0192,SKU0192,Domo,Medio,Accesorios,relojes,crecimiento,0,0,Catalogo destacado,22.52,52,medio,medio,0.8743,0.7514498829841614
+CAMPAING_TEST,91,18,P0654,SKU0654,Terra,Economico,Fragancias,perfume_mujer,maduro,0,0,Catalogo destacado,25.84,52,medio,medio,0.8743,0.7514498829841614
+CAMPAING_TEST,91,18,P0780,SKU0780,Oasis,Medio,Moda,ropa_mujer,maduro,0,0,Regalo con compra,20.0,52,medio,medio,0.8743,0.7514498829841614
+CAMPAING_TEST,91,18,P0843,SKU0843,Brilla,Premium,Salud,botiquin,maduro,0,0,Catalogo destacado,16.24,52,medio,medio,0.8743,0.7514498829841614
+CAMPAING_TEST,91,18,P1028,SKU1028,Dalia,Medio,Accesorios,joyeria,maduro,0,0,Lanzamiento,24.0,52,medio,medio,0.8743,0.7514498829841614
+CAMPAING_TEST,91,18,P1038,SKU1038,Liria,Medio,Cuidado Personal,dermocuidado,declive,0,0,Catalogo destacado,22.77,52,medio,medio,0.8743,0.7514498829841614
+CAMPAING_TEST,91,18,P0061,SKU0061,Prisma,Medio,Cuidado Personal,dermocuidado,declive,0,0,Lanzamiento,24.0,53,medio,medio,0.8644,0.7514498829841614
+CAMPAING_TEST,91,18,P0375,SKU0375,Eira,Economico,Cuidado Personal,capilar,declive,0,0,Precio especial,29.76,53,medio,medio,0.8644,0.7514498829841614
+CAMPAING_TEST,91,18,P0420,SKU0420,Glamora,Premium,Salud,bienestar,maduro,0,0,Precio especial,19.93,53,medio,medio,0.8644,0.7514498829841614
+CAMPAING_TEST,91,18,P0653,SKU0653,Ikal,Economico,Belleza,skincare,maduro,0,0,Precio especial,28.86,53,medio,medio,0.8644,0.7514498829841614
+CAMPAING_TEST,91,18,P0706,SKU0706,Essenza,Medio,Hogar,organizacion,maduro,0,0,Precio especial,25.65,53,medio,medio,0.8644,0.7514498829841614
+CAMPAING_TEST,91,18,P0822,SKU0822,Ikal,Economico,Fragancias,perfume_hombre,maduro,0,0,Regalo con compra,20.0,53,medio,medio,0.8644,0.7514498829841614
+CAMPAING_TEST,91,18,P0986,SKU0986,AlbaNova,Premium,Accesorios,relojes,maduro,0,0,Catalogo destacado,17.72,53,medio,medio,0.8644,0.7514498829841614
+CAMPAING_TEST,91,18,P1069,SKU1069,Essenza,Premium,Moda,temporada,maduro,0,0,Descuento directo,25.98,53,medio,medio,0.8644,0.7514498829841614
+CAMPAING_TEST,91,18,P1080,SKU1080,Ritual,Lujo,Cuidado Personal,corporal,declive,0,0,Lanzamiento,18.84,53,medio,medio,0.8644,0.7514498829841614
+CAMPAING_TEST,91,18,P0008,SKU0008,Aurea,Economico,Belleza,maquillaje,declive,0,0,Regalo con compra,20.0,54,medio,medio,0.8545,0.7514498829841614
+CAMPAING_TEST,91,18,P0039,SKU0039,Fiora,Lujo,Hogar,cocina,maduro,0,0,Lanzamiento,16.13,54,medio,medio,0.8545,0.7514498829841614
+CAMPAING_TEST,91,18,P0454,SKU0454,Hera,Premium,Cuidado Personal,corporal,declive,0,0,Lanzamiento,21.48,54,medio,medio,0.8545,0.7514498829841614
+CAMPAING_TEST,91,18,P0509,SKU0509,Liria,Economico,Belleza,unas,declive,0,0,Descuento directo,33.4,54,medio,medio,0.8545,0.7514498829841614
+CAMPAING_TEST,91,18,P0518,SKU0518,Hera,Economico,Moda,temporada,maduro,0,0,Lanzamiento,24.0,54,medio,medio,0.8545,0.7514498829841614
+CAMPAING_TEST,91,18,P0583,SKU0583,Terra,Premium,Cuidado Personal,oral,maduro,0,0,Descuento directo,25.45,54,medio,medio,0.8545,0.7514498829841614
+CAMPAING_TEST,91,18,P0866,SKU0866,Oasis,Economico,Belleza,cabello,maduro,0,0,Lanzamiento,24.0,54,medio,medio,0.8545,0.7514498829841614
+CAMPAING_TEST,91,18,P1079,SKU1079,Savia,Economico,Cuidado Personal,dermocuidado,declive,0,0,Lanzamiento,24.0,54,medio,medio,0.8545,0.7514498829841614
+CAMPAING_TEST,91,18,P1112,SKU1112,Fiora,Medio,Accesorios,relojes,maduro,0,0,Precio especial,25.51,54,medio,medio,0.8545,0.7514498829841614
+CAMPAING_TEST,91,18,P0054,SKU0054,Glamora,Lujo,Cuidado Personal,dermocuidado,maduro,0,0,Descuento directo,21.88,55,medio,medio,0.8445,0.7514498829841614
+CAMPAING_TEST,91,18,P0102,SKU0102,Essenza,Medio,Hogar,limpieza,maduro,0,0,Catalogo destacado,22.89,55,medio,medio,0.8445,0.7514498829841614
+CAMPAING_TEST,91,18,P0221,SKU0221,Glamora,Medio,Alimentos,snacks,maduro,0,0,Catalogo destacado,21.4,55,medio,medio,0.8445,0.7514498829841614
+CAMPAING_TEST,91,18,P0406,SKU0406,AlbaNova,Economico,Cuidado Personal,dermocuidado,crecimiento,0,0,Precio especial,29.49,55,medio,medio,0.8445,0.7514498829841614
+CAMPAING_TEST,91,18,P0508,SKU0508,Oasis,Premium,Hogar,cocina,maduro,0,0,Precio especial,20.77,55,medio,medio,0.8445,0.7514498829841614
+CAMPAING_TEST,91,18,P0515,SKU0515,Hera,Medio,Salud,cuidado_piel,maduro,0,0,Regalo con compra,18.46,55,medio,medio,0.8445,0.7514498829841614
+CAMPAING_TEST,91,18,P0953,SKU0953,NaturaSol,Medio,Accesorios,joyeria,crecimiento,0,0,Descuento directo,29.41,55,medio,medio,0.8445,0.7514498829841614
+CAMPAING_TEST,91,18,P1056,SKU1056,Savia,Premium,Salud,bienestar,maduro,0,0,Regalo con compra,13.86,55,medio,medio,0.8445,0.7514498829841614
+CAMPAING_TEST,91,18,P1196,SKU1196,Ritual,Economico,Cuidado Personal,oral,maduro,0,0,Precio especial,28.9,55,medio,medio,0.8445,0.7514498829841614
+CAMPAING_TEST,91,18,P0015,SKU0015,Xima,Medio,Cuidado Personal,oral,maduro,0,0,Precio especial,26.36,56,medio,medio,0.8346,0.7514498829841614
+CAMPAING_TEST,91,18,P0150,SKU0150,Juno,Economico,Fragancias,body_mist,maduro,0,0,Precio especial,30.27,56,medio,medio,0.8346,0.7514498829841614
+CAMPAING_TEST,91,18,P0152,SKU0152,Fiora,Medio,Accesorios,tecnologia,maduro,0,0,Precio especial,25.1,56,medio,medio,0.8346,0.7514498829841614
+CAMPAING_TEST,91,18,P0266,SKU0266,Quira,Premium,Hogar,textiles,nuevo,0,1,Lanzamiento,18.84,56,medio,medio,0.8346,0.7514498829841614
+CAMPAING_TEST,91,18,P0450,SKU0450,CasaViva,Premium,Cuidado Personal,oral,maduro,0,0,Precio especial,22.71,56,medio,medio,0.8346,0.7514498829841614
+CAMPAING_TEST,91,18,P0642,SKU0642,Eira,Medio,Belleza,skincare,declive,0,0,Descuento directo,30.5,56,medio,medio,0.8346,0.7514498829841614
+CAMPAING_TEST,91,18,P0851,SKU0851,Glamora,Premium,Moda,calzado,maduro,0,0,Catalogo destacado,17.51,56,medio,medio,0.8346,0.7514498829841614
+CAMPAING_TEST,91,18,P0883,SKU0883,Vera,Premium,Accesorios,bolsas,maduro,0,0,Descuento directo,25.94,56,medio,medio,0.8346,0.7514498829841614
+CAMPAING_TEST,91,18,P1144,SKU1144,CasaViva,Premium,Alimentos,snacks,declive,0,0,Descuento directo,26.75,56,medio,medio,0.8346,0.7514498829841614
+CAMPAING_TEST,91,18,P0022,SKU0022,Juno,Economico,Cuidado Personal,corporal,maduro,0,0,Lanzamiento,24.0,57,medio,medio,0.8247,0.7514498829841614
+CAMPAING_TEST,91,18,P0411,SKU0411,Umbra,Medio,Accesorios,relojes,crecimiento,0,0,Catalogo destacado,21.62,57,medio,medio,0.8247,0.7514498829841614
+CAMPAING_TEST,91,18,P0414,SKU0414,Vera,Premium,Accesorios,joyeria,maduro,0,0,Precio especial,21.61,57,medio,medio,0.8247,0.7514498829841614
+CAMPAING_TEST,91,18,P0615,SKU0615,Juno,Medio,Hogar,limpieza,maduro,0,0,Lanzamiento,23.77,57,medio,medio,0.8247,0.7514498829841614
+CAMPAING_TEST,91,18,P0626,SKU0626,Yara,Economico,Fragancias,sets,maduro,0,0,Precio especial,30.15,57,medio,medio,0.8247,0.7514498829841614
+CAMPAING_TEST,91,18,P0785,SKU0785,Boreal,Medio,Fragancias,perfume_mujer,maduro,0,0,Lanzamiento,24.0,57,medio,medio,0.8247,0.7514498829841614
+CAMPAING_TEST,91,18,P0874,SKU0874,Croma,Economico,Cuidado Personal,oral,maduro,0,0,Catalogo destacado,24.95,57,medio,medio,0.8247,0.7514498829841614
+CAMPAING_TEST,91,18,P0901,SKU0901,Terra,Economico,Fragancias,perfume_hombre,maduro,0,0,Regalo con compra,20.0,57,medio,medio,0.8247,0.7514498829841614
+CAMPAING_TEST,91,18,P1031,SKU1031,Hera,Lujo,Cuidado Personal,dermocuidado,maduro,0,0,Regalo con compra,15.31,57,medio,medio,0.8247,0.7514498829841614
+CAMPAING_TEST,91,18,P0240,SKU0240,NaturaSol,Medio,Alimentos,temporada,declive,0,0,Catalogo destacado,21.83,58,medio,medio,0.8148,0.7514498829841614
+CAMPAING_TEST,91,18,P0243,SKU0243,NaturaSol,Medio,Alimentos,temporada,declive,0,0,Regalo con compra,18.46,58,medio,medio,0.8148,0.7514498829841614
+CAMPAING_TEST,91,18,P0422,SKU0422,Xima,Medio,Belleza,brochas,declive,0,0,Precio especial,26.95,58,medio,medio,0.8148,0.7514498829841614
+CAMPAING_TEST,91,18,P0434,SKU0434,Ikal,Medio,Salud,cuidado_piel,crecimiento,0,0,Catalogo destacado,21.68,58,medio,medio,0.8148,0.7514498829841614
+CAMPAING_TEST,91,18,P0452,SKU0452,Hera,Lujo,Hogar,decoracion,crecimiento,0,0,Catalogo destacado,14.14,58,medio,medio,0.8148,0.7514498829841614
+CAMPAING_TEST,91,18,P0462,SKU0462,Ritual,Medio,Salud,vitaminas,maduro,0,0,Catalogo destacado,19.62,58,medio,medio,0.8148,0.7514498829841614
+CAMPAING_TEST,91,18,P0735,SKU0735,Marea,Medio,Accesorios,relojes,maduro,0,0,Lanzamiento,23.92,58,medio,medio,0.8148,0.7514498829841614
+CAMPAING_TEST,91,18,P0807,SKU0807,Ritual,Premium,Accesorios,bolsas,maduro,0,0,Lanzamiento,20.37,58,medio,medio,0.8148,0.7514498829841614
+CAMPAING_TEST,91,18,P0808,SKU0808,Fiora,Premium,Alimentos,saludables,maduro,0,0,Catalogo destacado,17.06,58,medio,medio,0.8148,0.7514498829841614
+CAMPAING_TEST,91,18,P0295,SKU0295,Oasis,Economico,Belleza,skincare,maduro,0,0,Regalo con compra,20.0,59,medio,medio,0.8049,0.7514498829841614
+CAMPAING_TEST,91,18,P0303,SKU0303,Marea,Medio,Cuidado Personal,higiene,maduro,0,0,Precio especial,26.59,59,medio,medio,0.8049,0.7514498829841614
+CAMPAING_TEST,91,18,P0380,SKU0380,Essenza,Medio,Hogar,cocina,maduro,0,0,Catalogo destacado,22.24,59,medio,medio,0.8049,0.7514498829841614
+CAMPAING_TEST,91,18,P0386,SKU0386,Glamora,Premium,Hogar,textiles,declive,0,0,Descuento directo,25.68,59,medio,medio,0.8049,0.7514498829841614
+CAMPAING_TEST,91,18,P0394,SKU0394,Ritual,Premium,Moda,ropa_mujer,maduro,0,0,Regalo con compra,16.26,59,medio,medio,0.8049,0.7514498829841614
+CAMPAING_TEST,91,18,P0588,SKU0588,Glamora,Premium,Hogar,organizacion,nuevo,0,1,Descuento directo,26.27,59,medio,medio,0.8049,0.7514498829841614
+CAMPAING_TEST,91,18,P0895,SKU0895,AlbaNova,Premium,Moda,ropa_interior,declive,0,0,Precio especial,22.6,59,medio,medio,0.8049,0.7514498829841614
+CAMPAING_TEST,91,18,P1034,SKU1034,NaturaSol,Economico,Fragancias,ambiental,declive,0,0,Precio especial,30.14,59,medio,medio,0.8049,0.7514498829841614
+CAMPAING_TEST,91,18,P1090,SKU1090,Quira,Economico,Cuidado Personal,higiene,maduro,0,0,Descuento directo,32.88,59,medio,medio,0.8049,0.7514498829841614
+CAMPAING_TEST,91,18,P0032,SKU0032,Essenza,Premium,Hogar,decoracion,maduro,0,0,Catalogo destacado,17.42,60,medio,medio,0.795,0.7514498829841614
+CAMPAING_TEST,91,18,P0392,SKU0392,AlbaNova,Premium,Salud,vitaminas,declive,0,0,Regalo con compra,14.44,60,medio,medio,0.795,0.7514498829841614
+CAMPAING_TEST,91,18,P0412,SKU0412,Juno,Medio,Cuidado Personal,oral,declive,0,0,Lanzamiento,23.98,60,medio,medio,0.795,0.7514498829841614
+CAMPAING_TEST,91,18,P0558,SKU0558,Marea,Economico,Belleza,brochas,maduro,0,0,Lanzamiento,24.0,60,medio,medio,0.795,0.7514498829841614
+CAMPAING_TEST,91,18,P0559,SKU0559,Marea,Premium,Alimentos,snacks,maduro,0,0,Descuento directo,25.5,60,medio,medio,0.795,0.7514498829841614
+CAMPAING_TEST,91,18,P0575,SKU0575,Essenza,Premium,Accesorios,viaje,maduro,0,0,Regalo con compra,16.23,60,medio,medio,0.795,0.7514498829841614
+CAMPAING_TEST,91,18,P0799,SKU0799,Dalia,Medio,Hogar,cocina,maduro,0,0,Lanzamiento,24.0,60,medio,medio,0.795,0.7514498829841614
+CAMPAING_TEST,91,18,P1000,SKU1000,Hera,Medio,Accesorios,relojes,maduro,0,0,Lanzamiento,23.43,60,medio,medio,0.795,0.7514498829841614
+CAMPAING_TEST,91,18,P1073,SKU1073,Fiora,Premium,Hogar,organizacion,declive,0,0,Lanzamiento,18.76,60,medio,medio,0.795,0.7514498829841614
+CAMPAING_TEST,91,18,P0096,SKU0096,Essenza,Lujo,Fragancias,ambiental,maduro,0,0,Precio especial,21.47,61,medio,medio,0.785,0.7514498829841614
+CAMPAING_TEST,91,18,P0180,SKU0180,Essenza,Premium,Salud,bienestar,maduro,0,0,Descuento directo,25.4,61,medio,medio,0.785,0.7514498829841614
+CAMPAING_TEST,91,18,P0245,SKU0245,Glamora,Premium,Moda,calzado,maduro,0,0,Lanzamiento,19.25,61,medio,medio,0.785,0.7514498829841614
+CAMPAING_TEST,91,18,P0290,SKU0290,Juno,Premium,Hogar,organizacion,declive,0,0,Catalogo destacado,17.99,61,medio,medio,0.785,0.7514498829841614
+CAMPAING_TEST,91,18,P0560,SKU0560,Quira,Lujo,Cuidado Personal,capilar,maduro,0,0,Regalo con compra,13.49,61,medio,medio,0.785,0.7514498829841614
+CAMPAING_TEST,91,18,P0641,SKU0641,Zafira,Economico,Belleza,unas,crecimiento,0,0,Descuento directo,33.4,61,medio,medio,0.785,0.7514498829841614
+CAMPAING_TEST,91,18,P0824,SKU0824,Domo,Premium,Alimentos,saludables,maduro,0,0,Regalo con compra,17.17,61,medio,medio,0.785,0.7514498829841614
+CAMPAING_TEST,91,18,P0969,SKU0969,Juno,Medio,Cuidado Personal,higiene,maduro,0,0,Catalogo destacado,21.22,61,medio,medio,0.785,0.7514498829841614
+CAMPAING_TEST,91,18,P0996,SKU0996,Glamora,Medio,Moda,ropa_interior,maduro,0,0,Regalo con compra,20.0,61,medio,medio,0.785,0.7514498829841614
+CAMPAING_TEST,91,18,P0140,SKU0140,Ikal,Premium,Accesorios,tecnologia,maduro,0,0,Lanzamiento,19.64,62,medio,medio,0.7751,0.7514498829841614
+CAMPAING_TEST,91,18,P0274,SKU0274,Vera,Medio,Moda,ropa_mujer,crecimiento,0,0,Lanzamiento,22.75,62,medio,medio,0.7751,0.7514498829841614
+CAMPAING_TEST,91,18,P0443,SKU0443,Fiora,Medio,Hogar,cocina,maduro,0,0,Catalogo destacado,21.29,62,medio,medio,0.7751,0.7514498829841614
+CAMPAING_TEST,91,18,P0460,SKU0460,Juno,Economico,Fragancias,perfume_hombre,maduro,0,0,Lanzamiento,24.0,62,medio,medio,0.7751,0.7514498829841614
+CAMPAING_TEST,91,18,P0877,SKU0877,NaturaSol,Medio,Moda,ropa_hombre,declive,0,0,Lanzamiento,24.0,62,medio,medio,0.7751,0.7514498829841614
+CAMPAING_TEST,91,18,P0934,SKU0934,Domo,Medio,Belleza,skincare,maduro,0,0,Regalo con compra,20.0,62,medio,medio,0.7751,0.7514498829841614
+CAMPAING_TEST,91,18,P1014,SKU1014,Glamora,Premium,Salud,vitaminas,crecimiento,0,0,Regalo con compra,16.01,62,medio,medio,0.7751,0.7514498829841614
+CAMPAING_TEST,91,18,P1107,SKU1107,Dalia,Premium,Moda,ropa_interior,maduro,0,0,Regalo con compra,16.46,62,medio,medio,0.7751,0.7514498829841614
+CAMPAING_TEST,91,18,P1177,SKU1177,CasaViva,Medio,Alimentos,temporada,maduro,0,0,Catalogo destacado,21.43,62,medio,medio,0.7751,0.7514498829841614
+CAMPAING_TEST,91,18,P0479,SKU0479,Forma,Medio,Hogar,cocina,maduro,0,0,Lanzamiento,22.92,63,medio,medio,0.7652,0.7514498829841614
+CAMPAING_TEST,91,18,P0484,SKU0484,Terra,Premium,Accesorios,relojes,maduro,0,0,Lanzamiento,21.19,63,medio,medio,0.7652,0.7514498829841614
+CAMPAING_TEST,91,18,P0514,SKU0514,Domo,Economico,Cuidado Personal,corporal,nuevo,0,1,Lanzamiento,24.0,63,medio,medio,0.7652,0.7514498829841614
+CAMPAING_TEST,91,18,P0758,SKU0758,Essenza,Premium,Alimentos,bebidas,maduro,0,0,Precio especial,20.69,63,medio,medio,0.7652,0.7514498829841614
+CAMPAING_TEST,91,18,P0775,SKU0775,Savia,Medio,Belleza,maquillaje,declive,0,0,Catalogo destacado,22.46,63,medio,medio,0.7652,0.7514498829841614
+CAMPAING_TEST,91,18,P0930,SKU0930,Savia,Economico,Fragancias,sets,declive,0,0,Lanzamiento,24.0,63,medio,medio,0.7652,0.7514498829841614
+CAMPAING_TEST,91,18,P1032,SKU1032,Fiora,Medio,Cuidado Personal,capilar,declive,0,0,Catalogo destacado,22.87,63,medio,medio,0.7652,0.7514498829841614
+CAMPAING_TEST,91,18,P1124,SKU1124,NaturaSol,Medio,Cuidado Personal,capilar,maduro,0,0,Lanzamiento,24.0,63,medio,medio,0.7652,0.7514498829841614
+CAMPAING_TEST,91,18,P1168,SKU1168,Oasis,Premium,Alimentos,saludables,maduro,0,0,Precio especial,22.31,63,medio,medio,0.7652,0.7514498829841614
+CAMPAING_TEST,91,18,P0105,SKU0105,Oasis,Medio,Alimentos,saludables,maduro,0,0,Descuento directo,29.05,64,medio,medio,0.7553,0.7514498829841614
+CAMPAING_TEST,91,18,P0127,SKU0127,Glamora,Medio,Salud,botiquin,declive,0,0,Lanzamiento,22.22,64,medio,medio,0.7553,0.7514498829841614
+CAMPAING_TEST,91,18,P0186,SKU0186,Forma,Premium,Hogar,organizacion,crecimiento,0,0,Descuento directo,24.76,64,medio,medio,0.7553,0.7514498829841614
+CAMPAING_TEST,91,18,P0205,SKU0205,Essenza,Lujo,Cuidado Personal,corporal,maduro,0,0,Catalogo destacado,16.17,64,medio,medio,0.7553,0.7514498829841614
+CAMPAING_TEST,91,18,P0459,SKU0459,Glamora,Lujo,Salud,vitaminas,crecimiento,0,0,Lanzamiento,14.88,64,medio,medio,0.7553,0.7514498829841614
+CAMPAING_TEST,91,18,P0506,SKU0506,Eira,Medio,Cuidado Personal,oral,maduro,0,0,Lanzamiento,24.0,64,medio,medio,0.7553,0.7514498829841614
+CAMPAING_TEST,91,18,P0535,SKU0535,CasaViva,Premium,Hogar,cocina,maduro,0,0,Catalogo destacado,17.86,64,medio,medio,0.7553,0.7514498829841614
+CAMPAING_TEST,91,18,P0844,SKU0844,Hera,Medio,Hogar,decoracion,maduro,0,0,Catalogo destacado,20.98,64,medio,medio,0.7553,0.7514498829841614
+CAMPAING_TEST,91,18,P1200,SKU1200,Zafira,Lujo,Belleza,maquillaje,crecimiento,0,0,Regalo con compra,14.11,64,medio,medio,0.7553,0.7514498829841614
+CAMPAING_TEST,91,18,P0043,SKU0043,Oasis,Premium,Accesorios,relojes,maduro,0,0,Lanzamiento,20.61,65,medio,medio,0.7454,0.7514498829841614
+CAMPAING_TEST,91,18,P0512,SKU0512,NaturaSol,Premium,Moda,ropa_interior,declive,0,0,Catalogo destacado,18.48,65,medio,medio,0.7454,0.7514498829841614
+CAMPAING_TEST,91,18,P0527,SKU0527,Hera,Premium,Salud,bienestar,declive,0,0,Lanzamiento,18.82,65,medio,medio,0.7454,0.7514498829841614
+CAMPAING_TEST,91,18,P0619,SKU0619,Hera,Medio,Salud,botiquin,crecimiento,0,0,Descuento directo,28.96,65,medio,medio,0.7454,0.7514498829841614
+CAMPAING_TEST,91,18,P0680,SKU0680,Umbra,Medio,Moda,calzado,maduro,0,0,Precio especial,24.64,65,medio,medio,0.7454,0.7514498829841614
+CAMPAING_TEST,91,18,P0687,SKU0687,Dalia,Medio,Moda,ropa_mujer,maduro,0,0,Catalogo destacado,21.8,65,medio,medio,0.7454,0.7514498829841614
+CAMPAING_TEST,91,18,P1008,SKU1008,Glamora,Premium,Alimentos,snacks,declive,0,0,Regalo con compra,14.49,65,medio,medio,0.7454,0.7514498829841614
+CAMPAING_TEST,91,18,P1042,SKU1042,Hera,Premium,Hogar,organizacion,maduro,0,0,Lanzamiento,20.23,65,medio,medio,0.7454,0.7514498829841614
+CAMPAING_TEST,91,18,P1081,SKU1081,Xima,Medio,Cuidado Personal,oral,declive,0,0,Descuento directo,29.73,65,medio,medio,0.7454,0.7514498829841614
+CAMPAING_TEST,91,18,P0041,SKU0041,Marea,Medio,Alimentos,despensa,maduro,0,0,Catalogo destacado,21.55,66,medio,medio,0.7355,0.7514498829841614
+CAMPAING_TEST,91,18,P0168,SKU0168,CasaViva,Medio,Alimentos,despensa,maduro,0,0,Lanzamiento,23.21,66,medio,medio,0.7355,0.7514498829841614
+CAMPAING_TEST,91,18,P0224,SKU0224,AlbaNova,Lujo,Fragancias,sets,maduro,0,0,Lanzamiento,17.83,66,medio,medio,0.7355,0.7514498829841614
+CAMPAING_TEST,91,18,P0319,SKU0319,Essenza,Premium,Accesorios,bolsas,maduro,0,0,Regalo con compra,16.7,66,medio,medio,0.7355,0.7514498829841614
+CAMPAING_TEST,91,18,P0405,SKU0405,Koral,Medio,Hogar,limpieza,maduro,0,0,Descuento directo,28.59,66,medio,medio,0.7355,0.7514498829841614
+CAMPAING_TEST,91,18,P0949,SKU0949,Prisma,Premium,Alimentos,despensa,nuevo,0,1,Lanzamiento,18.87,66,medio,medio,0.7355,0.7514498829841614
+CAMPAING_TEST,91,18,P0972,SKU0972,NaturaSol,Premium,Salud,botiquin,maduro,0,0,Regalo con compra,15.32,66,medio,medio,0.7355,0.7514498829841614
+CAMPAING_TEST,91,18,P1030,SKU1030,Prisma,Lujo,Cuidado Personal,corporal,nuevo,0,1,Lanzamiento,16.46,66,medio,medio,0.7355,0.7514498829841614
+CAMPAING_TEST,91,18,P1191,SKU1191,Umbra,Medio,Moda,ropa_interior,maduro,0,0,Lanzamiento,24.0,66,medio,medio,0.7355,0.7514498829841614
+CAMPAING_TEST,91,18,P0012,SKU0012,Vera,Premium,Salud,bienestar,declive,0,0,Regalo con compra,15.23,67,medio,medio,0.7255,0.7514498829841614
+CAMPAING_TEST,91,18,P0193,SKU0193,Fiora,Medio,Accesorios,bolsas,maduro,0,0,Lanzamiento,24.0,67,medio,medio,0.7255,0.7514498829841614
+CAMPAING_TEST,91,18,P0286,SKU0286,Essenza,Lujo,Cuidado Personal,oral,maduro,0,0,Lanzamiento,16.95,67,medio,medio,0.7255,0.7514498829841614
+CAMPAING_TEST,91,18,P0292,SKU0292,Liria,Premium,Hogar,cocina,nuevo,0,1,Lanzamiento,18.48,67,medio,medio,0.7255,0.7514498829841614
+CAMPAING_TEST,91,18,P0299,SKU0299,Domo,Medio,Salud,cuidado_piel,maduro,0,0,Regalo con compra,19.52,67,medio,medio,0.7255,0.7514498829841614
+CAMPAING_TEST,91,18,P0495,SKU0495,Terra,Economico,Fragancias,perfume_mujer,maduro,0,0,Regalo con compra,20.0,67,medio,medio,0.7255,0.7514498829841614
+CAMPAING_TEST,91,18,P0740,SKU0740,Umbra,Premium,Moda,ropa_mujer,declive,0,0,Descuento directo,26.8,67,medio,medio,0.7255,0.7514498829841614
+CAMPAING_TEST,91,18,P0907,SKU0907,Savia,Medio,Accesorios,viaje,maduro,0,0,Lanzamiento,24.0,67,medio,medio,0.7255,0.7514498829841614
+CAMPAING_TEST,91,18,P1044,SKU1044,Savia,Medio,Moda,ropa_mujer,maduro,0,0,Precio especial,26.36,67,medio,medio,0.7255,0.7514498829841614
+CAMPAING_TEST,91,18,P0278,SKU0278,Umbra,Economico,Alimentos,saludables,crecimiento,0,0,Lanzamiento,24.0,68,medio,medio,0.7156,0.7514498829841614
+CAMPAING_TEST,91,18,P0388,SKU0388,Terra,Premium,Salud,botiquin,nuevo,0,1,Precio especial,21.48,68,medio,medio,0.7156,0.7514498829841614
+CAMPAING_TEST,91,18,P0549,SKU0549,Ritual,Medio,Alimentos,temporada,maduro,0,0,Regalo con compra,20.0,68,medio,medio,0.7156,0.7514498829841614
+CAMPAING_TEST,91,18,P0573,SKU0573,Terra,Economico,Cuidado Personal,higiene,maduro,0,0,Regalo con compra,20.0,68,medio,medio,0.7156,0.7514498829841614
+CAMPAING_TEST,91,18,P0768,SKU0768,Umbra,Medio,Moda,temporada,declive,0,0,Precio especial,26.67,68,medio,medio,0.7156,0.7514498829841614
+CAMPAING_TEST,91,18,P0787,SKU0787,Dalia,Economico,Moda,calzado,maduro,0,0,Lanzamiento,24.0,68,medio,medio,0.7156,0.7514498829841614
+CAMPAING_TEST,91,18,P0960,SKU0960,Prisma,Medio,Cuidado Personal,oral,maduro,0,0,Lanzamiento,23.56,68,medio,medio,0.7156,0.7514498829841614
+CAMPAING_TEST,91,18,P0965,SKU0965,AlbaNova,Lujo,Fragancias,ambiental,maduro,0,0,Regalo con compra,15.21,68,medio,medio,0.7156,0.7514498829841614
+CAMPAING_TEST,91,18,P1180,SKU1180,Umbra,Medio,Cuidado Personal,corporal,maduro,0,0,Precio especial,26.71,68,medio,medio,0.7156,0.7514498829841614
+CAMPAING_TEST,91,18,P0011,SKU0011,Savia,Medio,Hogar,cocina,maduro,0,0,Precio especial,25.5,69,medio,medio,0.7057,0.7514498829841614
+CAMPAING_TEST,91,18,P0036,SKU0036,CasaViva,Lujo,Moda,ropa_mujer,maduro,0,0,Catalogo destacado,14.84,69,medio,medio,0.7057,0.7514498829841614
+CAMPAING_TEST,91,18,P0227,SKU0227,Marea,Medio,Hogar,limpieza,declive,0,0,Regalo con compra,19.88,69,medio,medio,0.7057,0.7514498829841614
+CAMPAING_TEST,91,18,P0379,SKU0379,Fiora,Premium,Hogar,decoracion,maduro,0,0,Precio especial,23.58,69,medio,medio,0.7057,0.7514498829841614
+CAMPAING_TEST,91,18,P0580,SKU0580,Dalia,Medio,Accesorios,joyeria,declive,0,0,Lanzamiento,23.84,69,medio,medio,0.7057,0.7514498829841614
+CAMPAING_TEST,91,18,P0681,SKU0681,AlbaNova,Medio,Accesorios,viaje,maduro,0,0,Lanzamiento,24.0,69,medio,medio,0.7057,0.7514498829841614
+CAMPAING_TEST,91,18,P0727,SKU0727,Marea,Medio,Salud,bienestar,maduro,0,0,Precio especial,25.31,69,medio,medio,0.7057,0.7514498829841614
+CAMPAING_TEST,91,18,P0861,SKU0861,Quira,Medio,Hogar,decoracion,declive,0,0,Precio especial,25.61,69,medio,medio,0.7057,0.7514498829841614
+CAMPAING_TEST,91,18,P1132,SKU1132,Marea,Lujo,Cuidado Personal,oral,declive,0,0,Precio especial,20.55,69,medio,medio,0.7057,0.7514498829841614
+CAMPAING_TEST,91,18,P0135,SKU0135,Oasis,Medio,Moda,temporada,maduro,0,0,Lanzamiento,23.95,70,medio,medio,0.6958,0.7514498829841614
+CAMPAING_TEST,91,18,P0161,SKU0161,Xima,Economico,Cuidado Personal,corporal,maduro,0,0,Lanzamiento,24.0,70,medio,medio,0.6958,0.7514498829841614
+CAMPAING_TEST,91,18,P0191,SKU0191,Ikal,Premium,Salud,botiquin,maduro,0,0,Lanzamiento,19.11,70,medio,medio,0.6958,0.7514498829841614
+CAMPAING_TEST,91,18,P0383,SKU0383,Dalia,Medio,Alimentos,saludables,maduro,0,0,Catalogo destacado,20.51,70,medio,medio,0.6958,0.7514498829841614
+CAMPAING_TEST,91,18,P0427,SKU0427,Oasis,Medio,Hogar,limpieza,nuevo,0,1,Lanzamiento,24.0,70,medio,medio,0.6958,0.7514498829841614
+CAMPAING_TEST,91,18,P0521,SKU0521,Liria,Premium,Moda,calzado,nuevo,0,1,Lanzamiento,20.56,70,medio,medio,0.6958,0.7514498829841614
+CAMPAING_TEST,91,18,P0852,SKU0852,Essenza,Premium,Accesorios,viaje,declive,0,0,Catalogo destacado,17.69,70,medio,medio,0.6958,0.7514498829841614
+CAMPAING_TEST,91,18,P1111,SKU1111,Eira,Economico,Fragancias,perfume_hombre,maduro,0,0,Lanzamiento,24.0,70,medio,medio,0.6958,0.7514498829841614
+CAMPAING_TEST,91,18,P1181,SKU1181,Quira,Premium,Moda,ropa_mujer,declive,0,0,Lanzamiento,20.47,70,medio,medio,0.6958,0.7514498829841614
+CAMPAING_TEST,91,18,P0121,SKU0121,Yara,Medio,Cuidado Personal,capilar,maduro,0,0,Regalo con compra,20.0,71,medio,medio,0.6859,0.7514498829841614
+CAMPAING_TEST,91,18,P0340,SKU0340,Vera,Medio,Moda,calzado,declive,0,0,Descuento directo,29.37,71,medio,medio,0.6859,0.7514498829841614
+CAMPAING_TEST,91,18,P0346,SKU0346,Xima,Economico,Belleza,cabello,maduro,0,0,Lanzamiento,24.0,71,medio,medio,0.6859,0.7514498829841614
+CAMPAING_TEST,91,18,P0371,SKU0371,Zafira,Medio,Fragancias,perfume_mujer,maduro,0,0,Precio especial,26.74,71,medio,medio,0.6859,0.7514498829841614
+CAMPAING_TEST,91,18,P0417,SKU0417,Brilla,Premium,Alimentos,temporada,maduro,0,0,Catalogo destacado,18.26,71,medio,medio,0.6859,0.7514498829841614
+CAMPAING_TEST,91,18,P0519,SKU0519,Juno,Medio,Accesorios,tecnologia,maduro,0,0,Lanzamiento,23.66,71,medio,medio,0.6859,0.7514498829841614
+CAMPAING_TEST,91,18,P0670,SKU0670,Essenza,Premium,Hogar,decoracion,maduro,0,0,Precio especial,21.42,71,medio,medio,0.6859,0.7514498829841614
+CAMPAING_TEST,91,18,P1053,SKU1053,Ritual,Premium,Cuidado Personal,oral,declive,0,0,Catalogo destacado,17.35,71,medio,medio,0.6859,0.7514498829841614
+CAMPAING_TEST,91,18,P0256,SKU0256,Quira,Economico,Cuidado Personal,corporal,maduro,0,0,Catalogo destacado,25.15,72,medio,medio,0.676,0.7514498829841614
+CAMPAING_TEST,91,18,P0544,SKU0544,Domo,Medio,Cuidado Personal,capilar,maduro,0,0,Lanzamiento,24.0,72,medio,medio,0.676,0.7514498829841614
+CAMPAING_TEST,91,18,P0548,SKU0548,Zafira,Medio,Moda,ropa_interior,crecimiento,0,0,Descuento directo,30.1,72,medio,medio,0.676,0.7514498829841614
+CAMPAING_TEST,91,18,P0622,SKU0622,Juno,Medio,Belleza,maquillaje,declive,0,0,Lanzamiento,24.0,72,medio,medio,0.676,0.7514498829841614
+CAMPAING_TEST,91,18,P0624,SKU0624,Marea,Premium,Hogar,decoracion,maduro,0,0,Catalogo destacado,18.05,72,medio,medio,0.676,0.7514498829841614
+CAMPAING_TEST,91,18,P0946,SKU0946,Ikal,Medio,Accesorios,viaje,maduro,0,0,Precio especial,25.99,72,medio,medio,0.676,0.7514498829841614
+CAMPAING_TEST,91,18,P1027,SKU1027,Glamora,Medio,Moda,ropa_interior,maduro,0,0,Lanzamiento,23.15,72,medio,medio,0.676,0.7514498829841614
+CAMPAING_TEST,91,18,P1137,SKU1137,Dalia,Lujo,Cuidado Personal,corporal,maduro,0,0,Catalogo destacado,15.83,72,medio,medio,0.676,0.7514498829841614
+CAMPAING_TEST,91,18,P0421,SKU0421,Hera,Lujo,Moda,calzado,maduro,0,0,Lanzamiento,16.46,73,medio,medio,0.6661,0.7514498829841614
+CAMPAING_TEST,91,18,P0606,SKU0606,Liria,Premium,Accesorios,relojes,declive,0,0,Lanzamiento,20.76,73,medio,medio,0.6661,0.7514498829841614
+CAMPAING_TEST,91,18,P0746,SKU0746,Terra,Economico,Belleza,maquillaje,maduro,0,0,Catalogo destacado,26.7,73,medio,medio,0.6661,0.7514498829841614
+CAMPAING_TEST,91,18,P0760,SKU0760,Glamora,Medio,Hogar,organizacion,maduro,0,0,Descuento directo,30.05,73,medio,medio,0.6661,0.7514498829841614
+CAMPAING_TEST,91,18,P0900,SKU0900,Xima,Economico,Fragancias,perfume_mujer,maduro,0,0,Precio especial,30.42,73,medio,medio,0.6661,0.7514498829841614
+CAMPAING_TEST,91,18,P1005,SKU1005,AlbaNova,Medio,Moda,temporada,maduro,0,0,Descuento directo,29.8,73,medio,medio,0.6661,0.7514498829841614
+CAMPAING_TEST,91,18,P1108,SKU1108,Koral,Medio,Moda,ropa_interior,maduro,0,0,Lanzamiento,24.0,73,medio,medio,0.6661,0.7514498829841614
+CAMPAING_TEST,91,18,P1136,SKU1136,Hera,Medio,Moda,ropa_hombre,maduro,0,0,Lanzamiento,24.0,73,medio,medio,0.6661,0.7514498829841614
+CAMPAING_TEST,91,18,P0258,SKU0258,Glamora,Medio,Accesorios,tecnologia,crecimiento,0,0,Lanzamiento,24.0,74,medio,medio,0.6561,0.7514498829841614
+CAMPAING_TEST,91,18,P0377,SKU0377,Ikal,Premium,Cuidado Personal,capilar,maduro,0,0,Catalogo destacado,18.01,74,medio,medio,0.6561,0.7514498829841614
+CAMPAING_TEST,91,18,P0491,SKU0491,Umbra,Premium,Alimentos,snacks,crecimiento,0,0,Descuento directo,24.95,74,medio,medio,0.6561,0.7514498829841614
+CAMPAING_TEST,91,18,P0777,SKU0777,Essenza,Medio,Hogar,limpieza,maduro,0,0,Catalogo destacado,20.99,74,medio,medio,0.6561,0.7514498829841614
+CAMPAING_TEST,91,18,P0815,SKU0815,Forma,Medio,Hogar,decoracion,crecimiento,0,0,Precio especial,25.49,74,medio,medio,0.6561,0.7514498829841614
+CAMPAING_TEST,91,18,P0821,SKU0821,Liria,Medio,Salud,vitaminas,maduro,0,0,Catalogo destacado,20.91,74,medio,medio,0.6561,0.7514498829841614
+CAMPAING_TEST,91,18,P1048,SKU1048,CasaViva,Medio,Hogar,limpieza,crecimiento,0,0,Catalogo destacado,21.3,74,medio,medio,0.6561,0.7514498829841614
+CAMPAING_TEST,91,18,P1145,SKU1145,Brilla,Premium,Moda,ropa_interior,maduro,0,0,Precio especial,22.48,74,medio,medio,0.6561,0.7514498829841614
+CAMPAING_TEST,91,18,P0398,SKU0398,Dalia,Premium,Salud,cuidado_piel,maduro,0,0,Catalogo destacado,15.34,75,medio,medio,0.6462,0.7514498829841614
+CAMPAING_TEST,91,18,P0478,SKU0478,Brilla,Economico,Cuidado Personal,dermocuidado,maduro,0,0,Regalo con compra,20.0,75,medio,medio,0.6462,0.7514498829841614
+CAMPAING_TEST,91,18,P0499,SKU0499,Ikal,Premium,Salud,vitaminas,maduro,0,0,Precio especial,21.28,75,medio,medio,0.6462,0.7514498829841614
+CAMPAING_TEST,91,18,P0602,SKU0602,Vera,Medio,Moda,ropa_mujer,maduro,0,0,Regalo con compra,19.59,75,medio,medio,0.6462,0.7514498829841614
+CAMPAING_TEST,91,18,P0795,SKU0795,Fiora,Medio,Moda,temporada,declive,0,0,Descuento directo,30.64,75,medio,medio,0.6462,0.7514498829841614
+CAMPAING_TEST,91,18,P0823,SKU0823,Ritual,Medio,Cuidado Personal,capilar,maduro,0,0,Catalogo destacado,22.59,75,medio,medio,0.6462,0.7514498829841614
+CAMPAING_TEST,91,18,P0899,SKU0899,Forma,Economico,Cuidado Personal,dermocuidado,maduro,0,0,Precio especial,29.45,75,medio,medio,0.6462,0.7514498829841614
+CAMPAING_TEST,91,18,P1086,SKU1086,Essenza,Medio,Hogar,decoracion,maduro,0,0,Precio especial,23.85,75,medio,medio,0.6462,0.7514498829841614
+CAMPAING_TEST,91,18,P0130,SKU0130,Savia,Premium,Accesorios,joyeria,maduro,0,0,Lanzamiento,18.99,76,medio,bajo,0.4772,0.7514498829841614
+CAMPAING_TEST,91,18,P0237,SKU0237,Dalia,Lujo,Hogar,limpieza,maduro,0,0,Descuento directo,23.26,76,medio,bajo,0.4772,0.7514498829841614
+CAMPAING_TEST,91,18,P0860,SKU0860,Umbra,Economico,Hogar,limpieza,declive,0,0,Catalogo destacado,23.16,76,medio,bajo,0.4772,0.7514498829841614
+CAMPAING_TEST,91,18,P1118,SKU1118,Fiora,Premium,Moda,calzado,declive,0,0,Catalogo destacado,17.47,76,medio,bajo,0.4772,0.7514498829841614
+CAMPAING_TEST,91,18,P0007,SKU0007,CasaViva,Economico,Alimentos,bebidas,declive,0,0,Catalogo destacado,24.12,77,medio,bajo,0.4698,0.7514498829841614
+CAMPAING_TEST,91,18,P0171,SKU0171,Marea,Economico,Alimentos,snacks,declive,0,0,Lanzamiento,24.0,77,medio,bajo,0.4698,0.7514498829841614
+CAMPAING_TEST,91,18,P0500,SKU0500,Vera,Premium,Alimentos,bebidas,declive,0,0,Lanzamiento,18.93,77,medio,bajo,0.4698,0.7514498829841614
+CAMPAING_TEST,91,18,P0708,SKU0708,NaturaSol,Medio,Salud,botiquin,maduro,0,0,Lanzamiento,22.6,77,medio,bajo,0.4698,0.7514498829841614
+CAMPAING_TEST,91,18,P0069,SKU0069,Savia,Medio,Hogar,decoracion,maduro,0,0,Regalo con compra,18.71,78,medio,bajo,0.4624,0.7514498829841614
+CAMPAING_TEST,91,18,P0650,SKU0650,Brilla,Premium,Salud,vitaminas,maduro,0,0,Catalogo destacado,16.69,78,medio,bajo,0.4624,0.7514498829841614
+CAMPAING_TEST,91,18,P0931,SKU0931,Oasis,Medio,Moda,ropa_hombre,maduro,0,0,Regalo con compra,19.55,78,medio,bajo,0.4624,0.7514498829841614
+CAMPAING_TEST,91,18,P1178,SKU1178,Quira,Economico,Accesorios,joyeria,maduro,0,0,Regalo con compra,20.0,78,medio,bajo,0.4624,0.7514498829841614
+CAMPAING_TEST,91,18,P0137,SKU0137,Ikal,Medio,Hogar,organizacion,maduro,0,0,Precio especial,25.09,79,medio,bajo,0.4549,0.7514498829841614
+CAMPAING_TEST,91,18,P0831,SKU0831,Marea,Economico,Moda,ropa_hombre,maduro,0,0,Descuento directo,33.66,79,medio,bajo,0.4549,0.7514498829841614
+CAMPAING_TEST,91,18,P0891,SKU0891,Dalia,Lujo,Hogar,organizacion,maduro,0,0,Catalogo destacado,15.09,79,medio,bajo,0.4549,0.7514498829841614
+CAMPAING_TEST,91,18,P1143,SKU1143,Terra,Medio,Moda,ropa_hombre,maduro,0,0,Lanzamiento,22.72,79,medio,bajo,0.4549,0.7514498829841614
+CAMPAING_TEST,91,18,P0594,SKU0594,Ikal,Premium,Moda,ropa_mujer,maduro,0,0,Lanzamiento,19.53,80,medio,bajo,0.4475,0.7514498829841614
+CAMPAING_TEST,91,18,P0703,SKU0703,Ikal,Economico,Accesorios,tecnologia,declive,0,0,Precio especial,28.35,80,medio,bajo,0.4475,0.7514498829841614
+CAMPAING_TEST,91,18,P0943,SKU0943,Glamora,Economico,Moda,ropa_mujer,maduro,0,0,Descuento directo,33.38,80,medio,bajo,0.4475,0.7514498829841614
+CAMPAING_TEST,91,18,P1009,SKU1009,Terra,Premium,Moda,ropa_mujer,crecimiento,0,0,Catalogo destacado,16.82,80,medio,bajo,0.4475,0.7514498829841614
+CAMPAING_TEST,91,18,P0481,SKU0481,NaturaSol,Lujo,Salud,vitaminas,declive,0,0,Descuento directo,22.62,81,fin,bajo,0.44,0.7514498829841614
+CAMPAING_TEST,91,18,P0738,SKU0738,Ritual,Medio,Moda,calzado,maduro,0,0,Lanzamiento,23.95,81,fin,bajo,0.44,0.7514498829841614
+CAMPAING_TEST,91,18,P0763,SKU0763,Savia,Medio,Salud,vitaminas,maduro,0,0,Regalo con compra,17.47,81,fin,bajo,0.44,0.7514498829841614
+CAMPAING_TEST,91,18,P0918,SKU0918,Brilla,Economico,Moda,ropa_hombre,maduro,0,0,Lanzamiento,24.0,81,fin,bajo,0.44,0.7514498829841614
+CAMPAING_TEST,91,18,P0166,SKU0166,Marea,Lujo,Hogar,cocina,maduro,0,0,Catalogo destacado,14.58,82,fin,bajo,0.4326,0.7514498829841614
+CAMPAING_TEST,91,18,P0528,SKU0528,Dalia,Economico,Alimentos,snacks,maduro,0,0,Precio especial,29.42,82,fin,bajo,0.4326,0.7514498829841614
+CAMPAING_TEST,91,18,P0820,SKU0820,Ritual,Medio,Moda,ropa_interior,maduro,0,0,Descuento directo,30.61,82,fin,bajo,0.4326,0.7514498829841614
+CAMPAING_TEST,91,18,P1084,SKU1084,CasaViva,Premium,Salud,botiquin,maduro,0,0,Catalogo destacado,17.46,82,fin,bajo,0.4326,0.7514498829841614
+CAMPAING_TEST,91,18,P0196,SKU0196,Domo,Medio,Alimentos,bebidas,maduro,0,0,Lanzamiento,23.47,83,fin,bajo,0.4252,0.7514498829841614
+CAMPAING_TEST,91,18,P0248,SKU0248,Brilla,Premium,Salud,suplementos,declive,0,0,Catalogo destacado,16.22,83,fin,bajo,0.4252,0.7514498829841614
+CAMPAING_TEST,91,18,P1051,SKU1051,NaturaSol,Lujo,Moda,temporada,crecimiento,0,0,Descuento directo,23.07,83,fin,bajo,0.4252,0.7514498829841614
+CAMPAING_TEST,91,18,P1195,SKU1195,Terra,Medio,Hogar,cocina,maduro,0,0,Precio especial,23.99,83,fin,bajo,0.4252,0.7514498829841614
+CAMPAING_TEST,91,18,P0551,SKU0551,Ikal,Medio,Salud,cuidado_piel,maduro,0,0,Catalogo destacado,21.2,84,fin,bajo,0.4177,0.7514498829841614
+CAMPAING_TEST,91,18,P0879,SKU0879,Terra,Medio,Hogar,cocina,maduro,0,0,Regalo con compra,20.0,84,fin,bajo,0.4177,0.7514498829841614
+CAMPAING_TEST,91,18,P1059,SKU1059,Brilla,Economico,Hogar,organizacion,maduro,0,0,Precio especial,26.77,84,fin,bajo,0.4177,0.7514498829841614
+CAMPAING_TEST,91,18,P1070,SKU1070,Oasis,Economico,Alimentos,temporada,maduro,0,0,Lanzamiento,24.0,84,fin,bajo,0.4177,0.7514498829841614
+CAMPAING_TEST,91,18,P0020,SKU0020,Oasis,Premium,Alimentos,saludables,maduro,0,0,Precio especial,22.01,85,fin,bajo,0.4103,0.7514498829841614
+CAMPAING_TEST,91,18,P0062,SKU0062,Boreal,Economico,Moda,ropa_mujer,maduro,0,0,Precio especial,27.87,85,fin,bajo,0.4103,0.7514498829841614
+CAMPAING_TEST,91,18,P0345,SKU0345,Boreal,Premium,Hogar,organizacion,maduro,0,0,Descuento directo,25.84,85,fin,bajo,0.4103,0.7514498829841614
+CAMPAING_TEST,91,18,P0468,SKU0468,Oasis,Premium,Hogar,decoracion,maduro,0,0,Lanzamiento,19.24,85,fin,bajo,0.4103,0.7514498829841614
+CAMPAING_TEST,91,18,P0013,SKU0013,CasaViva,Premium,Hogar,decoracion,maduro,0,0,Precio especial,19.83,86,fin,bajo,0.4029,0.7514498829841614
+CAMPAING_TEST,91,18,P0439,SKU0439,Forma,Medio,Salud,botiquin,maduro,0,0,Catalogo destacado,20.78,86,fin,bajo,0.4029,0.7514498829841614
+CAMPAING_TEST,91,18,P0616,SKU0616,Ikal,Premium,Accesorios,viaje,maduro,0,0,Regalo con compra,15.84,86,fin,bajo,0.4029,0.7514498829841614
+CAMPAING_TEST,91,18,P1166,SKU1166,Essenza,Lujo,Alimentos,saludables,maduro,0,0,Lanzamiento,14.34,86,fin,bajo,0.4029,0.7514498829841614
+CAMPAING_TEST,91,18,P0027,SKU0027,Prisma,Medio,Hogar,limpieza,maduro,0,0,Lanzamiento,24.0,87,fin,bajo,0.3954,0.7514498829841614
+CAMPAING_TEST,91,18,P0469,SKU0469,Savia,Medio,Salud,vitaminas,maduro,0,0,Lanzamiento,22.67,87,fin,bajo,0.3954,0.7514498829841614
+CAMPAING_TEST,91,18,P0704,SKU0704,CasaViva,Medio,Hogar,organizacion,maduro,0,0,Lanzamiento,21.31,87,fin,bajo,0.3954,0.7514498829841614
+CAMPAING_TEST,91,18,P1163,SKU1163,NaturaSol,Medio,Moda,temporada,maduro,0,0,Regalo con compra,19.03,87,fin,bajo,0.3954,0.7514498829841614
+CAMPAING_TEST,91,18,P0129,SKU0129,Savia,Premium,Alimentos,bebidas,maduro,0,0,Catalogo destacado,17.13,88,fin,bajo,0.388,0.7514498829841614
+CAMPAING_TEST,91,18,P0134,SKU0134,Ritual,Medio,Accesorios,viaje,declive,0,0,Catalogo destacado,21.51,88,fin,bajo,0.388,0.7514498829841614
+CAMPAING_TEST,91,18,P0208,SKU0208,Hera,Economico,Moda,ropa_interior,maduro,0,0,Lanzamiento,24.0,88,fin,bajo,0.388,0.7514498829841614
+CAMPAING_TEST,91,18,P0983,SKU0983,AlbaNova,Lujo,Hogar,limpieza,declive,0,0,Regalo con compra,11.85,88,fin,bajo,0.388,0.7514498829841614
+CAMPAING_TEST,91,18,P0089,SKU0089,Marea,Economico,Moda,ropa_interior,crecimiento,0,0,Lanzamiento,24.0,89,fin,bajo,0.3805,0.7514498829841614
+CAMPAING_TEST,91,18,P0627,SKU0627,Aurea,Medio,Alimentos,despensa,maduro,0,0,Lanzamiento,22.54,89,fin,bajo,0.3805,0.7514498829841614
+CAMPAING_TEST,91,18,P0922,SKU0922,Fiora,Premium,Alimentos,saludables,maduro,0,0,Precio especial,22.03,89,fin,bajo,0.3805,0.7514498829841614
+CAMPAING_TEST,91,18,P1091,SKU1091,Juno,Medio,Hogar,limpieza,declive,0,0,Lanzamiento,23.04,89,fin,bajo,0.3805,0.7514498829841614
+CAMPAING_TEST,91,18,P0184,SKU0184,Ritual,Medio,Accesorios,tecnologia,maduro,0,0,Lanzamiento,23.46,90,fin,bajo,0.3731,0.7514498829841614
+CAMPAING_TEST,91,18,P0356,SKU0356,Oasis,Economico,Moda,ropa_mujer,maduro,0,0,Descuento directo,32.92,90,fin,bajo,0.3731,0.7514498829841614
+CAMPAING_TEST,91,18,P0466,SKU0466,Savia,Lujo,Moda,ropa_mujer,maduro,0,0,Catalogo destacado,15.76,90,fin,bajo,0.3731,0.7514498829841614
+CAMPAING_TEST,91,18,P0791,SKU0791,Vera,Medio,Alimentos,saludables,maduro,0,0,Lanzamiento,23.44,90,fin,bajo,0.3731,0.7514498829841614
+CAMPAING_TEST,91,18,P0080,SKU0080,Ikal,Medio,Moda,ropa_interior,maduro,0,0,Precio especial,25.73,91,fin,bajo,0.3657,0.7514498829841614
+CAMPAING_TEST,91,18,P0103,SKU0103,Domo,Economico,Accesorios,joyeria,crecimiento,0,0,Descuento directo,33.29,91,fin,bajo,0.3657,0.7514498829841614
+CAMPAING_TEST,91,18,P0305,SKU0305,Koral,Premium,Alimentos,temporada,maduro,0,0,Lanzamiento,16.83,91,fin,bajo,0.3657,0.7514498829841614
+CAMPAING_TEST,91,18,P0951,SKU0951,Ikal,Medio,Moda,calzado,maduro,0,0,Lanzamiento,23.88,91,fin,bajo,0.3657,0.7514498829841614
+CAMPAING_TEST,91,18,P0048,SKU0048,Hera,Economico,Salud,cuidado_piel,maduro,0,0,Descuento directo,31.04,92,fin,bajo,0.3582,0.7514498829841614
+CAMPAING_TEST,91,18,P0813,SKU0813,Boreal,Economico,Cuidado Personal,oral,declive,0,0,Regalo con compra,20.0,92,fin,bajo,0.3582,0.7514498829841614
+CAMPAING_TEST,91,18,P1054,SKU1054,Prisma,Premium,Hogar,cocina,declive,0,0,Catalogo destacado,17.69,92,fin,bajo,0.3582,0.7514498829841614
+CAMPAING_TEST,91,18,P1109,SKU1109,Forma,Economico,Moda,ropa_mujer,maduro,0,0,Catalogo destacado,25.56,92,fin,bajo,0.3582,0.7514498829841614
+CAMPAING_TEST,91,18,P0283,SKU0283,Oasis,Economico,Hogar,cocina,maduro,0,0,Lanzamiento,24.0,93,fin,bajo,0.3508,0.7514498829841614
+CAMPAING_TEST,91,18,P0324,SKU0324,Glamora,Lujo,Accesorios,bolsas,maduro,0,0,Regalo con compra,11.93,93,fin,bajo,0.3508,0.7514498829841614
+CAMPAING_TEST,91,18,P0773,SKU0773,Ritual,Medio,Hogar,organizacion,maduro,0,0,Catalogo destacado,20.68,93,fin,bajo,0.3508,0.7514498829841614
+CAMPAING_TEST,91,18,P0976,SKU0976,Croma,Premium,Accesorios,relojes,maduro,0,0,Lanzamiento,21.28,93,fin,bajo,0.3508,0.7514498829841614
+CAMPAING_TEST,91,18,P0028,SKU0028,Brilla,Premium,Moda,calzado,maduro,0,0,Catalogo destacado,17.77,94,fin,bajo,0.3434,0.7514498829841614
+CAMPAING_TEST,91,18,P0456,SKU0456,Vera,Economico,Salud,vitaminas,maduro,0,0,Regalo con compra,20.0,94,fin,bajo,0.3434,0.7514498829841614
+CAMPAING_TEST,91,18,P0747,SKU0747,Vera,Lujo,Moda,calzado,maduro,0,0,Precio especial,18.22,94,fin,bajo,0.3434,0.7514498829841614
+CAMPAING_TEST,91,18,P0940,SKU0940,Vera,Medio,Moda,ropa_interior,maduro,0,0,Catalogo destacado,21.24,94,fin,bajo,0.3434,0.7514498829841614
+CAMPAING_TEST,91,18,P0352,SKU0352,Brilla,Lujo,Accesorios,viaje,maduro,0,0,Precio especial,19.58,95,fin,bajo,0.3359,0.7514498829841614
+CAMPAING_TEST,91,18,P0710,SKU0710,Ritual,Economico,Salud,cuidado_piel,crecimiento,0,0,Lanzamiento,24.0,95,fin,bajo,0.3359,0.7514498829841614
+CAMPAING_TEST,91,18,P1052,SKU1052,Brilla,Lujo,Hogar,cocina,declive,0,0,Catalogo destacado,14.61,95,fin,bajo,0.3359,0.7514498829841614
+CAMPAING_TEST,91,18,P1102,SKU1102,Boreal,Medio,Alimentos,saludables,maduro,0,0,Lanzamiento,22.85,95,fin,bajo,0.3359,0.7514498829841614
+CAMPAING_TEST,91,18,P0660,SKU0660,Savia,Economico,Alimentos,temporada,maduro,0,0,Precio especial,26.7,96,fin,bajo,0.3285,0.7514498829841614
+CAMPAING_TEST,91,18,P0702,SKU0702,Zafira,Medio,Alimentos,snacks,maduro,0,0,Lanzamiento,24.0,96,fin,bajo,0.3285,0.7514498829841614
+CAMPAING_TEST,91,18,P0829,SKU0829,Vera,Economico,Accesorios,tecnologia,maduro,0,0,Lanzamiento,24.0,96,fin,bajo,0.3285,0.7514498829841614
+CAMPAING_TEST,91,18,P0842,SKU0842,Koral,Medio,Hogar,textiles,maduro,0,0,Lanzamiento,22.89,96,fin,bajo,0.3285,0.7514498829841614
+CAMPAING_TEST,91,18,P0372,SKU0372,Domo,Economico,Moda,ropa_hombre,maduro,0,0,Regalo con compra,20.0,97,fin,bajo,0.3211,0.7514498829841614
+CAMPAING_TEST,91,18,P0530,SKU0530,NaturaSol,Lujo,Accesorios,joyeria,declive,0,0,Precio especial,18.48,97,fin,bajo,0.3211,0.7514498829841614
+CAMPAING_TEST,91,18,P0637,SKU0637,NaturaSol,Economico,Cuidado Personal,dermocuidado,maduro,0,0,Descuento directo,33.61,97,fin,bajo,0.3211,0.7514498829841614
+CAMPAING_TEST,91,18,P1095,SKU1095,Umbra,Medio,Salud,suplementos,declive,0,0,Descuento directo,28.45,97,fin,bajo,0.3211,0.7514498829841614
+CAMPAING_TEST,91,18,P0108,SKU0108,NaturaSol,Economico,Salud,vitaminas,maduro,0,0,Catalogo destacado,22.93,98,fin,bajo,0.3136,0.7514498829841614
+CAMPAING_TEST,91,18,P0312,SKU0312,Prisma,Premium,Hogar,cocina,maduro,0,0,Lanzamiento,20.82,98,fin,bajo,0.3136,0.7514498829841614
+CAMPAING_TEST,91,18,P0690,SKU0690,Zafira,Economico,Salud,botiquin,nuevo,0,1,Catalogo destacado,23.27,98,fin,bajo,0.3136,0.7514498829841614
+CAMPAING_TEST,91,18,P0802,SKU0802,Prisma,Economico,Hogar,textiles,crecimiento,0,0,Lanzamiento,24.0,98,fin,bajo,0.3136,0.7514498829841614
+CAMPAING_TEST,91,18,P0049,SKU0049,Xima,Economico,Belleza,brochas,maduro,0,0,Precio especial,28.99,99,fin,bajo,0.3062,0.7514498829841614
+CAMPAING_TEST,91,18,P0146,SKU0146,Forma,Economico,Alimentos,saludables,crecimiento,0,0,Lanzamiento,24.0,99,fin,bajo,0.3062,0.7514498829841614
+CAMPAING_TEST,91,18,P0696,SKU0696,Glamora,Economico,Hogar,organizacion,crecimiento,0,0,Precio especial,26.66,99,fin,bajo,0.3062,0.7514498829841614
+CAMPAING_TEST,91,18,P1077,SKU1077,Hera,Economico,Alimentos,temporada,maduro,0,0,Lanzamiento,24.0,99,fin,bajo,0.3062,0.7514498829841614
+CAMPAING_TEST,91,18,P0230,SKU0230,Liria,Medio,Accesorios,viaje,declive,0,0,Catalogo destacado,22.15,100,fin,bajo,0.2987,0.7514498829841614
+CAMPAING_TEST,91,18,P0316,SKU0316,Umbra,Economico,Alimentos,snacks,maduro,0,0,Precio especial,27.83,100,fin,bajo,0.2987,0.7514498829841614
+CAMPAING_TEST,91,18,P0541,SKU0541,Essenza,Economico,Moda,ropa_interior,maduro,0,0,Regalo con compra,20.0,100,fin,bajo,0.2987,0.7514498829841614
+CAMPAING_TEST,91,18,P1092,SKU1092,AlbaNova,Economico,Alimentos,snacks,maduro,0,0,Catalogo destacado,24.5,100,fin,bajo,0.2987,0.7514498829841614
+CAMPAING_TEST,91,18,P0087,SKU0087,AlbaNova,Economico,Alimentos,despensa,maduro,0,0,Lanzamiento,24.0,101,fin,bajo,0.2913,0.7514498829841614
+CAMPAING_TEST,91,18,P0261,SKU0261,Yara,Economico,Moda,ropa_mujer,maduro,0,0,Catalogo destacado,25.09,101,fin,bajo,0.2913,0.7514498829841614
+CAMPAING_TEST,91,18,P0315,SKU0315,Domo,Economico,Cuidado Personal,corporal,maduro,0,0,Regalo con compra,20.0,101,fin,bajo,0.2913,0.7514498829841614
+CAMPAING_TEST,91,18,P0948,SKU0948,AlbaNova,Premium,Hogar,textiles,maduro,0,0,Catalogo destacado,15.8,101,fin,bajo,0.2913,0.7514498829841614
+CAMPAING_TEST,91,18,P0634,SKU0634,Xima,Medio,Cuidado Personal,oral,maduro,0,0,Lanzamiento,23.72,102,fin,bajo,0.2839,0.7514498829841614
+CAMPAING_TEST,91,18,P0730,SKU0730,Fiora,Premium,Alimentos,saludables,maduro,0,0,Lanzamiento,18.92,102,fin,bajo,0.2839,0.7514498829841614
+CAMPAING_TEST,91,18,P0862,SKU0862,Vera,Economico,Hogar,decoracion,maduro,0,0,Precio especial,27.41,102,fin,bajo,0.2839,0.7514498829841614
+CAMPAING_TEST,91,18,P0908,SKU0908,Yara,Economico,Cuidado Personal,capilar,maduro,0,0,Precio especial,30.68,102,fin,bajo,0.2839,0.7514498829841614
+CAMPAING_TEST,91,18,P0229,SKU0229,Umbra,Lujo,Alimentos,bebidas,maduro,0,0,Catalogo destacado,14.07,103,fin,bajo,0.2764,0.7514498829841614
+CAMPAING_TEST,91,18,P0330,SKU0330,Brilla,Medio,Hogar,textiles,maduro,0,0,Catalogo destacado,21.95,103,fin,bajo,0.2764,0.7514498829841614
+CAMPAING_TEST,91,18,P1055,SKU1055,Vera,Economico,Accesorios,tecnologia,maduro,0,0,Catalogo destacado,23.82,103,fin,bajo,0.2764,0.7514498829841614
+CAMPAING_TEST,91,18,P1185,SKU1185,Brilla,Lujo,Moda,ropa_interior,declive,0,0,Lanzamiento,17.83,103,fin,bajo,0.2764,0.7514498829841614
+CAMPAING_TEST,91,18,P0093,SKU0093,Vera,Lujo,Salud,cuidado_piel,maduro,0,0,Descuento directo,20.66,104,fin,bajo,0.269,0.7514498829841614
+CAMPAING_TEST,91,18,P0881,SKU0881,Marea,Lujo,Hogar,cocina,maduro,0,0,Catalogo destacado,14.43,104,fin,bajo,0.269,0.7514498829841614
+CAMPAING_TEST,91,18,P1065,SKU1065,Prisma,Medio,Salud,vitaminas,maduro,0,0,Descuento directo,29.43,104,fin,bajo,0.269,0.7514498829841614
+CAMPAING_TEST,91,18,P1088,SKU1088,NaturaSol,Medio,Accesorios,relojes,maduro,0,0,Lanzamiento,23.91,104,fin,bajo,0.269,0.7514498829841614
+CAMPAING_TEST,91,18,P0070,SKU0070,Vera,Premium,Salud,suplementos,declive,0,0,Catalogo destacado,17.1,105,fin,bajo,0.2616,0.7514498829841614
+CAMPAING_TEST,91,18,P0389,SKU0389,Aurea,Medio,Alimentos,snacks,maduro,0,0,Catalogo destacado,20.19,105,fin,bajo,0.2616,0.7514498829841614
+CAMPAING_TEST,91,18,P0461,SKU0461,Juno,Economico,Hogar,cocina,crecimiento,0,0,Regalo con compra,20.0,105,fin,bajo,0.2616,0.7514498829841614
+CAMPAING_TEST,91,18,P0474,SKU0474,NaturaSol,Economico,Cuidado Personal,oral,maduro,0,0,Descuento directo,32.56,105,fin,bajo,0.2616,0.7514498829841614
+CAMPAING_TEST,91,18,P0038,SKU0038,Koral,Lujo,Moda,ropa_interior,maduro,0,0,Catalogo destacado,14.88,106,fin,bajo,0.2541,0.7514498829841614
+CAMPAING_TEST,91,18,P0617,SKU0617,Boreal,Medio,Accesorios,relojes,maduro,0,0,Lanzamiento,23.39,106,fin,bajo,0.2541,0.7514498829841614
+CAMPAING_TEST,91,18,P0720,SKU0720,Oasis,Medio,Alimentos,despensa,maduro,0,0,Catalogo destacado,21.49,106,fin,bajo,0.2541,0.7514498829841614
+CAMPAING_TEST,91,18,P1117,SKU1117,Marea,Medio,Salud,suplementos,maduro,0,0,Precio especial,26.2,106,fin,bajo,0.2541,0.7514498829841614
+CAMPAING_TEST,91,18,P0126,SKU0126,Dalia,Medio,Hogar,textiles,maduro,0,0,Descuento directo,29.66,107,fin,bajo,0.2467,0.7514498829841614
+CAMPAING_TEST,91,18,P0442,SKU0442,Glamora,Lujo,Moda,ropa_interior,maduro,0,0,Lanzamiento,17.31,107,fin,bajo,0.2467,0.7514498829841614
+CAMPAING_TEST,91,18,P0936,SKU0936,Hera,Premium,Alimentos,bebidas,maduro,0,0,Lanzamiento,19.73,107,fin,bajo,0.2467,0.7514498829841614
+CAMPAING_TEST,91,18,P1172,SKU1172,Quira,Lujo,Hogar,limpieza,maduro,0,0,Precio especial,18.95,107,fin,bajo,0.2467,0.7514498829841614
+CAMPAING_TEST,91,18,P0323,SKU0323,Vera,Lujo,Moda,ropa_interior,maduro,0,0,Lanzamiento,16.8,108,fin,bajo,0.2392,0.7514498829841614
+CAMPAING_TEST,91,18,P0374,SKU0374,Vera,Lujo,Moda,temporada,maduro,0,0,Precio especial,19.23,108,fin,bajo,0.2392,0.7514498829841614
+CAMPAING_TEST,91,18,P0407,SKU0407,NaturaSol,Economico,Hogar,organizacion,declive,0,0,Precio especial,28.6,108,fin,bajo,0.2392,0.7514498829841614
+CAMPAING_TEST,91,18,P1188,SKU1188,NaturaSol,Economico,Alimentos,despensa,declive,0,0,Lanzamiento,24.0,108,fin,bajo,0.2392,0.7514498829841614
+CAMPAING_TEST,91,18,P0086,SKU0086,Glamora,Lujo,Hogar,organizacion,declive,0,0,Descuento directo,22.69,109,fin,bajo,0.2318,0.7514498829841614
+CAMPAING_TEST,91,18,P0413,SKU0413,Savia,Medio,Hogar,textiles,declive,0,0,Catalogo destacado,20.6,109,fin,bajo,0.2318,0.7514498829841614
+CAMPAING_TEST,91,18,P0532,SKU0532,Zafira,Economico,Cuidado Personal,dermocuidado,maduro,0,0,Precio especial,29.67,109,fin,bajo,0.2318,0.7514498829841614
+CAMPAING_TEST,91,18,P0628,SKU0628,NaturaSol,Lujo,Hogar,textiles,maduro,0,0,Precio especial,17.72,109,fin,bajo,0.2318,0.7514498829841614
+CAMPAING_TEST,91,18,P0098,SKU0098,Marea,Lujo,Moda,ropa_mujer,maduro,0,0,Precio especial,18.48,110,fin,bajo,0.2244,0.7514498829841614
+CAMPAING_TEST,91,18,P0153,SKU0153,NaturaSol,Economico,Alimentos,saludables,declive,0,0,Regalo con compra,20.0,110,fin,bajo,0.2244,0.7514498829841614
+CAMPAING_TEST,91,18,P0255,SKU0255,Brilla,Lujo,Salud,bienestar,maduro,0,0,Regalo con compra,12.34,110,fin,bajo,0.2244,0.7514498829841614
+CAMPAING_TEST,91,18,P0814,SKU0814,Forma,Medio,Alimentos,snacks,maduro,0,0,Regalo con compra,17.5,110,fin,bajo,0.2244,0.7514498829841614
+CAMPAING_TEST,91,18,P0260,SKU0260,Zafira,Premium,Moda,calzado,maduro,0,0,Lanzamiento,19.54,111,fin,bajo,0.2169,0.7514498829841614
+CAMPAING_TEST,91,18,P0308,SKU0308,Boreal,Medio,Alimentos,bebidas,declive,0,0,Catalogo destacado,22.49,111,fin,bajo,0.2169,0.7514498829841614
+CAMPAING_TEST,91,18,P0455,SKU0455,Terra,Medio,Hogar,limpieza,maduro,0,0,Lanzamiento,24.0,111,fin,bajo,0.2169,0.7514498829841614
+CAMPAING_TEST,91,18,P1153,SKU1153,Juno,Economico,Moda,calzado,maduro,0,0,Regalo con compra,20.0,111,fin,bajo,0.2169,0.7514498829841614
+CAMPAING_TEST,91,18,P0436,SKU0436,Ikal,Economico,Moda,temporada,maduro,0,0,Precio especial,27.32,112,fin,bajo,0.2095,0.7514498829841614
+CAMPAING_TEST,91,18,P0692,SKU0692,AlbaNova,Medio,Hogar,decoracion,maduro,0,0,Lanzamiento,23.82,112,fin,bajo,0.2095,0.7514498829841614
+CAMPAING_TEST,91,18,P0998,SKU0998,Boreal,Economico,Accesorios,joyeria,maduro,0,0,Lanzamiento,24.0,112,fin,bajo,0.2095,0.7514498829841614
+CAMPAING_TEST,91,18,P1057,SKU1057,NaturaSol,Medio,Hogar,decoracion,maduro,0,0,Catalogo destacado,21.63,112,fin,bajo,0.2095,0.7514498829841614
+CAMPAING_TEST,91,18,P0128,SKU0128,Ikal,Premium,Accesorios,viaje,declive,0,0,Regalo con compra,16.38,113,fin,bajo,0.2021,0.7514498829841614
+CAMPAING_TEST,91,18,P0403,SKU0403,Zafira,Medio,Moda,ropa_hombre,maduro,0,0,Descuento directo,30.07,113,fin,bajo,0.2021,0.7514498829841614
+CAMPAING_TEST,91,18,P0645,SKU0645,Vera,Economico,Alimentos,despensa,maduro,0,0,Regalo con compra,20.0,113,fin,bajo,0.2021,0.7514498829841614
+CAMPAING_TEST,91,18,P0880,SKU0880,Brilla,Economico,Hogar,cocina,maduro,0,0,Catalogo destacado,24.25,113,fin,bajo,0.2021,0.7514498829841614
+CAMPAING_TEST,91,18,P0189,SKU0189,Terra,Medio,Alimentos,despensa,declive,0,0,Regalo con compra,18.11,114,fin,bajo,0.1946,0.7514498829841614
+CAMPAING_TEST,91,18,P0574,SKU0574,Brilla,Economico,Salud,bienestar,maduro,0,0,Regalo con compra,20.0,114,fin,bajo,0.1946,0.7514498829841614
+CAMPAING_TEST,91,18,P0942,SKU0942,Terra,Economico,Alimentos,despensa,maduro,0,0,Catalogo destacado,24.46,114,fin,bajo,0.1946,0.7514498829841614
+CAMPAING_TEST,91,18,P1122,SKU1122,CasaViva,Medio,Alimentos,bebidas,declive,0,0,Lanzamiento,22.1,114,fin,bajo,0.1946,0.7514498829841614
+CAMPAING_TEST,91,18,P0014,SKU0014,Domo,Economico,Moda,calzado,maduro,0,0,Catalogo destacado,25.54,115,fin,bajo,0.1872,0.7514498829841614
+CAMPAING_TEST,91,18,P0034,SKU0034,Glamora,Economico,Moda,temporada,maduro,0,0,Catalogo destacado,22.68,115,fin,bajo,0.1872,0.7514498829841614
+CAMPAING_TEST,91,18,P0207,SKU0207,Liria,Economico,Salud,cuidado_piel,maduro,0,0,Catalogo destacado,23.17,115,fin,bajo,0.1872,0.7514498829841614
+CAMPAING_TEST,91,18,P0597,SKU0597,Hera,Premium,Alimentos,saludables,maduro,0,0,Catalogo destacado,16.18,115,fin,bajo,0.1872,0.7514498829841614
+CAMPAING_TEST,91,18,P0060,SKU0060,Croma,Economico,Accesorios,joyeria,maduro,0,0,Catalogo destacado,24.81,116,fin,bajo,0.1797,0.7514498829841614
+CAMPAING_TEST,91,18,P0114,SKU0114,Prisma,Premium,Salud,suplementos,declive,0,0,Precio especial,20.59,116,fin,bajo,0.1797,0.7514498829841614
+CAMPAING_TEST,91,18,P0358,SKU0358,Croma,Medio,Accesorios,bolsas,maduro,0,0,Catalogo destacado,22.51,116,fin,bajo,0.1797,0.7514498829841614
+CAMPAING_TEST,91,18,P0819,SKU0819,Savia,Economico,Accesorios,bolsas,maduro,0,0,Precio especial,29.17,116,fin,bajo,0.1797,0.7514498829841614
+CAMPAING_TEST,91,18,P0321,SKU0321,Croma,Lujo,Salud,suplementos,maduro,0,0,Lanzamiento,15.63,117,fin,bajo,0.1723,0.7514498829841614
+CAMPAING_TEST,91,18,P0614,SKU0614,Vera,Premium,Accesorios,tecnologia,maduro,0,0,Catalogo destacado,17.61,117,fin,bajo,0.1723,0.7514498829841614
+CAMPAING_TEST,91,18,P0618,SKU0618,Vera,Lujo,Hogar,textiles,maduro,0,0,Lanzamiento,17.43,117,fin,bajo,0.1723,0.7514498829841614
+CAMPAING_TEST,91,18,P1110,SKU1110,Croma,Medio,Moda,ropa_interior,maduro,0,0,Regalo con compra,20.0,117,fin,bajo,0.1723,0.7514498829841614
+CAMPAING_TEST,91,18,P0010,SKU0010,Terra,Economico,Hogar,cocina,crecimiento,0,0,Catalogo destacado,23.97,118,fin,bajo,0.1649,0.7514498829841614
+CAMPAING_TEST,91,18,P0079,SKU0079,Savia,Medio,Hogar,decoracion,maduro,0,0,Precio especial,24.61,118,fin,bajo,0.1649,0.7514498829841614
+CAMPAING_TEST,91,18,P0241,SKU0241,Wara,Economico,Hogar,limpieza,declive,0,0,Lanzamiento,24.0,118,fin,bajo,0.1649,0.7514498829841614
+CAMPAING_TEST,91,18,P1130,SKU1130,Prisma,Economico,Accesorios,tecnologia,maduro,0,0,Lanzamiento,24.0,118,fin,bajo,0.1649,0.7514498829841614
+CAMPAING_TEST,91,18,P0111,SKU0111,Hera,Lujo,Accesorios,tecnologia,maduro,0,0,Regalo con compra,11.55,119,fin,bajo,0.1574,0.7514498829841614
+CAMPAING_TEST,91,18,P0765,SKU0765,Brilla,Lujo,Moda,temporada,maduro,0,0,Regalo con compra,13.44,119,fin,bajo,0.1574,0.7514498829841614
+CAMPAING_TEST,91,18,P0995,SKU0995,Wara,Economico,Cuidado Personal,oral,maduro,0,0,Precio especial,29.76,119,fin,bajo,0.1574,0.7514498829841614
+CAMPAING_TEST,91,18,P0178,SKU0178,Marea,Medio,Moda,calzado,maduro,0,0,Lanzamiento,24.0,120,fin,bajo,0.15,0.7514498829841614
+CAMPAING_TEST,91,18,P0223,SKU0223,Terra,Economico,Accesorios,bolsas,maduro,0,0,Catalogo destacado,24.77,120,fin,bajo,0.15,0.7514498829841614
+CAMPAING_TEST,91,18,P0384,SKU0384,Brilla,Lujo,Accesorios,bolsas,maduro,0,0,Precio especial,19.01,120,fin,bajo,0.15,0.7514498829841614

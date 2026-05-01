@@ -1,0 +1,7 @@
+evaluation,actual_label,predicted_0,predicted_1
+test_optimized_f1_threshold,actual_0,10,4
+test_optimized_f1_threshold,actual_1,0,4
+test_threshold_0_50,actual_0,11,3
+test_threshold_0_50,actual_1,0,4
+test_top_30_percent,actual_0,12,2
+test_top_30_percent,actual_1,0,4

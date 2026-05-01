@@ -1,0 +1,581 @@
+\documentclass[10pt,aspectratio=169]{beamer}
+
+\usetheme{Madrid}
+\usecolortheme{seahorse}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}[frame number]
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{graphicx}
+
+\title[ClientCo Campaign Success Model]{ClientCo Synthetic Promotion Forecasting Project}
+\subtitle{Data generation, XGBoost campaign success model, SHAP analysis, and recommendation simulator}
+\author{ClientCo Analytics Case}
+\date{\today}
+
+\begin{document}
+
+\begin{frame}
+  \titlepage
+\end{frame}
+
+\begin{frame}{Project Goal}
+  \begin{block}{Business question}
+    Can we use pre-campaign information to identify which promotional campaigns are likely to be successful?
+  \end{block}
+
+  \vspace{0.2cm}
+  The project builds a synthetic but realistic ClientCo dataset and a campaign-level model that:
+  \begin{itemize}
+    \item classifies successful vs. non-successful campaigns;
+    \item explains the key drivers using XGBoost importance and TreeSHAP;
+    \item recommends products, promotions, discounts, and catalog placement for a candidate campaign.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Modeling Approach}
+  \small
+  The process should be sequential: first decide whether a campaign is likely to win, then design and size it.
+
+  \vspace{0.15cm}
+  \begin{enumerate}
+    \item \textbf{Classify campaign success:} train an XGBoost classifier to predict whether a proposed campaign is successful or not using only pre-campaign features.
+    \item \textbf{Extract drivers with SHAP:} use TreeSHAP to identify which features push the campaign toward success or failure.
+    \item \textbf{Select new products:} evaluate candidates with a product selector that compares each product to historically successful products by feature proximity.
+    \item \textbf{Create an optimal campaign:} choose products, promotion types, discounts, and catalog placement; score candidate scenarios with the classifier.
+    \item \textbf{Forecast demand:} once the campaign has good success probability, run a regression model to predict \texttt{unidades\_vendidas}.
+  \end{enumerate}
+
+  \vspace{0.15cm}
+  This separates the strategic decision, ``should we run this campaign?'', from the operational decision, ``how much demand should we plan for?''.
+\end{frame}
+
+\begin{frame}{Synthetic Data Scope}
+  \begin{table}
+    \centering
+    \small
+    \begin{tabular}{lrrl}
+      \toprule
+      File & Rows & Grain & Purpose \\
+      \midrule
+      \texttt{promociones.csv} & 378,000 & product-campaign-market & main demand and promo table \\
+      \texttt{facturacion.csv} & 378,000 & product-campaign-market & prices, costs, sales, profit \\
+      \texttt{maestro\_productos.csv} & 1,200 & product & product attributes \\
+      \texttt{catalogo.csv} & 63,000 & product-campaign & catalog placement \\
+      \texttt{data\_dictionary.csv} & 85 & column & variable metadata \\
+      \bottomrule
+    \end{tabular}
+  \end{table}
+
+  \vspace{0.2cm}
+  Historical setup:
+  \begin{itemize}
+    \item 90 campaigns: 18 campaigns per year from 2020 to 2024.
+    \item 6 regional markets: Norte, Centro, Occidente, Sur, Bajio, Sureste.
+    \item 700 products per campaign, selected from a 1,200 product master.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Keys and Target Definition}
+  \begin{columns}
+    \begin{column}{0.48\textwidth}
+      \textbf{Join keys}
+      \begin{itemize}
+        \item \texttt{promo\_id}
+        \item \texttt{campaign\_id}
+        \item \texttt{product\_id}
+        \item \texttt{market\_id}
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \textbf{Campaign success label}
+      \begin{itemize}
+        \item Aggregate \texttt{unidades\_vendidas} by \texttt{campaign\_id}.
+        \item Rank all 90 campaigns by total units sold.
+        \item Top 30\% campaigns are labeled successful.
+        \item Result: 27 successful campaigns.
+      \end{itemize}
+    \end{column}
+  \end{columns}
+
+  \vspace{0.35cm}
+  The binary target is \texttt{campaign\_success\_flag}. It is not used as an input feature.
+\end{frame}
+
+\begin{frame}{Skewed Demand and Outliers}
+  \small
+  \begin{columns}[T]
+    \begin{column}{0.48\textwidth}
+      \textbf{Observed demand shape}
+      \begin{itemize}
+        \item Low performance: 71.0\%.
+        \item Medium performance: 20.0\%.
+        \item High performance: 9.0\%.
+        \item Median units: 58; mean units: 305.
+        \item Outliers above 10,000 units: 0.38\%.
+        \item Maximum observed value: 32,000 units.
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \textbf{Modeling treatment}
+      \begin{itemize}
+        \item Do not drop outliers; they carry business signal.
+        \item Use Tweedie or log-transformed regression for heavy tail.
+        \item Add quantile models for high-risk stock planning.
+        \item Add a high-volume flag or second-stage model.
+        \item Review extreme predictions with margin and inventory rules.
+      \end{itemize}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{Model Inputs}
+  The model uses campaign-level aggregations created only from pre-campaign features:
+
+  \begin{itemize}
+    \item promotion mix: type of promotion, segment, category, subcategory, brand;
+    \item planned price and discount features: regular price, promo price, discount, unit cost;
+    \item catalog features: page, section, impact category, expected visibility proxy;
+    \item product master features: popularity, brand strength, elasticity, catalog fit, promo sensitivity;
+    \item market-specific planned signals: discount, promo price, and visibility by market.
+  \end{itemize}
+
+  \vspace{0.2cm}
+  Final modeling table:
+  \begin{itemize}
+    \item 90 campaign rows;
+    \item 225 usable model features after removing 16 constant features.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Feature Engineering and Historical Signals}
+  \small
+  \begin{columns}[T]
+    \begin{column}{0.48\textwidth}
+      \textbf{Predictive derived features}
+      \begin{itemize}
+        \item Portfolio mix: share of Fragancias, Belleza, Economico, Premium, and hero products.
+        \item Commercial pressure: average discount, promo price range, promo type mix.
+        \item Catalog exposure: first pages, impact category, expected visibility.
+        \item Product quality signals: brand strength, elasticity, catalog fit, promo sensitivity.
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \textbf{Historical use without leakage}
+      \begin{itemize}
+        \item Lag demand by product, market, and category.
+        \item Use rolling windows from previous campaigns only.
+        \item Shift all historical features before joining to campaign C.
+        \item Use category/brand priors for early campaigns.
+      \end{itemize}
+    \end{column}
+  \end{columns}
+
+  \vspace{0.15cm}
+  Examples: last-6-campaign trend, promo frequency, category-market strength, discount elasticity interaction, and visibility-weighted portfolio mix.
+\end{frame}
+
+\begin{frame}{Leakage Controls}
+  \begin{block}{Excluded from model features}
+    \begin{itemize}
+      \item \texttt{unidades\_vendidas}
+      \item \texttt{promocion\_exitosa\_flag}
+      \item \texttt{gross\_sales\_amount}
+      \item \texttt{net\_sales\_amount}
+      \item \texttt{gross\_profit}
+      \item \texttt{net\_profit}
+    \end{itemize}
+  \end{block}
+
+  \vspace{0.15cm}
+  The model is designed to mimic the operational constraint that purchase orders must be planned before campaign launch.
+\end{frame}
+
+\begin{frame}{Class Imbalance Strategy}
+  \small
+  The campaign-level label is imbalanced: 27 of 90 campaigns are successful, and the 2024 holdout has only 4 successful campaigns.
+
+  \vspace{0.15cm}
+  \begin{itemize}
+    \item Use time-aware validation; do not rebalance the holdout with random sampling.
+    \item Train XGBoost with \texttt{scale\_pos\_weight} to compensate for fewer successful campaigns.
+    \item Evaluate precision, recall, F1, average precision, and confusion matrices, not accuracy alone.
+    \item Tune the decision threshold on validation to maximize F1.
+    \item Also test a top-30\% ranking rule because the business label is rank-based.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Modeling Process}
+  \begin{enumerate}
+    \item Generate the synthetic CSV data.
+    \item Build a campaign-level modeling table.
+    \item Remove leakage and constant features.
+    \item Optimize XGBoost parameters and the decision threshold on a temporal validation split.
+    \item Evaluate on a temporal holdout.
+    \item Explain feature drivers with XGBoost importance and native TreeSHAP.
+    \item Simulate candidate campaign designs and score them with the trained model.
+  \end{enumerate}
+
+  \vspace{0.2cm}
+  Temporal split:
+  \begin{itemize}
+    \item Optimization train: campaigns 1--54.
+    \item Validation: campaigns 55--72.
+    \item Test: campaigns 73--90.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Temporal Validation Strategy}
+  \small
+  Validation must respect the operational timeline: the model should predict future campaigns from past campaigns.
+
+  \vspace{0.15cm}
+  \begin{table}
+    \centering
+    \small
+    \begin{tabular}{lll}
+      \toprule
+      Block & Campaigns & Purpose \\
+      \midrule
+      Train optimization & 1--54 & fit candidate XGBoost models \\
+      Validation & 55--72 & select hyperparameters and F1 threshold \\
+      Final train & 1--72 & retrain selected model \\
+      Holdout test & 73--90 & unbiased final evaluation \\
+      \bottomrule
+    \end{tabular}
+  \end{table}
+
+  \vspace{0.15cm}
+  Next step for production: rolling-origin backtests, so every campaign is tested as if it were truly in the future.
+\end{frame}
+
+\begin{frame}{Model Results}
+  \begin{table}
+    \centering
+    \small
+    \begin{tabular}{lr}
+      \toprule
+      Metric on 2024 holdout & Value \\
+      \midrule
+      ROC AUC & 0.9464 \\
+      Average precision & 0.8042 \\
+      F1 optimized threshold & 0.6667 \\
+      Accuracy at threshold 0.50 & 0.8333 \\
+      Precision at threshold 0.50 & 0.5714 \\
+      Recall at threshold 0.50 & 1.0000 \\
+      F1 at threshold 0.50 & 0.7273 \\
+      F1 using top 30\% ranking & 0.8000 \\
+      \bottomrule
+    \end{tabular}
+  \end{table}
+
+  \vspace{0.2cm}
+  The model performs well on the synthetic temporal holdout, but the sample size is small: only 90 campaigns.
+\end{frame}
+
+\begin{frame}{Confusion Matrices}
+  \begin{figure}
+    \centering
+    \includegraphics[width=0.98\textwidth]{figures/clientco-confusion-matrices.png}
+  \end{figure}
+
+  \vspace{-0.15cm}
+  \small
+  All matrices are evaluated on campaigns 73--90. Class 1 means campaign success.
+\end{frame}
+
+\begin{frame}{Confusion Matrix Interpretation}
+  \small
+  \begin{itemize}
+    \item \textbf{Optimized F1 threshold:} validation selected threshold 0.3978. On holdout it catches all 4 successful campaigns, but also marks 4 non-successful campaigns as successful. This gives perfect recall and lower precision.
+    \item \textbf{Threshold 0.50:} the default probability cutoff still catches all 4 successful campaigns and reduces false positives from 4 to 3. On this holdout it has better F1 than the validation-selected threshold.
+    \item \textbf{Top 30\% ranking:} the six highest-scored campaigns are classified as successful, matching the business definition more directly. It has the best holdout F1, with 2 false positives and no false negatives.
+  \end{itemize}
+
+  \vspace{0.15cm}
+  The comparison shows a practical tradeoff: choose a lower threshold when missing successful campaigns is costly, or use top-ranking selection when the planning process has a fixed campaign capacity.
+\end{frame}
+
+\begin{frame}{Improving Precision and High-Volume Promotions}
+  \small
+  Based on the holdout results, precision improves when the system classifies fewer campaigns as successful.
+
+  \vspace{0.15cm}
+  \begin{columns}[T]
+    \begin{column}{0.48\textwidth}
+      \textbf{Improve precision}
+      \begin{itemize}
+        \item Use top-k ranking when planners can only approve a fixed number of campaigns.
+        \item Raise the threshold when false positives are more costly than misses.
+        \item Calibrate probabilities and monitor precision by campaign season.
+        \item Add business constraints: margin, stock, and catalog capacity.
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \textbf{High-volume promotions}
+      \begin{itemize}
+        \item Use a two-stage model: high-volume probability plus demand forecast.
+        \item Model quantiles to plan P90 inventory.
+        \item Keep outliers, but flag them for supply and margin review.
+        \item Separate hero-product and seasonal effects.
+      \end{itemize}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{Top XGBoost Drivers}
+  Main drivers by XGBoost gain:
+  \begin{itemize}
+    \item \texttt{mix\_category\_fragancias}
+    \item \texttt{product\_active\_flag\_mean}
+    \item \texttt{mix\_segment\_economico}
+    \item \texttt{mix\_promo\_type\_3x2}
+    \item \texttt{mix\_subcategory\_body\_mist}
+    \item \texttt{product\_promo\_sensitivity\_score\_mean}
+    \item \texttt{product\_category\_elasticity\_mean}
+  \end{itemize}
+
+  \vspace{0.15cm}
+  Interpretation: these variables help the model separate successful from non-successful campaigns. They are not causal proof.
+\end{frame}
+
+\begin{frame}{SHAP Summary}
+  Top features by mean absolute SHAP on holdout:
+  \begin{itemize}
+    \item \texttt{mix\_category\_fragancias}
+    \item \texttt{mix\_subcategory\_perfume\_hombre}
+    \item \texttt{product\_cannibalization\_risk\_mean}
+    \item \texttt{product\_category\_elasticity\_mean}
+    \item \texttt{campaign\_number\_year}
+    \item \texttt{product\_market\_fit\_norte\_mean}
+    \item \texttt{product\_seasonal\_flag\_mean}
+  \end{itemize}
+
+  \vspace{0.15cm}
+  SHAP values are in log-odds. Positive values push the prediction toward campaign success.
+\end{frame}
+
+\begin{frame}{Recommendation Simulator}
+  A separate module recommends a campaign plan from a list of products.
+
+  \begin{itemize}
+    \item Input: product list or automatic candidate pool.
+    \item Generates 45 heuristic scenarios.
+    \item Varies portfolio strategy, discount policy, and catalog placement.
+    \item Scores each scenario with the XGBoost campaign model.
+    \item Explains the best scenario with TreeSHAP contributions.
+  \end{itemize}
+
+  \vspace{0.2cm}
+  Output files include scenario ranking, best product plan, product-market plan, and driver contributions.
+\end{frame}
+
+\begin{frame}{Candidate Similarity Gate}
+  \small
+  Before optimizing a campaign, candidate products are filtered with a cluster-like similarity rule.
+
+  \vspace{0.15cm}
+  \begin{enumerate}
+    \item Build a historical product success score from campaign success rate, average units, P90 units, and max units.
+    \item Create two reference groups: products historically close to success and products historically close to non-success.
+    \item For each candidate, compute distance to both reference groups using product attributes and historical signals.
+    \item Define a success-affinity score from the distance margin and historical success score.
+    \item Select the top 1,000 active products into \texttt{Campain\_test.csv}.
+  \end{enumerate}
+
+  \vspace{0.15cm}
+  The selected products are then passed to the same scenario optimizer for promotion type, discount, and catalog placement.
+\end{frame}
+
+\begin{frame}{Campain Test Result}
+  Best scenario using the 1,000 selected candidates:
+  \begin{itemize}
+    \item Scenario: \texttt{lanzamientos\_hero\_\_agresivo\_\_premium}
+    \item Strategy: launches and hero products
+    \item Estimated success probability: 0.7514
+    \item Products included: 1,000
+    \item Average discount: 22.44\%
+    \item Premium catalog share: 12.20\%
+    \item High-impact catalog share: 30.00\%
+    \item Fragancias share: 16.20\%
+    \item Belleza share: 19.00\%
+  \end{itemize}
+
+  \vspace{0.15cm}
+  Key positive drivers: campaign timing, northern market fit, category elasticity, seasonal products, Belleza mix, and promotional sensitivity.
+\end{frame}
+
+\begin{frame}{Missing Production Modules}
+  \small
+  Two modules are still needed to turn the prototype into a full planning system:
+
+  \vspace{0.15cm}
+  \begin{columns}[T]
+    \begin{column}{0.48\textwidth}
+      \textbf{1. Product selection module}
+      \begin{itemize}
+        \item Evaluate every new product candidate before campaign design.
+        \item Compare the candidate against historically successful and non-successful products.
+        \item Use feature proximity: category, segment, price tier, brand strength, elasticity, catalog fit, promo sensitivity, and market fit.
+        \item Include products close to successful references; reject or review products close to non-successful references.
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \textbf{2. Demand forecast module}
+      \begin{itemize}
+        \item After a campaign proposal has high success probability, forecast product-market demand.
+        \item Train only on past campaigns, especially patterns from successful campaigns.
+        \item Produce expected units and P10/P50/P90 ranges for buying decisions.
+        \item Use forecasts to validate inventory, margin, and supply constraints.
+      \end{itemize}
+    \end{column}
+  \end{columns}
+
+  \vspace{0.15cm}
+  Current status: the presentation includes a prototype of the selection logic, but these two modules are not yet formal production components.
+\end{frame}
+
+\begin{frame}{Final Modeling Architecture}
+  \small
+  The production system should follow a five-step modeling flow:
+
+  \vspace{0.15cm}
+  \begin{enumerate}
+    \item \textbf{Campaign success classifier:} estimate success probability with XGBoost.
+    \item \textbf{SHAP driver extraction:} identify the pre-campaign features that explain success or failure.
+    \item \textbf{Product selector:} compare new candidates against historically successful products using feature proximity.
+    \item \textbf{Campaign optimizer:} assemble products, promotions, discounts, and catalog placement.
+    \item \textbf{Demand regression:} forecast \texttt{unidades\_vendidas} for the selected campaign at product-market-promotion level.
+  \end{enumerate}
+
+  \vspace{0.15cm}
+  The final regression module should follow the original forecasting proposal: LightGBM Tweedie or LightGBM with \texttt{log1p(unidades\_vendidas)}, plus quantile models for P10/P50/P90.
+\end{frame}
+
+\begin{frame}{LightGBM Demand Forecast Module}
+  \small
+  This module would estimate volume after the campaign proposal has passed the success classifier.
+
+  \vspace{0.15cm}
+  \begin{columns}[T]
+    \begin{column}{0.48\textwidth}
+      \textbf{Why regression?}
+      \begin{itemize}
+        \item The business still needs order quantities.
+        \item The target is numeric: \texttt{unidades\_vendidas}.
+        \item Demand is non-negative, skewed, and heavy-tailed.
+        \item Outliers should be modeled, not removed.
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \textbf{Recommended setup}
+      \begin{itemize}
+        \item LightGBM Tweedie for sparse, skewed demand.
+        \item Alternative: LightGBM on \texttt{log1p(unidades\_vendidas)}.
+        \item Quantile models for P10/P50/P90.
+        \item Outputs by product, market, promotion, and total campaign.
+      \end{itemize}
+    \end{column}
+  \end{columns}
+
+  \vspace{0.15cm}
+  These forecasts would feed inventory, central-order planning, margin simulation, and risk review before launch.
+\end{frame}
+
+\begin{frame}{Critical Analysis}
+  \small
+  What has not been sufficiently considered yet?
+
+  \begin{itemize}
+    \item The model is trained on synthetic data and only 90 campaign-level observations.
+    \item Catalog creative quality is simplified into visibility and impact variables.
+    \item Stockouts, substitute availability, representative execution, and customer reach are not explicit.
+    \item Competitor pricing and macro conditions are missing.
+    \item SHAP explains model behavior, but does not prove causal lift.
+  \end{itemize}
+
+  \vspace{0.15cm}
+  New hypotheses to investigate: discount fatigue, category cannibalization, market-specific seasonality, catalog-position saturation, and interactions between segment, price tier, and discount depth.
+\end{frame}
+
+\begin{frame}{Most Valuable Additional Data}
+  \small
+  The top three client data requests would be:
+
+  \vspace{0.15cm}
+  \begin{enumerate}
+    \item \textbf{Inventory and stockout history:} available units, service level, substitutions, lost sales, and replenishment constraints.
+    \item \textbf{Commercial execution by market:} active representatives, catalog reach, customer base, orders per representative, and regional campaign pressure.
+    \item \textbf{Competitive and marketing context:} competitor prices, media support, creative assets, exact catalog exposure, and channel-level traffic.
+  \end{enumerate}
+
+  \vspace{0.15cm}
+  These variables would help separate true demand from execution limits and improve both precision and volume forecasts.
+\end{frame}
+
+\begin{frame}{How to Reproduce}
+  \begin{block}{Run order}
+    \begin{enumerate}
+      \item \texttt{python generate\_synthetic\_clientco\_data.py}
+      \item \texttt{python train\_xgboost\_campaign\_success.py}
+      \item \texttt{python shap\_campaign\_success\_analysis.py}
+      \item \texttt{python recommend\_campaign\_plan.py --max-products 700}
+      \item \texttt{python generate\_campaign\_test\_similarity.py}
+      \item \texttt{python optimize\_campaign\_test.py --max-products 1000}
+    \end{enumerate}
+  \end{block}
+
+  Main outputs:
+  \begin{itemize}
+    \item \texttt{data\_sintetica\_clientco/}
+    \item \texttt{model\_outputs\_clientco/}
+    \item \texttt{Campain\_test.csv}
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Question Coverage}
+  \small
+  \begin{table}
+    \centering
+    \begin{tabular}{ll}
+      \toprule
+      Question & Where it is answered \\
+      \midrule
+      1. Modeling approach & Modeling Approach \\
+      2. Skewed distributions & Skewed Demand and Outliers \\
+      3. Outliers & Skewed Demand and Outliers; Improving Precision \\
+      4. Class imbalance & Class Imbalance Strategy; Confusion Matrices \\
+      5. Feature engineering & Feature Engineering and Historical Signals \\
+      6. Historical use & Feature Engineering and Historical Signals; Leakage Controls \\
+      7. Model validation & Temporal Validation Strategy \\
+      8. Model accuracy improvement & Improving Precision and High-Volume Promotions \\
+      9. Critical analysis & Critical Analysis \\
+      10. Additional data & Most Valuable Additional Data \\
+      \bottomrule
+    \end{tabular}
+  \end{table}
+\end{frame}
+
+\begin{frame}{Limitations and Next Steps}
+  \begin{itemize}
+    \item Synthetic data is realistic but not real operational data.
+    \item Only 90 campaigns are available for campaign-level modeling.
+    \item XGBoost and SHAP explain model behavior, not causal effects.
+    \item Recommendation is heuristic and should be constrained by inventory, margin, and business rules.
+    \item Product selection and post-selection demand forecasting are identified as separate modules, but are not fully implemented as production services.
+  \end{itemize}
+
+  \vspace{0.2cm}
+  Suggested next steps:
+  \begin{itemize}
+    \item add real inventory and supply constraints;
+    \item calibrate probabilities with more historical campaigns;
+    \item test scenario optimization under margin and stock limits;
+    \item validate recommendations with business users.
+  \end{itemize}
+\end{frame}
+
+\end{document}

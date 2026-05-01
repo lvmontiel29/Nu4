@@ -1,0 +1,70 @@
+SHAP ANALYSIS - XGBOOST CAMPAIGN SUCCESS
+=========================================
+
+Metodo:
+- Usa TreeSHAP nativo de XGBoost mediante Booster.predict(pred_contribs=True).
+- Los valores SHAP estan en log-odds; valores positivos empujan hacia campana exitosa.
+- La suma de SHAP + base_value reconstruye la probabilidad del modelo via sigmoid.
+
+Scope:
+- train campanas 1-72: 72 campanas
+- test campanas 73-90: 18 campanas
+- features usadas: 225
+- features constantes removidas antes de entrenar: 16
+- base_value_log_odds promedio: 0.1415
+- base_probability aproximada: 0.5353
+
+Leakage control:
+- Se reutiliza el mismo pipeline del clasificador XGBoost.
+- No se usan unidades_vendidas, promocion_exitosa_flag, ventas, utilidades ni importes post-campana como features.
+
+Top features por mean(|SHAP|) en holdout 2024:
+- mix_category_fragancias: mean_abs_shap_test=0.9685, mean_shap_test=-0.0748, corr=0.8530 (incrementos suelen subir probabilidad)
+- mix_subcategory_perfume_hombre: mean_abs_shap_test=0.4362, mean_shap_test=-0.2170, corr=0.8131 (incrementos suelen subir probabilidad)
+- product_cannibalization_risk_mean: mean_abs_shap_test=0.3899, mean_shap_test=-0.0621, corr=0.8328 (incrementos suelen subir probabilidad)
+- product_category_elasticity_mean: mean_abs_shap_test=0.3516, mean_shap_test=0.0508, corr=0.8152 (incrementos suelen subir probabilidad)
+- campaign_number_year: mean_abs_shap_test=0.3451, mean_shap_test=-0.1279, corr=0.6245 (incrementos suelen subir probabilidad)
+- product_market_fit_norte_mean: mean_abs_shap_test=0.2948, mean_shap_test=0.0825, corr=0.8271 (incrementos suelen subir probabilidad)
+- product_seasonal_flag_mean: mean_abs_shap_test=0.2934, mean_shap_test=0.0024, corr=0.7998 (incrementos suelen subir probabilidad)
+- market_norte_discount_mean: mean_abs_shap_test=0.2074, mean_shap_test=-0.1597, corr=-0.8371 (incrementos suelen bajar probabilidad)
+- product_promo_sensitivity_score_mean: mean_abs_shap_test=0.1145, mean_shap_test=0.0399, corr=0.7989 (incrementos suelen subir probabilidad)
+- fin_discount_pct_p90: mean_abs_shap_test=0.1114, mean_shap_test=-0.0874, corr=-0.7529 (incrementos suelen bajar probabilidad)
+- mix_subcategory_maquillaje: mean_abs_shap_test=0.1107, mean_shap_test=0.0162, corr=0.7942 (incrementos suelen subir probabilidad)
+- mix_brand_casaviva: mean_abs_shap_test=0.1104, mean_shap_test=-0.0089, corr=-0.8426 (incrementos suelen bajar probabilidad)
+- mix_subcategory_dermocuidado: mean_abs_shap_test=0.1064, mean_shap_test=-0.0326, corr=-0.8268 (incrementos suelen bajar probabilidad)
+- product_catalog_fit_score_std: mean_abs_shap_test=0.1053, mean_shap_test=-0.0505, corr=-0.7283 (incrementos suelen bajar probabilidad)
+- mix_subcategory_unas: mean_abs_shap_test=0.1047, mean_shap_test=0.0459, corr=0.7525 (incrementos suelen subir probabilidad)
+- product_category_fragancias: mean_abs_shap_test=0.1005, mean_shap_test=-0.0030, corr=0.8455 (incrementos suelen subir probabilidad)
+- fin_unit_cost_max: mean_abs_shap_test=0.0989, mean_shap_test=-0.0366, corr=0.8277 (incrementos suelen subir probabilidad)
+- mix_category_belleza: mean_abs_shap_test=0.0892, mean_shap_test=0.0690, corr=0.8869 (incrementos suelen subir probabilidad)
+- product_active_flag_mean: mean_abs_shap_test=0.0855, mean_shap_test=-0.0779, corr=-0.6438 (incrementos suelen bajar probabilidad)
+- fin_discount_pct_max: mean_abs_shap_test=0.0786, mean_shap_test=-0.0289, corr=0.7478 (incrementos suelen subir probabilidad)
+
+Top contribuciones locales por campana de test (primeras 3 por campana):
+- C202401 (target=0): product_market_fit_norte_mean=0.489, product_cannibalization_risk_mean=-0.484, product_seasonal_flag_mean=-0.425
+- C202402 (target=0): mix_subcategory_perfume_hombre=-0.557, product_cannibalization_risk_mean=0.445, campaign_number_year=-0.327
+- C202403 (target=0): mix_category_fragancias=-1.181, product_category_elasticity_mean=-0.457, mix_subcategory_perfume_hombre=-0.396
+- C202404 (target=0): mix_category_fragancias=-1.237, product_seasonal_flag_mean=-0.470, campaign_number_year=-0.412
+- C202405 (target=0): mix_category_fragancias=-1.097, mix_subcategory_perfume_hombre=-0.574, campaign_number_year=-0.366
+- C202406 (target=1): mix_category_fragancias=1.055, product_market_fit_norte_mean=0.466, product_cannibalization_risk_mean=0.446
+- C202407 (target=1): mix_category_fragancias=0.970, product_cannibalization_risk_mean=-0.489, product_market_fit_norte_mean=0.488
+- C202408 (target=1): mix_category_fragancias=0.844, mix_subcategory_perfume_hombre=-0.602, product_cannibalization_risk_mean=-0.492
+- C202409 (target=0): mix_category_fragancias=-1.240, mix_subcategory_perfume_hombre=-0.557, product_category_elasticity_mean=-0.436
+- C202410 (target=0): mix_category_fragancias=0.941, product_market_fit_norte_mean=0.485, product_seasonal_flag_mean=-0.444
+- C202411 (target=0): mix_category_fragancias=1.031, mix_subcategory_perfume_hombre=-0.592, product_market_fit_norte_mean=0.467
+- C202412 (target=0): mix_category_fragancias=-1.001, product_category_elasticity_mean=-0.476, campaign_number_year=-0.369
+- C202413 (target=0): mix_category_fragancias=-1.079, mix_subcategory_perfume_hombre=-0.608, product_cannibalization_risk_mean=-0.366
+- C202414 (target=0): mix_category_fragancias=-1.046, product_category_elasticity_mean=-0.514, mix_subcategory_perfume_hombre=-0.398
+- C202415 (target=0): mix_category_fragancias=0.998, mix_subcategory_perfume_hombre=-0.606, product_category_elasticity_mean=-0.472
+- C202416 (target=0): mix_category_fragancias=-1.124, campaign_number_year=0.859, product_seasonal_flag_mean=-0.455
+- C202417 (target=0): mix_category_fragancias=1.173, campaign_number_year=0.528, product_cannibalization_risk_mean=-0.501
+- C202418 (target=1): mix_category_fragancias=1.030, mix_subcategory_perfume_hombre=-0.637, campaign_number_year=0.568
+
+Archivos generados:
+- campaign_success_shap_feature_summary.csv
+- campaign_success_shap_values.csv
+- campaign_success_shap_local_top_contributions.csv
+
+Nota:
+- SHAP explica el comportamiento del modelo, no prueba causalidad de negocio.
+- Solo hay 90 campanas historicas, asi que conviene leer las importancias como diagnostico exploratorio.

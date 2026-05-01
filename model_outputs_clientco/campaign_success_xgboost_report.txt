@@ -1,0 +1,74 @@
+XGBOOST CAMPAIGN SUCCESS CLASSIFIER
+===================================
+
+Target:
+- campaign_success_flag = 1 si la campana esta en el top 30% por unidades vendidas totales.
+
+Leakage control:
+- No se usan unidades_vendidas, promocion_exitosa_flag a nivel fila, ventas, utilidades ni importes post-campana como features.
+- Las features se agregan a nivel campaign_id usando variables disponibles antes de ejecutar la campana.
+
+Temporal split:
+- train optimizacion campanas 1-54: 54 campanas, tasa de exito 0.3148
+- validacion umbral/hiperparametros campanas 55-72: 18 campanas, tasa de exito 0.3333
+- train final campanas 1-72: 72 campanas, tasa de exito 0.3194
+- test campanas 73-90: 18 campanas, tasa de exito 0.2222
+- numero de features: 225
+- features constantes removidas: 16
+- columnas removidas: promo_rows, product_count, market_count, brand_count, mix_market_bajio, mix_market_centro, mix_market_norte, mix_market_occidente, mix_market_sur, mix_market_sureste, fin_discount_pct_min, fin_expected_visibility_index_max, catalog_impact_alto, catalog_impact_bajo, catalog_impact_medio, catalog_impact_premium
+
+F1 optimization:
+- candidatos evaluados: 9
+- candidato ganador: 2
+- umbral seleccionado en validacion: 0.3978
+- F1 validacion: 0.8571
+- precision validacion: 0.7500
+- recall validacion: 1.0000
+- parametros XGBoost: {'n_estimators': 120, 'max_depth': 2, 'learning_rate': 0.05, 'subsample': 0.9, 'colsample_bytree': 0.85, 'min_child_weight': 1, 'gamma': 0.0, 'reg_alpha': 0.0, 'reg_lambda': 1.5}
+
+Metrics on 2024 holdout:
+- ROC AUC: 0.9464
+- Average precision: 0.8042
+- Accuracy optimized F1 threshold: 0.7778
+- Precision optimized F1 threshold: 0.5000
+- Recall optimized F1 threshold: 1.0000
+- F1 optimized F1 threshold: 0.6667
+- Confusion matrix optimized [[TN, FP], [FN, TP]]: [[10, 4], [0, 4]]
+- Accuracy threshold 0.50: 0.8333
+- Precision threshold 0.50: 0.5714
+- Recall threshold 0.50: 1.0000
+- F1 threshold 0.50: 0.7273
+- Confusion matrix threshold 0.50 [[TN, FP], [FN, TP]]: [[11, 3], [0, 4]]
+- Accuracy top 30% ranking: 0.8889
+- Precision top 30% ranking: 0.6667
+- Recall top 30% ranking: 1.0000
+- F1 top 30% ranking: 0.8000
+- Confusion matrix top 30% [[TN, FP], [FN, TP]]: [[12, 2], [0, 4]]
+
+Top feature drivers by XGBoost gain:
+- product_active_flag_mean: gain_pct=0.0652, diff=-0.0023 (mayor en no exitosas)
+- mix_category_fragancias: gain_pct=0.0630, diff=0.0121 (mayor en exitosas)
+- mix_segment_economico: gain_pct=0.0397, diff=0.0038 (mayor en exitosas)
+- mix_promo_type_3x2: gain_pct=0.0364, diff=0.0011 (mayor en exitosas)
+- mix_subcategory_body_mist: gain_pct=0.0361, diff=0.0028 (mayor en exitosas)
+- mix_subcategory_sets: gain_pct=0.0302, diff=0.0027 (mayor en exitosas)
+- product_promo_sensitivity_score_mean: gain_pct=0.0283, diff=0.0023 (mayor en exitosas)
+- product_category_elasticity_mean: gain_pct=0.0266, diff=0.0093 (mayor en exitosas)
+- product_market_fit_norte_mean: gain_pct=0.0236, diff=0.0022 (mayor en exitosas)
+- product_imported_flag_mean: gain_pct=0.0229, diff=-0.0047 (mayor en no exitosas)
+- product_seasonal_flag_mean: gain_pct=0.0227, diff=0.0072 (mayor en exitosas)
+- product_segment_economico: gain_pct=0.0221, diff=0.0038 (mayor en exitosas)
+- mix_subcategory_perfume_hombre: gain_pct=0.0216, diff=0.0027 (mayor en exitosas)
+- campaign_number_year: gain_pct=0.0216, diff=2.9365 (mayor en exitosas)
+- product_catalog_fit_score_std: gain_pct=0.0198, diff=-0.0009 (mayor en no exitosas)
+- mix_brand_brilla: gain_pct=0.0195, diff=-0.0001 (mayor en no exitosas)
+- fin_unit_cost_max: gain_pct=0.0189, diff=115.6865 (mayor en exitosas)
+- product_cannibalization_risk_mean: gain_pct=0.0182, diff=0.0027 (mayor en exitosas)
+- catalog_section_fin: gain_pct=0.0177, diff=-0.0043 (mayor en no exitosas)
+- product_category_fragancias: gain_pct=0.0176, diff=0.0121 (mayor en exitosas)
+
+Interpretacion:
+- gain_pct mide cuanto uso XGBoost esa variable para separar campanas exitosas vs no exitosas.
+- diff compara el promedio de la variable en campanas exitosas contra no exitosas; no implica causalidad por si solo.
+- La optimizacion maximiza F1 en la ventana de validacion, no en el test final.
+- Las importancias son exploratorias porque solo hay 90 campanas historicas.

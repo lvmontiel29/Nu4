@@ -1,0 +1,86 @@
+file_name,column_name,data_type,availability,leakage_risk,description
+promociones.csv,promo_id,mixed,known_pre_campaign,ok,Llave unica de promocion: campaign_id + product_id + market_id.
+promociones.csv,campaign_id,mixed,known_pre_campaign,ok,Identificador de campana.
+promociones.csv,product_id,mixed,known_pre_campaign,ok,Identificador unico de producto.
+promociones.csv,market_id,mixed,known_pre_campaign,ok,Identificador del mercado regional.
+promociones.csv,campaign_number_global,mixed,known_pre_campaign,ok,Numero secuencial de campana de 1 a 90.
+promociones.csv,campaign_number_year,mixed,known_pre_campaign,ok,Numero de campana dentro del ano.
+promociones.csv,brand,mixed,known_pre_campaign,ok,Marca sintetica del producto.
+promociones.csv,segment,mixed,known_pre_campaign,ok,Segmento de precio del producto.
+promociones.csv,market_name,mixed,known_pre_campaign,ok,Nombre legible del mercado.
+promociones.csv,tipo_promocion,mixed,known_pre_campaign,ok,Mecanica promocional planificada.
+promociones.csv,category,mixed,known_pre_campaign,ok,Categoria comercial.
+promociones.csv,subcategory,mixed,known_pre_campaign,ok,Subcategoria comercial.
+promociones.csv,product_lifecycle_stage,mixed,known_pre_campaign,ok,Etapa de ciclo de vida estimada al momento de la campana.
+promociones.csv,hero_product_flag,mixed,known_pre_campaign,ok,Indicador de producto estrategico o hero.
+promociones.csv,new_product_flag,mixed,known_pre_campaign,ok,Indicador de producto nuevo al momento de la campana.
+promociones.csv,unidades_vendidas,mixed,target,exclude_from_pre_campaign_model,Variable objetivo: unidades vendidas reales.
+promociones.csv,promocion_exitosa_flag,mixed,target,exclude_from_pre_campaign_model,Indicador binario: 1 si la promocion pertenece a una campana dentro del 30% superior por unidades vendidas totales; 0 en caso contrario.
+facturacion.csv,promo_id,mixed,known_pre_campaign,ok,Llave unica de promocion: campaign_id + product_id + market_id.
+facturacion.csv,campaign_id,mixed,known_pre_campaign,ok,Identificador de campana.
+facturacion.csv,product_id,mixed,known_pre_campaign,ok,Identificador unico de producto.
+facturacion.csv,market_id,mixed,known_pre_campaign,ok,Identificador del mercado regional.
+facturacion.csv,regular_price,mixed,known_pre_campaign,ok,Precio regular conocido antes de la campana.
+facturacion.csv,promo_price,mixed,known_pre_campaign,ok,Precio promocional conocido antes de la campana.
+facturacion.csv,discount_pct,numeric,known_pre_campaign,ok,Descuento porcentual planificado.
+facturacion.csv,unit_cost,mixed,known_pre_campaign,ok,Costo unitario planificado conocido antes de la campana.
+facturacion.csv,gross_sales_amount,mixed,post_campaign_actual,exclude_from_pre_campaign_model,Venta bruta calculada despues de la campana.
+facturacion.csv,net_sales_amount,mixed,post_campaign_actual,exclude_from_pre_campaign_model,Venta neta calculada despues de la campana.
+facturacion.csv,gross_profit,mixed,post_campaign_actual,exclude_from_pre_campaign_model,Utilidad bruta calculada despues de la campana.
+facturacion.csv,net_profit,mixed,post_campaign_actual,exclude_from_pre_campaign_model,Utilidad neta calculada despues de la campana.
+facturacion.csv,expected_visibility_index,mixed,known_pre_campaign,ok,Indice esperado de visibilidad en catalogo conocido antes de la campana.
+catalogo.csv,campaign_id,mixed,known_pre_campaign,ok,Identificador de campana.
+catalogo.csv,product_id,mixed,known_pre_campaign,ok,Identificador unico de producto.
+catalogo.csv,page_number,mixed,known_pre_campaign,ok,Pagina del catalogo donde aparece el producto.
+catalogo.csv,catalog_section,mixed,known_pre_campaign,ok,"Seccion del catalogo: inicio, medio o fin."
+catalogo.csv,catalog_impact_category,mixed,known_pre_campaign,ok,Nivel de impacto esperado en catalogo.
+maestro_productos.csv,product_id,mixed,known_pre_campaign,ok,Identificador unico de producto.
+maestro_productos.csv,sku,mixed,known_pre_campaign,ok,Codigo SKU sintetico.
+maestro_productos.csv,brand,mixed,known_pre_campaign,ok,Marca sintetica del producto.
+maestro_productos.csv,segment,mixed,known_pre_campaign,ok,Segmento de precio del producto.
+maestro_productos.csv,category,mixed,known_pre_campaign,ok,Categoria comercial.
+maestro_productos.csv,subcategory,mixed,known_pre_campaign,ok,Subcategoria comercial.
+maestro_productos.csv,family,mixed,known_pre_campaign,ok,Familia de producto.
+maestro_productos.csv,product_line,mixed,known_pre_campaign,ok,Linea de producto.
+maestro_productos.csv,package_size,mixed,known_pre_campaign,ok,Tamano del empaque.
+maestro_productos.csv,unit_measure,mixed,known_pre_campaign,ok,Unidad de medida del empaque.
+maestro_productos.csv,launch_year,mixed,known_pre_campaign,ok,Ano de lanzamiento del producto.
+maestro_productos.csv,product_age_months,mixed,known_pre_campaign,ok,Edad del producto en meses al cierre de 2024.
+maestro_productos.csv,lifecycle_stage,mixed,known_pre_campaign,ok,Etapa de ciclo de vida del producto al cierre de 2024.
+maestro_productos.csv,regular_price_base,mixed,known_pre_campaign,ok,Precio base regular del producto.
+maestro_productos.csv,base_cost,mixed,known_pre_campaign,ok,Costo base unitario del producto.
+maestro_productos.csv,base_margin_pct,numeric,known_pre_campaign,ok,Margen base del producto.
+maestro_productos.csv,premium_brand_flag,mixed,known_pre_campaign,ok,Indicador de marca premium.
+maestro_productos.csv,private_label_flag,mixed,known_pre_campaign,ok,Indicador de marca propia.
+maestro_productos.csv,imported_flag,mixed,known_pre_campaign,ok,Indicador de producto importado.
+maestro_productos.csv,seasonal_flag,mixed,known_pre_campaign,ok,Indicador de producto estacional.
+maestro_productos.csv,hero_product_flag,mixed,known_pre_campaign,ok,Indicador de producto estrategico o hero.
+maestro_productos.csv,fragile_flag,mixed,known_pre_campaign,ok,Indicador de producto fragil.
+maestro_productos.csv,bulky_flag,mixed,known_pre_campaign,ok,Indicador de producto voluminoso.
+maestro_productos.csv,shelf_life_days,mixed,known_pre_campaign,ok,Vida de anaquel estimada en dias.
+maestro_productos.csv,target_gender,mixed,known_pre_campaign,ok,Genero objetivo.
+maestro_productos.csv,target_age_group,mixed,known_pre_campaign,ok,Grupo de edad objetivo.
+maestro_productos.csv,color,mixed,known_pre_campaign,ok,Color principal.
+maestro_productos.csv,fragrance,mixed,known_pre_campaign,ok,Familia olfativa o ninguno.
+maestro_productos.csv,size_group,mixed,known_pre_campaign,ok,Grupo de tamano.
+maestro_productos.csv,price_tier,mixed,known_pre_campaign,ok,Nivel de precio.
+maestro_productos.csv,innovation_score,numeric,known_pre_campaign,ok,Indice sintetico de innovacion.
+maestro_productos.csv,substitution_risk,mixed,known_pre_campaign,ok,Riesgo sintetico de sustitucion.
+maestro_productos.csv,cannibalization_risk,mixed,known_pre_campaign,ok,Riesgo sintetico de canibalizacion.
+maestro_productos.csv,historical_popularity_score,numeric,known_pre_campaign,ok,Popularidad historica sintetica del producto.
+maestro_productos.csv,category_elasticity,mixed,known_pre_campaign,ok,Elasticidad relativa de categoria.
+maestro_productos.csv,brand_strength_score,numeric,known_pre_campaign,ok,Fortaleza sintetica de marca.
+maestro_productos.csv,repeat_purchase_score,numeric,known_pre_campaign,ok,Probabilidad sintetica de recompra.
+maestro_productos.csv,visual_appeal_score,numeric,known_pre_campaign,ok,Atractivo visual estimado.
+maestro_productos.csv,catalog_fit_score,numeric,known_pre_campaign,ok,Afinidad del producto con venta por catalogo.
+maestro_productos.csv,promo_sensitivity_score,numeric,known_pre_campaign,ok,Sensibilidad estimada a promociones.
+maestro_productos.csv,market_fit_norte,mixed,known_pre_campaign,ok,Afinidad sintetica del producto con el mercado Norte.
+maestro_productos.csv,market_fit_centro,mixed,known_pre_campaign,ok,Afinidad sintetica del producto con el mercado Centro.
+maestro_productos.csv,market_fit_occidente,mixed,known_pre_campaign,ok,Afinidad sintetica del producto con el mercado Occidente.
+maestro_productos.csv,market_fit_sur,mixed,known_pre_campaign,ok,Afinidad sintetica del producto con el mercado Sur.
+maestro_productos.csv,market_fit_bajio,mixed,known_pre_campaign,ok,Afinidad sintetica del producto con el mercado Bajio.
+maestro_productos.csv,market_fit_sureste,mixed,known_pre_campaign,ok,Afinidad sintetica del producto con el mercado Sureste.
+maestro_productos.csv,active_flag,mixed,known_pre_campaign,ok,Indicador de producto activo.
+maestro_productos.csv,discontinued_flag,mixed,known_pre_campaign,ok,Indicador de producto descontinuado.
+maestro_productos.csv,product_cluster,mixed,known_pre_campaign,ok,Cluster sintetico de producto.
+maestro_productos.csv,synthetic_quality_flag,mixed,known_pre_campaign,ok,Indicador de registro sintetico valido.
